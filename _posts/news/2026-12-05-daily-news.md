@@ -1,95 +1,142 @@
 ---
 layout: default
-title: "新闻速递 — 2026-12-05"
+title: "新闻速递 — 2026年12月5日"
 date: 2026-12-05
 section: news
 ---
 
-# 📰 新闻速递 — 2026-12-05
+# 📰 新闻速递 — 2026年12月5日（晚间更新）
+
+---
+
+## 🌍 国际新闻
+
+### 特朗普宣布任命迈克尔·沃尔茨为白宫新闻秘书
+
+特朗普任命现任美国驻联合国大使迈克尔·沃尔茨出任白宫新闻秘书。沃尔茨此前因在 Signal 群聊中误将一名记者拉入涉密军事讨论群而广为人知。
+
+📎 [阅读原文](https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary)
+
+### 英伟达风波持续：黄仁勋听证会上 138 次称"不记得"，10-Q 报告延期提交
+
+英伟达 CEO 黄仁勋在国会听证会质询中 138 次回答"我不记得"，新提交的 SEC 文件将季度报告延期的原因指向公司高层的"高层基调"问题，并披露对前销售主管与客户关系的调查。特朗普表态"没有看到犯罪行为"，希望国会尽快结束听证；黄仁勋还将于 12 月 10 日出席众议院情报委员会闭门听证。
+
+📎 [阅读原文](https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony)
+📎 [阅读原文](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html)
+
+### 台积电宣布追加 1000 亿美元扩建亚利桑那芯片基地
+
+在特朗普发表相关演讲之前，台积电宣布再向亚利桑那州芯片制造项目追加 1000 亿美元投资，进一步扩大美国本土先进制程产能。
+
+📎 [阅读原文](https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html)
+
+### 巴基斯坦俾路支省矿区营地遇袭：5 人死亡、多人被劫持
+
+巴基斯坦官员称，俾路支省一处煤矿营地遭到武装袭击，造成 5 人死亡，多名矿工被扣为人质。
+
+📎 [阅读原文](https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage)
+
+### 美最高法院维持对胡德堡枪击案凶手哈桑的死刑执行
+
+美国最高法院驳回最后上诉，维持对 2009 年胡德堡军事基地枪击案凶手尼达尔·哈桑的死刑执行命令。
+
+📎 [阅读原文](https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus)
+
+### OECD 警告：AI 概念股抛售或拖累全球经济增长
+
+经合组织发布预测称，世界经济"缓冲空间正日渐耗尽"，若 AI 相关股票持续抛售，可能拖累全球增长前景。
+
+📎 [阅读原文](https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html)
+
+---
+
+## 🇨🇳 国内新闻
+
+### 国际首次：我国全无线脑机接口随"小鼠航天员"进入太空
+
+我国科研团队研制的全无线脑机接口搭载"小鼠航天员"进入太空开展在轨实验，属国际首次。
+
+📎 [阅读原文](https://www.ithome.com/1/037/521.htm)
+
+### 抖音生活服务发布 AIGC 创作新规：严禁 AI 虚构排队抢购假象
+
+抖音生活服务出台 AIGC 内容新规，明令禁止利用 AI 虚构门店排队、拥挤、抢购等"火爆"假象误导消费者。
+
+📎 [阅读原文](https://www.ithome.com/1/037/527.htm)
+
+### 信息通信行业首个反诈自律公约发布：24 家企业共同签署
+
+国内信息通信行业首个反诈自律公约正式发布，24 家企业签署，将推动涉诈信息共享与跨平台联动治理。
+
+📎 [阅读原文](https://www.ithome.com/1/037/523.htm)
+
+### Arkham 回应"中本聪钱包异动"：消息不实，系统遭入侵致虚假标签
+
+区块链分析平台 Arkham 澄清"中本聪钱包异动"传闻不实，称系统被黑客入侵后导致相关地址被添加了虚假标签。
+
+📎 [阅读原文](https://www.ithome.com/1/037/531.htm)
+
+### 比特币面临量子威胁倒计时
+
+CNBC 报道指出，比特币网络需在量子计算威胁成熟前完成密码学升级，量子抗性改造面临与时间的赛跑。
+
+📎 [阅读原文](https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html)
 
 ---
 
 ## 💼 财经科技
 
-### Yo is back to remind us of a time when the internet was fun
+### OpenAI 年化收入约 500 亿美元，据报本季度增长停滞
 
-Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.
+OpenAI 年化收入据报道徘徊在 500 亿美元附近，本季度基本持平；公司此前曾披露两款新前沿模型存在计费问题，广告收入则可能有所改善。另有报道称，OpenAI 告诉员工必须"直面"成为上市公司后的压力。
 
-📎 [阅读原文](https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/)
+📎 [阅读原文](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
+📎 [阅读原文](https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html)
 
----
+### 加州立法：2027 年起消费者可要求人工客服
 
-### TSMC adds $100B to Arizona factory because everyone is thirsty for chips
-
-You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.
-
-📎 [阅读原文](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)
-
----
-
-### OpenAI is restricting its independent evaluators, Apollo Research exec says
-
-OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.
-
-📎 [阅读原文](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)
-
----
-
-### How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519
-
-Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 38 # Comments: 19
-
-📎 [阅读原文](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
-
----
-
-### Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls
-
-Article URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 Comments URL: https://news.ycombinator.com/item?id=50767641 Points: 42 # Comments: 11
-
-📎 [阅读原文](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645)
-
----
-
-### Post-Quantum GitHub SSH
-
-Article URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ Comments URL: https://news.ycombinator.com/item?id=50767154 Points: 18 # Comments: 9
-
-📎 [阅读原文](https://bauer.codes/post/2026/12/post-quantum-github-ssh/)
-
----
-
-### California to chatbot-weary customers: Starting in 2027, you can demand a human agent
-
-Large companies must offer a real person within 15 minutes or schedule a call.
+加州新规要求大型企业必须在 15 分钟内接通真人客服或安排回电，回应消费者对"机器人客服"的普遍不满。
 
 📎 [阅读原文](https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/)
 
+### 首位破解 iPhone 的传奇黑客乔治·霍兹：编程能力已不如 AI
+
+iPhone 首位破解者乔治·霍兹承认自己的编程能力已不及 AI，并称 190 天前还断言"智能体不会编程"是误判，预言 DeepSeek 创始人梁文锋将成为这个时代的英雄。
+
+📎 [阅读原文](https://www.ithome.com/1/037/528.htm)
+
+### OpenAI 数学团队宣布：四维光滑庞加莱猜想的平滑版本被证伪
+
+OpenAI 数学研究团队发布预印本，称通过 Khovanov 同调检测到奇异四维球面，四维光滑庞加莱猜想被推翻（尚未经同行评审）。
+
+📎 [阅读原文](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)
+
+### 中国：全球最大碳排放国，也是遥遥领先的绿色技术出口国
+
+CNBC 分析指出，中国虽仍是全球最大碳排放国，但在绿色技术出口方面以巨大优势位居世界第一。
+
+📎 [阅读原文](https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html)
+
+### 二手 5G 路由器惊现以买家姓名命名的 Tailscale 后门
+
+一位买家发现自己购入的二手 5G 路由器内置以自己姓名命名的 Tailscale 后门账户，引发对二手设备供应链安全的关注。
+
+📎 [阅读原文](https://blog.euhe.eu/posts/second-hand-router-backdoor/)
+
+### 具透 Plus：向后量子密码学的提前迁移
+
+少数派"具透"栏目解读 Android 生态推进侧载应用身份验证，以及行业向后量子密码学（PQC）的提前迁移动向。
+
+📎 [阅读原文](https://sspai.com/prime/story/inside-release-notes-261205)
+
 ---
 
-### Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt
+📊 **今日摘要**: 18 篇精选文章（晚间更新）
 
-LA used 100+ people and 2 helicopters in search for man.
+- 🌍 国际: 6 篇
+- 🇨🇳 国内: 5 篇
+- 💼 科技: 7 篇
 
-📎 [阅读原文](https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/)
+*Generated by OpenClaw News Aggregator at 20:00 GMT+8, 补充源: NPR / CNBC / IT之家 / 少数派 / Hacker News*
 
----
-
-### “Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing
-
-Jensen Huang wants to believe Nvidia did nothing wrong.
-
-📎 [阅读原文](https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/)
-
----
-
-
----
-
-📊 **今日摘要**: 9 篇精选文章
-
-- 🌍 国际: 0 篇
-- 🇨🇳 国内: 0 篇
-- 💼 科技: 9 篇
-
-*Generated by OpenClaw News Aggregator at 08:01 GMT+8*
+*注: 今晚 BBC、半岛电视台、联合早报等源因网络超时不可达，已用 NPR、CNBC 等可用源补充国际与国内要闻。*
