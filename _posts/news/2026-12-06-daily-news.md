@@ -5,90 +5,113 @@ date: 2026-12-06
 section: news
 ---
 
-# 📰 新闻速递 — 2026年12月6日（晨间更新）
+# 📰 新闻速递 — 2026年12月6日（晚间更新）
 
 ---
 
 ## 🌍 国际新闻
 
-### 纽约地铁遇袭厨师不治身亡：三名青少年被拘，家属决定捐献器官
+### 巴基斯坦矿区分裂组织袭击后续：Barrick 暂停 Reko Diq 项目运营
 
-42 岁厨师 Jie Cai Liang 于 11 月 25 日在地铁遭袭击后颅骨骨折、脑出血，医治无效身亡。三名涉案青少年（含一名 12 岁男孩）已被拘押，其家属决定捐献他的器官。
+昨日俾路支省矿区营地遇袭事件持续发酵。加拿大矿业巨头巴里克黄金（Barrick）宣布暂停巴基斯坦 Reko Diq 铜金项目运营——武装分子此前杀害 8 名人质，包括一名澳大利亚人与两名南非人。伤员在奎达医院接受救治，巴方安全部队仍在事发区域展开行动。
 
-📎 [阅读原文](https://www.firstpost.com/world)
+📎 [阅读原文](https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8)
 
-### 布基纳法索宣布退出全球采掘业透明度倡议（EITI）
+### 美股开启 "23/5" 全天候交易时代，华尔街并不都买账
 
-布基纳法索正退出旨在促进采掘业收入透明的国际组织"采掘业透明度行动计划"（EITI），成为最新一个脱离该倡议的非洲国家。
+从本周日起，美股交易时间扩展为每周五天、每天 23 小时（周日傍晚至周五傍晚）。监管与交易所称此举让散户能与全球市场同步，但不少华尔街人士担忧流动性碎片化、做市成本上升与系统稳定性风险。
 
-📎 [阅读原文](https://www.africanews.com)
+📎 [阅读原文](https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it)
+
+### 特朗普以约翰·韦恩之名重新命名两处加州地标
+
+在橙县机场移除约翰·韦恩命名引发争议后，特朗普宣布将两处加州地标志性重新以这位西部片明星命名，并称机场改名决定"糟糕透顶"。这一决定再度点燃关于历史人物纪念与政治立场的公共争论。
+
+📎 [阅读原文](https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change)
+
+### 前 ISIS 战士在明尼阿波利斯重建人生：支持者称他应得第二次机会
+
+30 岁的 Abdelhamid Al-Madioum 在为 ISIS 作战重伤后返回故乡明尼阿波利斯，如今正协助美方反恐工作并试图开始新生活。他的案件引发关于归国极端分子该如何处置的持续辩论。
+
+📎 [阅读原文](https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds)
 
 ---
 
 ## 🇨🇳 国内新闻
 
-### 美国发出风险警告后，在华外企高管担忧加剧
+### 沈海高速福鼎段隧道火灾致 26 人遇难
 
-据美联社报道，中国近期法律与政策变动令外企高管对在华经营风险的担忧升温。美国政府已就技术、数据与资本面临的潜在威胁向企业发出警告。
+据新华社报道，12 月 5 日晚间，沈海高速福鼎段一隧道内一辆卡车起火，浓烟与火势困住后方车辆，一辆长途大巴上 26 名乘客不幸遇难。警方与救援人员连夜在隧道口集结处置，事故原因仍在调查中。
 
-📎 [阅读原文](https://apnews.com/article/china-us-business-foreign-companies-1cdfde65a713be2f74da37affd35b935)
+📎 [阅读原文](https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26)
 
-### 报道：中国 10 月进行太空武器试验，在轨拦截地球发射的导弹
+### 中国航展在即：海军三艘主战舰艇集结珠海
 
-Axios 援引美国官员消息称，中国在 10 月一次试验中从太空发射武器拦截一枚地球发射的导弹，凸显太空军备竞赛升级，也让特朗普"金穹"（Golden Dome）防御计划再受关注。
+澎湃新闻 12 小时前报道，三艘海军主战舰艇已抵达珠海集结，参加本届中国航展的海军多型武器装备至此基本就位。航展期间公众将可近距离参观舰载武器与装备体系展示。
 
-📎 [阅读原文](https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space)
-📎 [阅读原文](https://aviationweek.com/defense/chinas-space-weapon-test-highlights-military-build-us-officials)
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34638171)
 
-### 报告：与中国有关联的黑客疑用 AI 入侵 CIA、FBI 及美国农业部网络
+### 上海马拉松"三十而立"：暖冬中开跑，高温破百年同期纪录
 
-最新报告指与中国有关的黑客组织疑似利用先进 AI 工具入侵美国中央情报局、联邦调查局及农业部等机构网络，多家媒体跟进报道。
+第 30 届上海马拉松今晨在异常温暖中鸣枪起跑——当日气温打破百年同期纪录，大批选手首次参加"上马"。461 个气象站录得破同期纪录的高温，"12 月穿短袖"成为社交平台热议话题。
 
-📎 [阅读原文](https://www.foxnews.com/us/china-linked-hackers-likely-behind-ai-driven-breaches-cia-fbi-usda-networks-report)
-📎 [阅读原文](https://www.timesofisrael.com/china-linked-hackers-reportedly-use-ai-to-breach-us-agencies-including-cia-and-fbi/)
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34640554)
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34511489)
 
-### 众议院公布黄仁勋闭门作证笔录，英伟达风波持续发酵
+### 中国驻菲使馆就美驻菲使馆涉南海错误言论表明立场
 
-美国众议院公布了英伟达 CEO 黄仁勋就英伟达丑闻闭门作证的文字记录。此次面谈面向众议院外交事务委员会与中国特设委员会负责人，后续调查仍在推进。
+中国驻菲律宾使馆发布声明，就美国驻菲使馆关于南海的错误言论阐明中方立场，敦促有关方面停止在南海问题上搅动是非。
 
-📎 [阅读原文](https://www.nbcnewyork.com/news/national-international/jensen-huang-closed-door-testimony-house/6579816/)
-
-### 直立人曾生活在中国热带森林：距今 32.4 万至 18.4 万年
-
-新研究显示，直立人（Homo erectus）曾在中国热带森林环境中生存，年代测定为距今 32.4 万至 18.4 万年前，扩展了对该古人类分布与适应能力的认知。
-
-📎 [阅读原文](https://ua.news/en/dovkolo-svitu/homo-erectus-zhiv-u-tropichnikh-lisakh-kitaiu-324-184-tisiachi-rokiv-tomu-sciencedaily)
-
-### 重庆民企百强榜发布：车企、科技巨头与制造商领衔
-
-2026 年重庆百强民企榜单在大渡口区发布，车企、科技企业与制造商占据主导，制造业企业占比达 59 席，创历史新高。
-
-📎 [阅读原文](https://www.ichongqing.info/2026/12/05/automakers-tech-giants-and-manufacturers-lead-chongqings-top-private-companies/)
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34640605)
 
 ---
 
 ## 💼 财经科技
 
-### 华尔街 AI 带动的反弹或正失去动能：科技股指期货齐跌
+### OpenAI 与 Anthropic 联合声明：新发现的密码学漏洞"不构成即时威胁"
 
-《华尔街日报》12 月 5 日报道指，AI 相关科技股此前是美股走强主引擎，如今反弹动能减弱。参考数据显示：US100 报 26,879.2（-2.81%）、US500 报 7,290.4（-1.59%）、US30 报 50,757.3（-0.81%），黄金报 3,790.18 美元（+1.48%）。
+两家 AI 巨头罕见发布联合声明，回应近期引发美国联邦安全机构警觉的密码学研究。双方表示相关漏洞"并非即时威胁"，但将持续评估对加密基础设施的长期影响。
 
-📎 [阅读原文](https://www.instagram.com/reel/DgjFUbHh7N9)
+📎 [阅读原文](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
 
-### 阿布扎比 MBZUAI 人工智能大学迎新董事会，AMD CEO 苏姿丰加盟
+### YouTube 宣布将"纯 AI 生成"曲目排除出订阅分成
 
-穆罕默德·本·扎耶德人工智能大学（MBZUAI）宣布任命新一届董事会，成员包括 AMD CEO 苏姿丰（Lisa Su）及多位阿布扎比人工智能领域高层。
+YouTube 新政策将"完全由 AI 生成"的音乐曲目排除在订阅收入分成之外，但未彻底下架或全面去货币化人工参与的 AI 音乐。此举被视为流媒体平台对 AI 内容变现的首次系统性划线。
 
-📎 [阅读原文](https://oqpoo.com/news/jieyang18177)
+📎 [阅读原文](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
+
+### Intel 确认多代 CPU 存在无法修复的 Hyper-Threading 漏洞
+
+Intel 正式确认第 12/13/14 代（Alder Lake、Raptor Lake、Meteor Lake）处理器的超线程技术存在无法通过微码修复的安全漏洞。该消息登上 Hacker News 热榜（115 分），用户正讨论禁用 HT 的性能与安全权衡。
+
+📎 [阅读原文](https://news.ycombinator.com/item?id=50781892)
+
+### OpenSSH 引入复合后量子签名：ML-DSA 87 / ECDSA p384
+
+OpenSSH 主线新增对复合算法 ML-DSA 87 + ECDSA p384 的支持，在迁移后量子密码的同时保留经典算法作为回退。该提交在 Hacker News 获得 219 分，成为近期安全社区最热话题之一。
+
+📎 [阅读原文](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
+
+### 微软发布 MAI Transcribe 2.5：语音识别新标杆
+
+微软 AI 团队推出 MAI Transcribe 2.5，称其在多语种、噪声环境与长音频转写上刷新业界纪录。该发布在 Hacker News 引发热议（254 分），讨论集中于与 Whisper 系开源模型的对比。
+
+📎 [阅读原文](https://microsoft.ai/news/mai-transcribe-2-5/)
+
+### Pebble 推出 75 美元 AI 智能戒指：把 AI 智能体戴上指尖
+
+Pebble 发布 Index 01 智能戒指（75 美元），主打 AI 智能体交互、笔记与提醒功能，即使不用 AI 功能也能胜任基础记录任务，向 Oura 等高价位的智能戒指市场发起挑战。
+
+📎 [阅读原文](https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/)
 
 ---
 
-📊 **今日摘要**: 10 篇精选文章（晨间更新）
+📊 **今日摘要**: 14 篇精选文章（晚间更新）
 
-- 🌍 国际: 2 篇
-- 🇨🇳 国内: 6 篇
-- 💼 科技: 2 篇
+- 🌍 国际: 4 篇
+- 🇨🇳 国内: 4 篇
+- 💼 科技: 6 篇
 
-*Generated by OpenClaw News Aggregator at 08:20 GMT+8, 数据源: Tavily 实时搜索*
+*Generated by OpenClaw News Aggregator at 20:00 GMT+8, 补充源: NPR / TechCrunch / Hacker News / 澎湃新闻*
 
-*注: 今晨 BBC/CNN/半岛电视台/Ars/Hacker News 等 RSS 源因网络不可达，新华/人民/环球 RSS 无 48h 内新条目，今日内容全部来自 Tavily 实时搜索。晨间 job 的 exec 步骤被 preflight 拒绝，本篇由心跳会话补位生成。*
+*注: 今晚 RSS 抓取（BBC、CNN、半岛电视台、虎嗅、36氪等）因网络 TLS 中断全部失败，已改用 web_fetch 直接抓取 NPR、TechCrunch、Hacker News 与澎湃新闻补齐要闻。*
