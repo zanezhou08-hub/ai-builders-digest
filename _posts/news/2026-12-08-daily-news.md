@@ -9,140 +9,141 @@ section: news
 
 ---
 
-## 🌍 国际新闻
+## 🇨🇳 国内新闻
 
-### 美国政府停摆进入倒计时，两党拨款谈判只剩最后数日
+### 张国清以副总理身份兼任上海市委书记
 
-美国联邦政府再度逼近停摆关口：国会两党围绕拨款法案的谈判进入最后冲刺。NPR 时事通讯指出，新任以色列总理艾森科特（Gadi Eisenkot）组阁成功、参议院民主党领袖舒默（Chuck Schumer）宣布不再寻求连任等重磅消息，与政府停摆、英伟达调查一起构成今晨美国政坛的密集议程。
+上海召开全市领导干部会议，中央组织部部长石泰峰宣布中央决定：国务院副总理张国清兼任中共上海市委书记。此前陈吉宁落马被查，张国清周一表态称"陈吉宁被查彰显反腐败无禁区、全覆盖、零容忍"。联合早报学者分析认为，此番安排意在换届前求稳。同日，海南副省长巴特尔出任自然资源部党组书记。
 
-📎 [美国政府再临停摆关口（早报）](https://www.zaobao.com.sg/news/world/story20261208-10120200)
-📎 [NPR Up First 时事通讯](https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz)
+📎 [上海市召开全市领导干部会议（澎湃）](https://www.thepaper.cn/newsDetail_forward_34647385)
+📎 [张国清兼任上海市委书记（联合早报）](https://www.zaobao.com.sg/news/china/story20261208-10119355)
+📎 [张国清：反腐败无禁区、全覆盖、零容忍](https://www.zaobao.com.sg/news/china/story20261207-10119289)
+📎 [巴特尔任自然资源部党组书记](https://www.zaobao.com.sg/news/china/story20261208-10122255)
 
-### 英伟达"黄仁勋听证会"风波：法务长证词曝光，议员疑窦更深
+### 中共政治局会议定调明年经济"稳中求进"
 
-英伟达案持续发酵：美国众议院议员在听取英伟达法务长的证词后，对 CEO 黄仁勋的说法产生更多疑问。与此同时，美国商务部长将就英伟达晶片走私风波接受国会质询；TechCrunch 独家报道披露，英伟达与北京监管机构之间的一份"秘密协议"帮助中国 AI 实验室追赶——DeepSeek 称其训练前沿大模型所用技术即受惠于此。
+政治局会议为明年经济工作定调，强调"坚持稳中求进、以进促稳"，突出就业优先和换届纪律。野村分析指出，鉴于中共领导层即将换届，未来一年半经济刺激力度料趋于保守。
 
-📎 [英伟达法务长证词曝光（早报）](https://www.zaobao.com.sg/news/world/story20261208-10120195)
-📎 [美商务部长将接受国会质询（早报）](https://www.zaobao.com.sg/news/world/story20261207-10117459)
-📎 [英伟达与北京的"秘密协议"（TechCrunch）](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)
+📎 [政治局会议定调明年经济（联合早报）](https://www.zaobao.com.sg/finance/china/story20261207-10119025)
+📎 [澎湃社论：坚持稳中求进、以进促稳](https://www.thepaper.cn/newsDetail_forward_34646665)
+📎 [野村：刺激力度料趋保守](https://www.zaobao.com.sg/news/china/story20261207-10117569)
 
-### 特斯拉与 SpaceX 取消合并谈判，估值谈不拢
+### 国安部通报：3.8万余份孕妇血样被走私出境
 
-马斯克旗下两大公司之间的合并谈判宣告取消：双方在估值问题上未能达成一致，至少暂时搁置合并计划。NPR 与早报均有报道。另据早报，马斯克押注人形机器人被视为特斯拉未来的最大豪赌。
+国家安全部通报，3.8万余份孕妇血样被走私出境，指这是"对国家人类遗传资源的侵害"，相关案件引发对生物数据安全的关注。
 
-📎 [特斯拉与 SpaceX 终止合并谈判（早报）](https://www.zaobao.com.sg/news/world/story20261207-10119179)
-📎 [NPR：Tesla and SpaceX call off a merger](https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off)
-📎 [马斯克押注人形机器人（早报）](https://www.zaobao.com.sg/news/world/story20261207-10114941)
+📎 [国安部通报（澎湃）](https://www.thepaper.cn/newsDetail_forward_34649696)
 
-### NASA 罗曼太空望远镜发布首批影像
+### 涉海外中国人两案进展：纽约围殴致死案两嫌犯被控谋杀；驻日使馆就中国女性被打致颅脑损伤交涉
 
-NASA 南希·格雷斯·罗曼太空望远镜（Roman Space Telescope）传回首批图像，以前所未有的视角捕捉宇宙图景，被视为哈勃与韦伯之外的又一主力观测平台。
+纽约中国厨师梁杰财遭围殴身亡案中，两名嫌疑人被控谋杀罪，两人此前已被捕15次，纽约前总警司呼吁降低定罪年龄，案件震动中美舆论。另有一名中国女性在日本遭殴打至颅脑损伤，我驻日使馆已向当地警方提出交涉。
 
-📎 [NASA Roman 首批影像](https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos)
+📎 [两嫌疑人被控谋杀罪（澎湃）](https://www.thepaper.cn/newsDetail_forward_34650122)
+📎 [前警司呼吁降低定罪年龄](https://www.thepaper.cn/newsDetail_forward_34648151)
+📎 [驻日使馆交涉](https://www.thepaper.cn/newsDetail_forward_34653238)
 
-### 其他国际要闻
+### 11月外贸4.99万亿元，进口增速快于出口；寒潮"满30减20"来袭
 
-- **联邦法院叫停"USAID 文件"公布**：法院裁定阻止特朗普政府公布未删节的"USAID 文件"。[NPR](https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid)
-- **德国极右翼 AfD 首次参与执政**：德国选择党（AfD）即将在萨克森-安哈尔特州首次进入政府，抵抗力量也在集结。[NPR](https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund)
-- **马来西亚遣返 1450 名缅甸国民**：包括儿童在内的大规模遣返引发安全担忧。[NPR](https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears)
-- **特朗普再施压美联储要求大幅降息**：[早报](https://www.zaobao.com.sg/news/world/story20261207-10117398)
-- **乌军总司令称前线趋稳，无需对俄让步**：[早报](https://www.zaobao.com.sg/news/world/story20261207-10117166)
-- **日本九州暴雨破 12 月纪录**：福冈国际马拉松近 80 年来首次取消。[早报](https://www.zaobao.com.sg/news/world/story20261207-10117340)
-- **美媒：特朗普政府挪用 TikTok 数亿和解金改造华盛顿**：[早报](https://www.zaobao.com.sg/news/world/story20261207-10118437)
-- **欧洲反对数据中心扩建声浪升高**：[早报](https://www.zaobao.com.sg/news/world/story20261207-10080356)
+据环球时报，中国11月外贸总额达4.99万亿元人民币，进口增长快于出口。同日强寒潮南下，多地气温开启"跳水比赛"。中国科学院另就网传"中国天眼"付费参观发布情况通报。
+
+📎 [11月外贸数据（GT）](https://www.globaltimes.cn/page/202612/1375837.shtml)
+📎 [寒潮"满30减20"（澎湃）](https://www.thepaper.cn/newsDetail_forward_34649888)
+📎 [天眼付费参观通报（澎湃）](https://www.thepaper.cn/newsDetail_forward_34647314)
 
 ---
 
-## 🇨🇳 国内新闻
+## 🌍 国际新闻
 
-### 中共中央政治局会议定调明年经济："稳中求进"，强调就业优先
+### NASA 罗曼太空望远镜发布首批图像
 
-中央政治局召开会议研究部署明年经济工作，明确"稳中求进"总基调，强调就业优先战略和换届纪律，并要求努力稳住房地产市场。野村分析认为，中共领导层换届前后，未来一年半经济刺激力度料趋于保守。
+NASA 在美国地球物理学会年会上公布了南希·格蕾丝·罗曼太空望远镜（Roman Space Telescope）的首批图像，以空前的广角视野捕捉宇宙。另据环球时报，中国物理学家黄燕平入选《自然》2026年度十大人物（Nature's 10）。
 
-📎 [政治局会议定调明年经济（早报）](https://www.zaobao.com.sg/news/world/story20261207-10119025)
-📎 [努力稳住房地产市场（早报）](https://www.zaobao.com.sg/news/china/story20261207-10116712)
-📎 [习近平：把就业优先战略摆在突出位置（早报）](https://www.zaobao.com.sg/news/china/story20261207-10117061)
-📎 [野村：换届前刺激力度趋保守（早报）](https://www.zaobao.com.sg/news/china/story20261207-10117569)
+📎 [Roman 望远镜首批图像（NPR）](https://www.npr.org/2026/12/07/nx-s1-6063448/first-images-from-nasas-roman-space-telescope-capture-the-universe-like-never-before)
+📎 [Roman 望远镜发布首批图像（Solidot）](https://www.solidot.org/story?sid=86113)
+📎 [黄燕平入选 Nature's 10（GT）](https://www.globaltimes.cn/page/202612/1375825.shtml)
 
-### 张国清兼任上海市委书记，学者解读"换届前求稳"
+### 美国司法与行政分支多线博弈
 
-中共中央决定：国务院副总理张国清兼任上海市委书记，上海召开全市领导干部会议宣布中央决定。学者分析认为，此举意在换届前求稳。另据早报，张国清在讲话中称陈吉宁被查彰显反腐败"无禁区、全覆盖、零容忍"。
+联邦法院阻止特朗普政府继续公布未删节的"USAID文件"（其中含官员及合作伙伴姓名）；白宫证实计划动用与 TikTok 和解所得的3亿美元修建特朗普拱门，批评者称其违法；最高法院则正在审理亚利桑那州大规模清理选民名册权的边界案件。经济方面，多数经济学家警告美国人口下降威胁繁荣，白宫却对此表示庆祝。
 
-📎 [张国清兼任上海市委书记（早报）](https://www.zaobao.com.sg/news/china/story20261208-10119355)
-📎 [上海召开全市领导干部会议（澎湃）](https://www.thepaper.cn/newsDetail_forward_34647385)
-📎 [张国清谈陈吉宁案（早报）](https://www.zaobao.com.sg/news/china/story20261207-10119289)
+📎 [法院叫停"USAID文件"公布（NPR）](https://www.npr.org/2026/12/07/nx-s1-6063435/federal-court-blocks-trump-administrations-posting-of-unredacted-usaid-files)
+📎 [TikTok 和解金修拱门引争议（NPR）](https://www.npr.org/2026/12/07/nx-s1-6063437/trump-wants-to-fund-his-arch-with-tiktok-settlement-money-critics-call-it-illegal)
+📎 [最高法院审理选民登记案（NPR）](https://www.npr.org/2026/12/08/nx-s1-6063490/a-supreme-court-case-tests-the-limits-of-a-states-power-over-voter-registration)
+📎 [人口下降之争（NPR）](https://www.npr.org/2026/12/08/nx-s1-6063489/economists-say-u-s-population-loss-threatens-prosperity-why-is-the-white-house-celebrating)
 
-### 中国连续 25 个月增持黄金，11 月外汇储备下降
+### 特斯拉与 SpaceX 合并计划取消——至少暂时
 
-中国央行黄金增持步伐不停，已连续 25 个月增持黄金；同期 11 月外汇储备环比下降。医保领域亦有新政：个人账户跨省共济全面支持跨省就医购药使用。
+NPR 报道，特斯拉与 SpaceX 取消了酝酿中的合并计划，至少暂时搁置。该合并本将进一步巩固马斯克对两家公司的控制。另据 IT之家，特斯拉已解散 4680 电池团队，人员分流至其他部门。马斯克本人则回应"万亿美元身家"：那不代表银行账户里有1万亿美元现金，并称 AI 和机器人将缩小贫富消费差距。
 
-📎 [连续 25 个月增持黄金（早报）](https://www.zaobao.com.sg/news/china/story20261207-10118250)
-📎 [医保个人账户跨省共济（澎湃）](https://www.thepaper.cn/newsDetail_forward_34644547)
+📎 [Tesla 与 SpaceX 取消合并（NPR）](https://www.npr.org/2026/12/07/nx-s1-6063440/tesla-and-spacex-call-off-a-merger-at-least-for-now)
+📎 [4680 电池团队解散（IT之家）](https://www.ithome.com/)
 
-### 其他国内要闻
+### IShowSpeed 中国行再爆红，6300万次观看
 
-- **绍伊古赴华出席会议**：俄联邦安全会议秘书绍伊古抵华。[早报](https://www.zaobao.com.sg/news/china/story20261208-10120308)
-- **"中国天眼"付费参观传闻，中科院发布通报**：[澎湃](https://www.thepaper.cn/newsDetail_forward_34647314)
-- **11 月 CPI 同比增速或小幅回落**：[澎湃](https://www.thepaper.cn/newsDetail_forward_34646277)
-- **中国男子在东京推人坠轨致死案**：外交部回应称中国没有"仇日教育"。[澎湃](https://www.thepaper.cn/newsDetail_forward_34645592)
-- **香港经济增速可达 4.8%**：财政司长陈茂波表示明年前景正面。[早报](https://www.zaobao.com.sg/news/china/story20261207-10119429)
-- **中国电信香港 AI 智算中心 12 月投产**：为港大模型训练提供算力。[早报](https://www.zaobao.com.sg/news/china/story20261207-10117059)
+网红 IShowSpeed 重返中国，说中文、为街头美食翻跟头，相关内容累计获得6300万次观看，成为海外社交媒体上的现象级传播事件。
+
+📎 [IShowSpeed 中国行（GT）](https://www.globaltimes.cn/page/202612/1375803.shtml)
 
 ---
 
 ## 💼 科技新闻
 
-### 蓝色起源完成 100 亿美元融资，OpenAI、英伟达参投
+### 字节跳动组织架构调整：CEO 梁汝波兼任大模型负责人
 
-贝索斯旗下蓝色起源（Blue Origin）完成 100 亿美元融资，投资方包括 Coatue、英伟达、OpenAI 及多家投行与风投，为其成立以来首笔大规模外部融资。这是商业航天领域近年来最大规模融资之一。
+字节跳动今日宣布新一轮组织架构调整：CEO 梁汝波兼任大模型负责人，在保持业务线相对独立的同时加强产品与技术驱动，推动"产品与技术职能化"，以适应 AI 快速发展带来的挑战。
 
-📎 [TechCrunch 报道](https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/)
+📎 [字节跳动架构调整（IT之家）](https://www.ithome.com/)
 
-### 微软承认 AI"稍稍落后"于 OpenAI、Anthropic：有意而为之
+### TechCrunch 揭秘：英伟达与北京监管方的"秘密交易"帮助中国 AI 实验室追赶
 
-微软罕见公开承认自家 AI 模型略逊于 OpenAI 与 Anthropic 的顶尖模型，并表示这是战略选择。同日，Anthropic 发布报告称智能体可推动更多新研究出现，但未必能直接提升生产力。
+TechCrunch 独家报道，DeepSeek 表示其在2024年训练前沿大模型时使用了英伟达与中国监管机构之间一项秘密安排所涉及的技术。这一消息正值黄仁勋在美国国会接受质询、英伟达对华出口审查风暴持续之际，或进一步加剧争议。
 
-📎 [微软承认 AI 落后（IT之家）](https://www.ithome.com/1/038/321.htm)
-📎 [Anthropic 智能体研究报告（IT之家）](https://www.ithome.com/1/038/324.htm)
+📎 [英伟达秘密交易报道（TechCrunch）](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)
 
-### 阿里巴巴发布 AI 视频模型 HappyWan：单次直出 45 秒视频
+### 欧盟将 AWS 与 Azure 列为《数字市场法》"守门人"
 
-阿里推出 AI 视频生成模型 HappyWan，支持单次生成 45 秒视频，API 定价最低每秒 0.3 元，主打低成本长视频生成。英伟达方面则在 NeurIPS 携 150+ 项 AI 成果亮相，斩获全球顶会最佳论文。
+欧盟委员会宣布将亚马逊 AWS 和微软 Azure 列为"守门人"（Gatekeeper），两家云巨头须遵守《数字市场法》义务，云计算市场反垄断监管再度收紧。
 
-📎 [阿里 HappyWan（IT之家）](https://www.ithome.com/1/038/316.htm)
-📎 [英伟达 150+ 项 AI 成果（IT之家）](https://www.ithome.com/1/038/313.htm)
+📎 [AWS/Azure 成"守门人"（IT之家）](https://www.ithome.com/)
 
-### DoorDash 泄露 2.73 亿用户地址；Agent 点餐与无人机配送齐上阵
+### CrowdStrike 披露：黑客借 AI 连续攻破三家企业，最短6分钟破解加密程序
 
-DoorDash 遭数据泄露，超过 2.73 亿用户的地址信息外泄；同日 DoorDash 还宣布与 Instinct 合作推出 Agent 下单配送、与 Wing 扩展无人机配送至 10 个都会区 50 个社区（2027 年落地）——安全与自动化两条线同时上新闻。
+CrowdStrike 披露一起涉及 AI 的连环攻击案例：一名攻击者借助 AI 连续攻破三家企业，一次比一次快，最短仅6分钟便破解加密程序——AI 驱动攻击的速度提升令安全界警觉。另据 Solidot，韩国支付服务 PAYCO 570万用户信息泄露。
 
-📎 [DoorDash 数据泄露（TechCrunch）](https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/)
-📎 [Agent 下单配送（TechCrunch）](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/)
-📎 [无人机配送扩张（TechCrunch）](https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/)
+📎 [AI 连环攻击（IT之家）](https://www.ithome.com/)
+📎 [PAYCO 数据泄露（Solidot）](https://www.solidot.org/story?sid=86110)
 
-### 纽约时报 3.3 亿美元收购 Letterboxd
+### 八成科技从业者：AI 增加了工作量和工作压力
 
-《纽约时报》宣布以 3.3 亿美元收购电影社交平台 Letterboxd，平台将保持免费访问 + 付费订阅的现有模式。加密货币方面，比特币价格暴跌令 Trump Media 陷入被动——其向 Coinbase 借入的 4.5 亿美元质押贷款已触发追加保证金通知。
+一项调查显示，八成科技行业从业者认为 AI 增加了他们的工作量和工作压力——"提效工具"在一线的真实体验与宣传形成反差。同日，OpenAI 承认此前"减少用户姓名使用频率"的调整矫枉过正，正在修复 ChatGPT 不愿主动称呼用户姓名的问题。
 
-📎 [NYT 收购 Letterboxd（TechCrunch）](https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/)
-📎 [Trump Media 的比特币困局（TechCrunch）](https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/)
+📎 [AI 工作量调查（Solidot）](https://www.solidot.org/story?sid=86112)
+📎 [OpenAI 修复称呼问题（IT之家）](https://www.ithome.com/)
 
-### 其他科技要闻
+### 蓝色起源完成100亿美元融资；贝索斯太空野心再获输血
 
-- **OpenAI 申请驳回校园枪击案诉讼**：称没有义务向警方预警。[IT之家](https://www.ithome.com/1/038/326.htm) / [TechCrunch](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/)
-- **ChatGPT、Claude 等 AI 应用将登陆苹果 HomeView**：[IT之家](https://www.ithome.com/1/038/320.htm)
-- **小米 18 定档 12 月 10 日发布**：[IT之家早报](https://www.ithome.com/1/038/319.htm)
-- **Allstate CEO 称大规模技术中断"必要且有意为之"**：[TechCrunch](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
-- **量子钻石显微镜有望窥探大脑内部**：Lucid Matter 研发中。[TechCrunch](https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/)
-- **Suno 推出 AI 音乐新标签，重新定义"AI 生成音乐"**：[TechCrunch](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/)
-- **23/5 全天候美股交易将如何改变市场**：[NPR](https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets)
+贝索斯的蓝色起源完成其首笔引入外部主导投资方的100亿美元融资，出资方包括 Nvidia、OpenAI、Coatue 及多家投行与风投。其他融资动态：AI 推理加速初创 Inco AI 获4500万美元融资；AI 内容创作平台 Higgsfield 估值四个月翻两倍、接近150亿美元。
+
+📎 [蓝色起源百亿融资（TechCrunch）](https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/)
+📎 [Inco AI 融4500万美元（TechCrunch）](https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/)
+📎 [Higgsfield 估值逼近150亿（IT之家）](https://www.ithome.com/)
+
+### 纽约时报收购 Letterboxd；英国青少年社媒禁令定档2027年5月
+
+《纽约时报》收购影评社区 Letterboxd，承诺保持免费。英国禁止16岁以下青少年访问社交媒体的禁令将于2027年5月生效。微软则宣布允许用户通过 Google 或苹果账号登录 Xbox。
+
+📎 [NYT 收购 Letterboxd（Solidot）](https://www.solidot.org/story?sid=86107)
+📎 [英国社媒禁令时间表（Solidot）](https://www.solidot.org/story?sid=86109)
+📎 [Xbox 开放第三方登录（Solidot）](https://www.solidot.org/story?sid=86111)
 
 ---
 
-📊 **今日摘要**: 6 大专题 + 24 条快讯
+📊 **今日摘要**: 22 篇精选文章
 
-- 🌍 国际: 停摆倒计时、英伟达调查、Tesla/SpaceX 合并告吹、NASA 罗曼望远镜
-- 🇨🇳 国内: 政治局定调明年经济、张国清兼任上海书记、连续增持黄金
-- 💼 科技: 蓝色起源百亿融资、微软承认 AI 落后、阿里 HappyWan、DoorDash 泄露
+- 🇨🇳 国内: 8 篇
+- 🌍 国际: 5 篇
+- 💼 科技: 9 篇
 
-*Generated by OpenClaw News Aggregator at 08:04 GMT+8*
+*Generated by OpenClaw News Aggregator at 20:10 GMT+8 | 晚间版*
+
+*数据来源: NPR / 联合早报 / 澎湃新闻 / IT之家 / Solidot / TechCrunch / Global Times*
