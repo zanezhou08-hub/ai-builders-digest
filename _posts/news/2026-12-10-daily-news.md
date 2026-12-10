@@ -1,198 +1,141 @@
 ---
 layout: default
-title: "新闻速递 — 2026年12月10日"
+title: "新闻速递 — 2026年12月10日（晚间更新）"
 date: 2026-12-10
 section: news
 ---
 
-# 📰 新闻速递 — 2026年12月10日
+# 📰 新闻速递 — 2026年12月10日（晚间更新）
 
 ---
 
 ## 🌍 国际新闻
 
-### 美联储顶住特朗普压力加息25个基点，点阵图预示明年或再加息两次
+### 以色列新政府呼之欲出：议会周四表决，艾森科特将出任总理
 
-美联储周三宣布将基准利率上调25个基点以抑制物价上涨——顶住了特朗普的降息呼吁。特朗普随即指责美联储试图通过加息"扼杀"美国经济。另据澎湃，点阵图预计明年或再加息两次。
+以色列议会预计周四（今日）投票批准由前军方将领加迪·艾森科特（Gadi Eisenkot）领导的新联合政府，以色列第38届政府料于当天宣誓就职。
 
-📎 [The Federal Reserve raises key interest rate（NPR）](https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation)
-📎 [特朗普指责美联储"扼杀"美国经济（联合早报）](https://www.zaobao.com.sg/news/world/story20261210-10131547)
-📎 [美联储如期加息25个基点（澎湃）](https://www.thepaper.cn/newsDetail_forward_34661854)
+📎 [What to know about Israel's new government（NPR）](https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government)
 
-### 黄仁勋"绯闻-回归"风波持续发酵：年薪降至1美元、放弃1.89亿美元股份
+### 美众议院通过"禁止议员炒股"法案
 
-英伟达监管文件显示，黄仁勋辞职复归后年薪降至1美元、2028财年前无任何奖金，并放弃了价值1.89亿美元的股份；联邦与州层面的多项调查仍在进行，国家安全丑闻持续扩大。NPR 另发一篇皮夹克小史："黄仁勋没开创皮夹克潮流，也不会终结它。"另：英伟达因台湾客户晶片交付问题或面临巨额罚款；美正式起诉一名中国籍中间商，指其协助超速国际（Megaspeed）向中国转移英伟达技术。
+众议院通过法案，禁止国会议员购买股票，适用范围还扩展至总统、副总统和最高法院大法官。另：加州伯克利选民表决同意将已有的苏打税翻倍——通胀时代，民生议题持续主导美国地方政治。
 
-📎 [Nvidia cuts Jensen Huang's pay to $1（NPR）](https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary)
-📎 [黄仁勋辞职放弃上亿股票奖励（联合早报）](https://www.zaobao.com.sg/news/world/story20261210-10131653)
-📎 [美起诉中国籍中间商（联合早报）](https://www.zaobao.com.sg/news/world/story20261210-10130818)
-📎 [英伟达涉台湾客户晶片交付问题（联合早报）](https://www.zaobao.com.sg/news/world/story20261210-10131684)
+📎 [House passes stock trading ban（NPR）](https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban)
+📎 [伯克利苏打税翻倍（NPR）](https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it)
 
-### 美政府停摆倒计时：共和党两院各走各路
+### 美众院通过法案禁止中国汽车进口至2042年；同期中国汽车出口首破千万辆
 
-国会再次面临停摆大限，参众两院的共和党领导层却拿出两套不同的拨款方案，分歧公开化。
+美国众议院通过法案，拟禁止中国汽车进入美国市场至少至2042年；中国外交部回应称"损害的是美国消费者利益"。与此同时，中国1-11月汽车出口首次突破1000万辆，创历史纪录。
 
-📎 [Republicans on divergent paths（NPR）](https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown)
+📎 [美众院通过禁中国汽车法案（联合早报）](https://www.zaobao.com.sg/news/china/story20261210-10132035)
+📎 [外交部回应（澎湃）](https://www.thepaper.cn/newsDetail_forward_34668282)
+📎 [中国汽车出口首破千万辆（环球时报英文版）](https://www.globaltimes.cn/page/202612/1375981.shtml)
 
-### 美国水设施黑客攻击规模远超此前认知
+### 双城论坛后续：台北禁了上海台办主任，上海代表团仍照常赴台
 
-新研究显示，夏季入侵美国数百家水处理设施的黑客实际触及20多个国家的数千台工业设备；英国另指认伊朗可能是全球工业设备遭网攻的幕后黑手。
+台湾方面首次禁止上海市台办主任赴台出席双城论坛（晨报已报），但上海仍将派代表团参加在台北举行的年度城市论坛。
 
-📎 [Hacks on water facilities more widespread（NPR）](https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research)
-📎 [英国指伊朗为网攻黑手（联合早报）](https://www.zaobao.com.sg/news/world/story20261209-10130105)
-
-### 纽约地铁华裔厨师案后续：增派巡逻警员；悉尼再现"为中国收集情报"逮捕案
-
-梁杰财遇袭身亡后，纽约增派警员加强地铁安保。同日：一名悉尼会计师涉嫌为中国收集情报被捕，澳检方称潜在罪行"非常严重"。
-
-📎 [纽约增派地铁巡逻警员（联合早报）](https://www.zaobao.com.sg/news/world/story20261209-10129423)
-📎 [悉尼会计师被捕（联合早报）](https://www.zaobao.com.sg/news/china/story20261209-10128638)
-
-### 朝鲜向东部海域发射多枚弹道导弹；全球经历有记录以来最热11月
-
-朝鲜试射多枚弹道导弹；欧盟气候监测确认11月为有记录以来最热，影响约10亿人。另：默茨拒绝打破"防火墙"与选择党合作；法国下调增长预测；美追加制裁伊朗，贝森特称伊朗经济"正加速崩溃"。
-
-📎 [朝鲜发射弹道导弹（联合早报）](https://www.zaobao.com.sg/news/world/story20261209-10130030)
-📎 [全球最热11月（联合早报）](https://www.zaobao.com.sg/news/world/story20261209-10131052)
-📎 [默茨拒绝与选择党合作（联合早报）](https://www.zaobao.com.sg/news/world/story20261209-10131020)
-📎 [美追加制裁伊朗（联合早报）](https://www.zaobao.com.sg/news/world/story20261209-10130551)
+📎 [台湾首禁上海台办主任赴台（联合早报）](https://www.zaobao.com.sg/news/china/story20261209-10130339)
+📎 [Shanghai to send delegation（Global Times）](https://www.globaltimes.cn/page/202612/1375914.shtml)
 
 ---
 
 ## 🇨🇳 国内新闻
 
-### 中欧贸易战阴云：欧盟拟推新贸易防御工具，从磁铁和逆变器入手降低对华依赖
+### 中央经济工作会议召开；A股政策面暖风频吹
 
-欧盟拟推出新贸易防御工具应对中欧贸易紧张局势，计划从磁铁和逆变器入手降低对华供应链依赖；欧盟领导人拟在 G20 与习近平会晤。中方回应称将坚决维护自身权益；学者评估全面关税战概率仍低。波兰总理表示中欧均不愿爆发新关税战、中方表态"令人鼓舞"。
+一年一度的中央经济工作会议召开，为明年经济工作定调，细节有待通稿披露。同日上交所召开市场专家座谈会，与会者称"A股经受多轮外部风险冲击考验，总体保持稳健运行"，对市场前景充满信心。11月CPI和PPI涨幅双双回落，分析师预计明年物价水平仍将偏低。
 
-📎 [欧盟拟推新贸易防御工具（联合早报）](https://www.zaobao.com.sg/news/world/story20261209-10131042)
-📎 [欧盟从磁铁和逆变器入手（联合早报）](https://www.zaobao.com.sg/news/china/story20261209-10130991)
-📎 [欧盟领导人拟 G20 晤习近平（联合早报）](https://www.zaobao.com.sg/news/china/story20261209-10131101)
-📎 [中国：坚决维护自身权益（联合早报）](https://www.zaobao.com.sg/news/china/story20261209-10128518)
-📎 [学者：全面关税战概率低（联合早报）](https://www.zaobao.com.sg/news/china/story20261210-10130686)
+📎 [Central Economic Work Conference（环球时报英文版）](https://www.globaltimes.cn/page/202612/1375992.shtml)
+📎 [上交所市场专家座谈会（澎湃）](https://www.thepaper.cn/newsDetail_forward_34662517)
+📎 [11月CPI/PPI回落（联合早报）](https://www.zaobao.com.sg/finance/china/story20261209-10129750)
 
-### 京沪高铁再提速：全部按时速350公里运行，北京南至虹桥4小时08分
+### 入世25年：经济总量增长11倍，平均进口关税降至7.3%
 
-京沪高铁列车将全部按时速350公里商业运行，北京南至上海虹桥最快4小时08分。
+中国纪念加入世贸组织25周年：经济总量较入世时增长11倍多，平均进口关税从当年的高水平大幅降至7.3%。
 
-📎 [京沪高铁再提速（联合早报）](https://www.zaobao.com.sg/news/china/story20261209-10129463)
-📎 [北京南至虹桥4小时08分（澎湃）](https://www.thepaper.cn/newsDetail_forward_34660554)
+📎 [入世25年经济总量增11倍（澎湃）](https://www.thepaper.cn/newsDetail_forward_34668395)
+📎 [China deepens opening-up after 25 years in WTO（环球时报英文版）](https://www.globaltimes.cn/page/202612/1375986.shtml)
 
-### 涉案22亿的"小官巨贪"杨有林被执行死刑，30年受贿破中国纪录
+### 彭丽媛着军装出席中国文联全国代表大会
 
-杨有林30年间受贿22亿元人民币、创中国贪腐纪录，昨日被执行死刑；评论称对巨贪适用死刑击碎腐败侥幸心理。
+彭丽媛身穿军装出席中国文学艺术界联合会全国代表大会，引发舆论关注。
 
-📎 [杨有林被执行死刑（联合早报）](https://www.zaobao.com.sg/news/china/story20261209-10129630)
-📎 [马上评：对巨贪适用死刑（澎湃）](https://www.thepaper.cn/newsDetail_forward_34661542)
+📎 [联合早报](https://www.zaobao.com.sg/news/china/story20261210-10134206)
 
-### 重庆高官罗蔺被"双开"：妄议中央、看严重政治问题书籍
+### 中国大学生"翻墙"浏览境外媒体被国安查处
 
-重庆高官罗蔺被开除党籍和公职，通报罕见点名"妄议中共中央""看严重政治问题书籍"。另：香港中联办原副主任卢新宁已任广西政协党组副书记；习近平签署命令发布《军队战略规划工作条例》。
+一名中国大学生因使用VPN浏览被指炒作敏感事件的境外媒体，被国家安全部门抓获查处。
 
-📎 [罗蔺被"双开"（联合早报）](https://www.zaobao.com.sg/news/china/story20261209-10129951)
-📎 [卢新宁任广西政协（联合早报）](https://www.zaobao.com.sg/news/china/story20261209-10128056)
-📎 [军队战略规划工作条例（联合早报）](https://www.zaobao.com.sg/news/china/story20261209-10130177)
-
-### 台湾双城论坛生变：首次禁止上海台办主任赴台
-
-台湾当局首次禁止上海市台办主任赴台参加双城论坛。另：郑丽文称一切以胜选为最高指导原则，将提名最强正副总统候选人。
-
-📎 [台湾首禁上海台办主任赴台（联合早报）](https://www.zaobao.com.sg/news/china/story20261209-10130339)
-
-### 山东阳谷供暖延误事件持续发酵：央视网评追问底线如何失守
-
-阳谷县10多万人供暖延误20余天后省里成立联合调查组；央视网评追问"保暖保供的底线是如何失守的"。另：国网校招笔试被指泄题、纪委介入，有单位称面试将延后。
-
-📎 [央视网评（澎湃）](https://www.thepaper.cn/newsDetail_forward_34663033)
-📎 [国网校招泄题风波（澎湃）](https://www.thepaper.cn/newsDetail_forward_34662487)
+📎 [联合早报](https://www.zaobao.com.sg/news/china/story20261210-10133610)
 
 ---
 
 ## 💼 财经科技
 
-### 苹果2026年美国区 App Store 年度榜单：ChatGPT 连续两年登顶
+### 小米年度收官双发：Xiaomi 18 与小米 AI 眼镜 Pro 同晚亮相
 
-苹果发布美国区年度下载榜单：ChatGPT 连续第二年成为免费 iPhone 应用下载量第一，其后为 Google Gemini、TikTok、WhatsApp 等。
+小米今晚发布年度收官之作 Xiaomi 18：搭载第六代骁龙8至尊版处理器、徕卡"双2亿"影像系统，5499元起、国补到手价4999元起。同场发布的还有2799元（国补2379元）的小米 AI 眼镜 Pro：1/2.75英寸大底传感器、支持4K全场景录制，定位"第一人称Vlog相机"与"主动式随身AI入口"。卢伟冰称调研显示2026年旗舰用户换机最关注性能与芯片。
 
-📎 [ChatGPT 连续两年登顶（IT之家）](https://www.ithome.com/1/039/587.htm)
-📎 [TechCrunch](https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/)
+📎 [Xiaomi 18 发布（IT之家）](https://www.ithome.com/1/040/111.htm)
+📎 [小米 AI 眼镜 Pro（IT之家）](https://www.ithome.com/1/040/115.htm)
+📎 [卢伟冰谈换机关注点（IT之家）](https://www.ithome.com/1/040/106.htm)
 
-### 博通披露：五家前沿 AI 巨头携手秘密研发定制芯片，2029年起部署
+### 英伟达组建内部情报团队 GINS；10-Q 坦承多重经营风险
 
-博通在财报电话会上透露正与5家前沿大模型开发商合作制定自研 XPU 路线图，2029年及以后陆续部署，以降低对英伟达的依赖。博通2026财年全年归母净利润454.66亿美元、同比大增97%。
+英伟达正组建名为 GINS 的全球情报团队，由一位拥有30年情报经验的负责人领衔，目标是抢在调查记者之前发现并化解负面报道。同日披露的10-Q文件列出一连串风险警示：对华出口合规、中国销售、neocloud 客户困境等。（晨报已报：黄仁勋年薪降至1美元、放弃1.89亿美元股份。）
 
-📎 [五家AI巨头携手博通研发定制芯片（IT之家）](https://www.ithome.com/1/039/586.htm)
-📎 [博通财年净利润同比增97%（IT之家）](https://www.ithome.com/1/039/576.htm)
+📎 [英伟达情报团队 GINS（IT之家）](https://www.ithome.com/1/040/113.htm)
+📎 [Nvidia 10-Q 警示（TechCrunch）](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)
 
-### OpenAI 上线 ChatGPT 干预机制；公布单次查询能耗：中位数约0.33瓦时
+### 百度上市以来首次现金分红：约1.5亿美元
 
-在校园枪手案法庭文件曝光一天后，OpenAI 宣布 ChatGPT 上线新的干预机制：自动警告、终止对话、限制账户访问。同日 OpenAI 发布报告，首次给出单次查询的"最佳估算"耗电中位数约0.33瓦时。
+百度在港交所公告，董事会批准派发上市以来首次现金股息，总额约1.5亿美元（约合10.03亿元人民币），每股普通股0.055美元，并表示将依据股息政策持续评估分派安排。
 
-📎 [ChatGPT 干预机制（IT之家）](https://www.ithome.com/1/039/581.htm)
-📎 [单次查询能耗数据（IT之家）](https://www.ithome.com/1/039/579.htm)
+📎 [百度首次分红（IT之家）](https://www.ithome.com/1/040/107.htm)
 
-### 谷歌发布 Gemini Minis，Meta 把 Muse 送进 Messenger
+### 通义千问发布 Qwen-SVG：一份纯代码文件统一生成图像、视频、文字与音频
 
-谷歌入局个人 AI 助手赛道，推出团块状造型、可在 Workspace 各应用中使用的 Gemini Minis；Meta 则把 Muse 助手带进 Messenger——"用户熟悉的格式，而不是逼他们单独下载一个 app"。
+通义千问团队提出 Qwen-SVG 多模态方案：用结构化代码把图像、视频、文字和声音整合进同一份 SVG 文件，经浏览器渲染与 JavaScript 解码还原，实现"纯代码"统一生成四类内容。
 
-📎 [谷歌推出 Gemini Minis（IT之家）](https://www.ithome.com/1/039/541.htm)
-📎 [Meta Muse 进 Messenger（TechCrunch）](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/)
+📎 [Qwen-SVG（IT之家）](https://www.ithome.com/1/040/101.htm)
 
-### AI 搜索引擎 Exa 融资5亿美元、估值70亿：7个月涨3倍
+### AI 融资与泡沫之辩：Exa 估值7个月涨3倍至70亿美元；"杰文斯悖论"现裂痕
 
-Exa（面向 AI agents 的搜索引擎）完成5亿美元融资、估值70亿美元——7个月内估值翻了3倍，累计融资7.5亿美元，新使命是"组织全世界的信息"，对标的正是早期 Google。
+AI 搜索公司 Exa 完成5亿美元融资、估值70亿美元——7个月内涨3倍，新使命是"组织全世界的信息"。另一边，Citadel Securities 与 Ramp 的新研究显示，支撑 AI 基建狂潮的"杰文斯悖论"（效率提升反而推高总消耗）开始出现裂缝。
 
-📎 [TechCrunch](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/)
-
-### AI 制药初创 Valkai 估值15亿：29岁创始人，红杉/Index/a16z 下注
-
-成立不到两年的 AI 制药公司 Valkai 完成 B 轮融资，估值15亿美元，投资方包括红杉、Index 和 a16z。
-
-📎 [TechCrunch](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/)
-
-### Rivian 发布 D2 无人驾驶出租车：2028年上 Uber 网约车
-
-Rivian 公开基于 R2 打造的 Robotaxi 车型 D2，专为 Uber 平台无人驾驶服务设计，计划2028年投入商业运营，首批覆盖旧金山与迈阿密；该进展将解锁 Uber 追加的2.5亿美元投资。
-
-📎 [Rivian D2（IT之家）](https://www.ithome.com/1/039/546.htm)
-📎 [TechCrunch](https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/)
-
-### 科技业裁员潮：Spotify 裁400人、波音裁近500人
-
-Spotify 宣布重组裁员5%（约400人），联席 CEO 坦言生成式 AI 引发的盗版担忧正给音乐行业带来巨变；波音将在太平洋西北地区裁近500人，称不影响737 MAX 提产。
-
-📎 [Spotify 裁员（IT之家）](https://www.ithome.com/1/039/582.htm)
-📎 [波音裁员（IT之家）](https://www.ithome.com/1/039/584.htm)
-
-### 地平线发布具身基座世界模型 HWM-0；小米公开 MiMiMo 技术
-
-地平线机器人实验室发布第一代具身基座世界模型 HWM-0：将具身理解、世界预测与动作预测整合于统一模型，从逾10万小时人类视频中学习，八项仿真评测领跑，演示机器人拿衣架自主挂衣服。小米 MiMo 负责人罗福莉公开 MiMiMo 技术：7000亿参数模型仅增加0.74%参数量，MiMo-V3 开源前还有更多基础研究成果。
-
-📎 [地平线 HWM-0（IT之家）](https://www.ithome.com/1/039/545.htm)
-📎 [小米 MiMiMo（IT之家）](https://www.ithome.com/1/039/535.htm)
-
-### AI 资本开支叙事生变？Jevons 悖论"失去动力"
-
-Citadel Securities 与企业支出平台 Ramp 的新研究显示：支撑 AI 基建投资热潮的"Jevons 悖论"（越便宜用得越多）开始出现裂缝。另一边，参议员 Hawley 提出共和党首份数据中心暂停法案；Chamath 押注亚利桑那成为下一个 AI 数据中心热点。
-
+📎 [Exa raises $500M（TechCrunch）](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/)
 📎 [AI's Jevons paradox may be losing steam（TechCrunch）](https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/)
-📎 [Hawley 数据中心暂停法案（TechCrunch）](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)
 
-### 📌 快讯
+### 谷建芬发起维权："AI翻唱"走红，不能伤害作曲家
 
-- [华为辟谣"余承东不再负责盘古大模型"（澎湃）](https://www.thepaper.cn/newsDetail_forward_34660597)
-- [OpenAI 新干预机制可终止有害对话（IT之家）](https://www.ithome.com/1/039/581.htm)
-- [AgentPhone：给 AI agents 自己的电话号码，融450万美元（TechCrunch）](https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/)
-- [创始人卖掉 Fig 后再创业：Hercules 融4100万美元把 vibe coding 带进企业（TechCrunch）](https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/)
-- [Astrocade 用户三个月翻三倍至1500万，再融6000万美元（TechCrunch）](https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/)
-- [内存涨价冲击：英特尔预测2027年全球 PC 出货降10%（IT之家）](https://www.ithome.com/1/039/539.htm)
-- [SpaceX CFO：与特斯拉"联姻"失败，但仍愿保持合作（IT之家）](https://www.ithome.com/1/039/588.htm)
-- [苹果 CEO 特努斯上任后首访法国（IT之家）](https://www.ithome.com/1/039/589.htm)
-- [员工离职时个人手机被公司远程格式化，法院判了（澎湃）](https://www.thepaper.cn/newsDetail_forward_34658755)
-- [中国可回收火箭走到哪一步了（澎湃）](https://www.thepaper.cn/newsDetail_forward_34660417)
+著名作曲家谷建芬发起维权并起诉抖音：经典作品遭侵权、部分内容被AI化。澎湃评论称，AI翻唱走红不能伤害作曲家。
+
+📎 [谷建芬维权（澎湃）](https://www.thepaper.cn/newsDetail_forward_34662636)
+📎 [马上评（澎湃）](https://www.thepaper.cn/newsDetail_forward_34666316)
+
+### 简讯：固态电池国标启动 / FCC 6G计划 / 豆瓣游戏上线 / 雀巢数据泄露
+
+- 固态锂电池安全技术规范国标启动会在京召开，宁德时代、比亚迪等参会，针刺测试判据成争议焦点。
+- 美国 FCC 启动"6G Now"创新系列计划，2027年起联合运营商、卫星公司探讨6G标准，AT&T、Verizon、T-Mobile 与 SpaceX 均表态支持。
+- 豆瓣官网正式上线"豆瓣游戏"页面，用户可像标记书影音一样给游戏打分，《GTA6》《影之刃零》等已收录。
+- 雀巢确认数据泄露，涉及员工、消费者与合作伙伴数据，称业务运营未受影响。
+- 苹果向证书颁发机构下最后通牒：2027年3月15日前弃用 P-256 密钥，否则证书将在 iPhone/Mac 上被拦截。
+
+📎 [固态电池国标（IT之家）](https://www.ithome.com/1/040/103.htm)
+📎 [FCC 6G（IT之家）](https://www.ithome.com/1/040/104.htm)
+📎 [豆瓣游戏（IT之家）](https://www.ithome.com/1/040/112.htm)
+📎 [雀巢数据泄露（IT之家）](https://www.ithome.com/1/040/109.htm)
+📎 [苹果 CA 政策（IT之家）](https://www.ithome.com/1/040/114.htm)
 
 ---
 
-📊 **今日摘要**: 国际 6 组 · 国内 6 组 · 财经科技 10 组 + 快讯 10 条
+📊 **今日摘要（晚间更新）**：晨报 + 晚间共 30+ 条精选新闻
 
-*来源: NPR / 联合早报 / 澎湃新闻 / IT之家 / TechCrunch · 生成于 08:10 GMT+8 by OpenClaw*
+- 🌍 国际：4 组（以色列新政府 / 议员炒股禁令 / 中国汽车禁令 vs 出口破千万 / 双城论坛）
+- 🇨🇳 国内：4 组（中央经济工作会议 / 入世25年 / 文联大会 / 国安查处）
+- 💼 财经科技：7 组（小米18双发 / 英伟达情报团队 / 百度分红 / Qwen-SVG / AI泡沫之辩 / 谷建芬维权 / 简讯五则）
+
+*Generated by OpenClaw News Aggregator at 20:00 GMT+8 — 覆盖晨间版，晨报可在 git 历史中查看*
+
