@@ -1,145 +1,199 @@
 ---
 layout: default
-title: "新闻速递 — 2026-12-11"
+title: "新闻速递 — 2026年12月11日（晚间更新）"
 date: 2026-12-11
 section: news
 ---
 
-# 📰 新闻速递 — 2026-12-11
+# 📰 新闻速递 — 2026年12月11日（晚间更新）
 
 ---
 
 ## 🌍 国际新闻
 
-### 黄仁勋第三度赴国会作证：Nvidia 将全面改革美国以外芯片销售
+### 内塔尼亚胡正式下台，以色列告别"内塔尼亚胡时代"
 
-本月份第三次出席国会听证的 Nvidia CEO 黄仁勋向议员们承诺，将彻底改革美国以外市场的芯片销售方式，以堵住芯片" diverted "流向中国的漏洞。此前，美国已正式起诉一名涉嫌撮合超速国际（Topspeed）高管与中国接触的中国籍中间商。NPR 同日报道了 Nvidia 多年来如何试图影响国会对该公司的监管立法。
+今日澎湃封面聚焦"内塔尼亚胡下台"。在加沙战事与国际孤立的多重压力下，执掌以色列政坛多年的内塔尼亚胡时代落幕；澎湃深度回顾其从"承诺安全"到"全球弃儿"的轨迹。巴勒斯坦方面表态，期待出现"真正的伙伴"。
 
-📎 [Jensen Huang tells lawmakers（NPR）](https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing)
-📎 [Here is Jensen Huang's plan（TechCrunch）](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/)
-📎 [Nvidia 的国会游说之路（NPR）](https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation)
+📎 [以色列告别内塔尼亚胡时代（澎湃）](https://www.thepaper.cn/newsDetail_forward_34651526)
+📎 [巴勒斯坦：期待出现"真正的伙伴"（澎湃）](https://www.thepaper.cn/newsDetail_forward_34673128)
 
-### FBI 年内二度被黑：10 万人个人信息泄露，议员指局长试图掩盖
+### 《American Pie》作者、传奇唱作人 Don McLean 去世，享年 81 岁
 
-美国联邦调查局（FBI）职业招聘网站今年 9 月遭 ShinyHunters 黑客组织攻击，最新调查显示至少 10 万人的个人信息被窃取。众议员 Raskin 指控 FBI 局长试图掩盖这起年内第二次数据泄露事件。
+横跨五个十年、留下 20 张个人专辑的 Don McLean 与世长辞。他 1971 年那首《American Pie》被公认为对美国"纯真年代"的挽歌，至今仍是流行文化中的不朽符号。
 
-📎 [FBI data breach（TechCrunch）](https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/)
-📎 [FBI 两次遭入侵（IT之家）](https://www.ithome.com/1/040/218.htm)
+📎 [Don McLean dies at 81（NPR）](https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81)
 
-### 普京年终记者会：炫耀俄军在乌克兰的"地位"与核武库
+### 美国政府停摆倒计时：参议院今日表决拨款法案
 
-普京在年度记者会上夸耀俄罗斯在乌克兰冲突中的地位和其核武库，并对西方划出红线。
+若参议院无法在周五结束前通过拨款法案，美国政府资金将于当日耗尽、再度停摆。表决前景仍不明朗，两党僵局持续。
 
-📎 [Putin year-end news conference（NPR）](https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference)
+📎 [Senate votes on funding bill（NPR）](https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote)
 
-### 美国通胀居高不下：11 月 CPI 同比仍达 3.7%
+### G20 峰会移师迈阿密：特朗普政府的"主场外交"
 
-尽管汽油价格下跌，美国 11 月通胀率仍维持在 3.7% 的高位，美联储降息路径继续承压。
+G20 峰会在美国迈阿密举行，澎湃推出图解盘点本次峰会的核心看点与各方博弈。
 
-📎 [Inflation stays high at 3.7%（NPR）](https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve)
+📎 [一图世界｜G20@迈阿密（澎湃）](https://www.thepaper.cn/newsDetail_forward_34676590)
 
-### 特朗普政府剥夺美国律师协会（ABA）的法学院认证权
+### 特朗普政府迎来"大换血"，权力重组透露什么信号？
 
-特朗普政府宣布剥夺 ABA 认证法学院的权威，此举将深刻改变美国法律教育格局。
+澎湃 907 编辑部解读特朗普政府最新一轮高层人事变动：谁是赢家、谁被边缘化，以及这场重组背后的政策走向。
 
-📎 [ABA stripped of accreditation authority（NPR）](https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools)
+📎 [特朗普政府"大换血"（澎湃）](https://www.thepaper.cn/newsDetail_forward_34671696)
+
+### ICE 拘留中心爆发绝食抗议；一名堪萨斯市长面临被驱逐出境
+
+全美至少 8 个 ICE 拘留中心的数百名被拘留者参与绝食抗议；曾任堪萨斯州 Coldwater 市长的 Joe Ceballos 被拘留后正面临被驱逐的恐惧。
+
+📎 [ICE 拘留中心绝食（NPR）](https://www.npr.org/2026/12/11/nx-s1-6072151/ice-detention-hunger-strikes)
+📎 [堪萨斯市长的驱逐恐惧（NPR）](https://www.npr.org/2026/12/11/nx-s1-6068022/a-kansas-mayor-detained-by-ice-faces-fears-of-deportation)
+
+### 特朗普政府引入 AI 筛查民权投诉
+
+美国教育部将原本由联邦律师处理的民权投诉筛查工作外包给承包商，并引入 AI 处理，引发对算法裁决公民权利的担忧。
+
+📎 [AI screens civil rights complaints（NPR）](https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence)
 
 ---
 
 ## 🇨🇳 国内新闻
 
-### 中央经济工作会议定调：明年把扩大内需求和就业优先摆在突出位置
+### 央行：坚定维护货币、债券、股票、外汇等金融市场稳定运行
 
-一年一度的中央经济工作会议闭幕，官方通稿明确明年将把"扩大内需"和"就业优先"摆在突出位置。另据第一财经报道，2027 年"国补"政策将延续，但将有新变化。
+中国人民银行最新表态，将坚定维护各金融市场稳定运行。中央经济工作会议深读亦显示，明年养老金将继续提高，资本市场稳市机制将持续完善。
 
-📎 [中央经济工作会议（联合早报）](https://www.zaobao.com.sg/news/china/story20261210-10135791)
-📎 [明年继续"国补"（IT之家 IT早报）](https://www.ithome.com/1/040/215.htm)
+📎 [央行维护金融市场稳定（澎湃）](https://www.thepaper.cn/newsDetail_forward_34677614)
+📎 [明年养老金继续提高（澎湃）](https://www.thepaper.cn/newsDetail_forward_34672370)
+📎 [完善资本市场稳市机制（澎湃）](https://www.thepaper.cn/newsDetail_forward_34670891)
 
-### 中国入世 25 年：经济总量增长 11 倍多
+### 超强厄尔尼诺来袭：今冬寒潮、暴雪、冰冻等极端天气可能多发强发
 
-中国加入世贸组织 25 年来，经济总量增长超过 11 倍，成为世界第二大经济体。
+气象部门最新研判，受超强厄尔尼诺影响，我国今冬极端天气发生的频率和强度都可能显著上升，需提前防范。
 
-📎 [入世 25 年（澎湃）](https://www.thepaper.cn/newsDetail_forward_34668395)
+📎 [今冬极端天气预警（澎湃）](https://www.thepaper.cn/newsDetail_forward_34677588)
 
-### 国考之外的另一个"上岸"：60 万人次争抢国网 2 万个岗位
+### 宁波北仑通报"3 死 33 伤火灾"，储能逆变器龙头德业股份紧急公告
 
-超过 60 万报名人次竞争国家电网 2 万个岗位，催生了一条把"考进国网"明码标价的培训机构生意链。
+宁波北仑区通报一起造成 3 人死亡、33 人受伤的火灾事故；储能逆变器龙头德业股份就相关情况发布紧急公告。
 
-📎 [60 万人次竞争国网岗位（澎湃）](https://www.thepaper.cn/newsDetail_forward_34671013)
+📎 [北仑火灾通报（澎湃）](https://www.thepaper.cn/newsDetail_forward_34676515)
 
-### 中国航展观察："空中小摩托"井喷，反无人机装备同步升级
+### 公安部应邀赴柬埔寨，与柬警方共同踏勘 13 个电诈园区
 
-中国航展上低成本巡飞弹（"空中小摩托"）呈井喷之势，反无人机装备也随之迭代，折射出无人机攻防的新变革。
+今年以来中柬执法合作持续深化，强力清剿电诈园区。近日公安部应邀派员赴柬，与柬警方共同踏勘 13 个电诈园区，缉捕"金主"骨干。
 
-📎 [无人机攻防新变革（澎湃）](https://www.thepaper.cn/newsDetail_forward_34669756)
+📎 [公安部赴柬踏勘电诈园区（澎湃）](https://www.thepaper.cn/newsDetail_forward_34677374)
+📎 [IT之家同题报道](https://www.ithome.com/1/040/686.htm)
 
-### 其他要闻
+### 十四届全国政协原常委王晓东被"双开"
 
-- 台湾首次禁止上海台办主任赴台参加双城论坛（后续进展持续关注）。
-- 重庆高官罗蔺被"双开"，通报指其"妄议中共中央"。
-- 澎湃评论：AI 翻唱走红，不能伤害作曲家——谷建芬维权案引发关注。
+原农业部领导成员王晓东被开除党籍和公职。
 
-📎 [双城论坛风波（联合早报）](https://www.zaobao.com.sg/news/china/story20261209-10130339)
-📎 [罗蔺被"双开"（联合早报）](https://www.zaobao.com.sg/news/china/story20261209-10129951)
-📎 [AI 翻唱与作曲家维权（澎湃）](https://www.thepaper.cn/newsDetail_forward_34666316)
+📎 [王晓东被双开（澎湃）](https://www.thepaper.cn/newsDetail_forward_34677372)
+
+### 内地—澳门跨境支付通 12 月 14 日上线：双向即时转账、个人对个人免手续费
+
+中国人民银行宣布，内地与澳门快速支付系统互联互通将于 12 月 14 日上线，支持双向即时转账并自动推荐最优汇率，个人对个人汇款免收手续费。
+
+📎 [内地澳门跨境支付通（IT之家）](https://www.ithome.com/1/040/685.htm)
+
+### 谷建芬起诉抖音：AI 翻唱的版权边界在哪？
+
+经典歌曲未经授权被用于 AI 翻唱，著名作曲家谷建芬将抖音告上法庭。案件把 AI 时代翻唱作品的版权归属与平台责任推上风口浪尖。
+
+📎 [谷建芬诉抖音（澎湃）](https://www.thepaper.cn/newsDetail_forward_34670612)
+
+### 钱学森 1992 年就建言发展新能源汽车
+
+上海交大钱学森图书馆展出亲笔信影印件：1992 年钱学森即建议中国汽车工业跳过燃油车阶段、直接发展新能源汽车，邹家华回信称其"有远见"。
+
+📎 [钱学森的新能源建言（IT之家）](https://www.ithome.com/1/040/687.htm)
 
 ---
 
 ## 💼 科技新闻
 
-### Meta 发布"读心术"级 AI：扫一下大脑就能还原画面和声音
+### Anthropic CEO 达里奥当选《时代》2026 年度人物
 
-Meta 推出大脑感知解码器，仅凭功能性磁共振（fMRI）数据，就能重建人观看视频时看到的画面、听到的声音及对话内容。神经解码正从科研走向产品化前沿。
+《时代》杂志宣布 Anthropic CEO 达里奥·阿莫代伊为 2026 年度人物。人物特写中，这位执掌全球最强 AI 实验室之一的研究者透露了自己的减压秘诀：把重大决定讲给自己的马听。
 
-📎 [Meta 大脑感知解码器（IT之家）](https://www.ithome.com/1/040/212.htm)
+📎 [达里奥年度人物（IT之家）](https://www.ithome.com/1/040/688.htm)
 
-### OpenAI 扩充 IPO 筹备团队：投资者关系岗位最高 32.5 万美元底薪
+### 微软罕见紧急带外更新：IIS 零日漏洞已被在野利用，至少 2724 家组织中招
 
-OpenAI 开始为预计明年启动的上市计划铺路，新设两个投资者关系岗位，其中个人投资者关系负责人底薪高达 32.5 万美元，面向散户投资者的 IPO 前奏正在响起。
+Windows 服务器 Web 服务软件 IIS 替代内核缓存中的高危零日漏洞无需登录即可绕过访问限制，至少 2724 家组织、3004 台服务器已受影响。另：微软同时承认 12 月 Win11 更新 KB5135566 引发 Windows Hello 故障；.NET Framework 高危漏洞 NemesIIS 已现实际攻击，国家互联网应急中心发布提醒。
 
-📎 [OpenAI IPO 团队（IT之家）](https://www.ithome.com/1/040/211.htm)
+📎 [IIS 零日紧急更新（IT之家）](https://www.ithome.com/1/040/574.htm)
+📎 [Win11 Hello 故障（IT之家）](https://www.ithome.com/1/040/680.htm)
+📎 [.NET NemesIIS 漏洞（IT之家）](https://www.ithome.com/1/040/723.htm)
 
-### 谷歌发布两款 Gemini 转录模型：可处理 8 小时录音并逐词打时间戳
+### 六国边境系统曝漏洞：奥尔特曼、盖茨等数百万旅客护照信息遭泄露
 
-谷歌推出 Gemini Transcribe Live 1 与 Gemini Transcribe 1 两款语音转文字模型，已通过 Gemini API 开放，最长可处理 8 小时录音，并为每个词添加时间戳。
+尼日利亚、埃塞俄比亚、加纳、斐济、斯里兰卡和赞比亚六国边境管理系统曝出严重安全漏洞，全球数百万旅客的护照、签证及个人信息面临泄露风险，受影响者包括 OpenAI 的奥尔特曼和微软的比尔·盖茨。
 
-📎 [Gemini Transcribe（IT之家）](https://www.ithome.com/1/040/207.htm)
+📎 [六国边境系统漏洞（IT之家）](https://www.ithome.com/1/040/612.htm)
 
-### 谷歌工程师因"AI 发展过于鲁莽"公开辞职
+### AI 视频模型大战：阿里 HappyWan 发布，字节 Seedance 2.6 应战在即
 
-在谷歌工作 14 年的工程师 Jeff Klingner 公开辞职，抗议公司在 AI 武器立场上的转变以及"鲁莽的 AI 开发节奏"。
+阿里巴巴本周推出 AI 视频生成模型 HappyWan 引发关注；知情人士称字节跳动 Seedance 已在酝酿 2.6 版本应战，AI 视频赛道竞争白热化。
 
-📎 [Google engineer resigns（TechCrunch）](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)
+📎 [Seedance 2.6 酝酿中（IT之家）](https://www.ithome.com/1/040/731.htm)
 
-### AI 融资持续火热：Runlayer 获 9000 万美元，Rogo 估值升至 37.5 亿
+### 微信开源全模态向量模型 WeMM-Embedding-Omni：能看视频、能听声音
 
-AI 基础设施初创 Runlayer 一周内闪电完成 9000 万美元融资，投资方包括 Iconiq、微软 CEO 纳德拉和 Mustafa Suleyman，年内累计融资 1.32 亿美元。面向投行的 AI 金融分析工具 Rogo 则以 37.5 亿美元估值完成 4 亿美元 E 轮。
+腾讯微信视觉团队在 GitHub 与 Hugging Face 上线 WeMM-Embedding-Omni，可将文本、视频帧与音频统一映射到同一向量空间，为多模态检索铺路。
 
-📎 [Runlayer $90M（TechCrunch）](https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/)
-📎 [Rogo $3.75B 估值（TechCrunch）](https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/)
+📎 [WeMM-Embedding-Omni（IT之家）](https://www.ithome.com/1/040/675.htm)
 
-### Android 17 迈出第一步：谷歌把抗量子安全定为 2029 年安卓新标配
+### 宇树开源机器人技能库：一句话让机器人学会绘画、下棋
 
-谷歌公布安卓从硬件到应用的后量子密码学迁移路线图，目标 2029 年让抗量子安全成为安卓手机标配。
+宇树科技开源 UnitreeRobotSkills 技能框架，支持 R1-A7-D 等机器人在开放复杂环境中自主完成任务并自我提升，无需训练模型。
 
-📎 [Android 17 抗量子路线（IT之家）](https://www.ithome.com/1/040/214.htm)
+📎 [宇树技能库开源（IT之家）](https://www.ithome.com/1/040/732.htm)
+
+### Nvidia 股价回吐"黄仁勋涨幅"：三周内几乎全部蒸发
+
+11 月 23 日黄仁勋国会作证后 Nvidia 一度大涨，但不到三周，股价已回吐几乎全部涨幅。此外，AI 代理应用 Instinct 在被 WhatsApp 下架前抢先推出独立 App。
+
+📎 [Nvidia 回吐涨幅（TechCrunch）](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)
+📎 [Instinct 独立 App（TechCrunch）](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/)
+
+### 旅行者 1 号恢复向地球发送工程数据：已持续运行 49 年
+
+NASA 通报，旅行者 1 号已于 12 月 8 日恢复遥测数据发送。这颗 1977 年发射的探测器至今仍在深空服役。
+
+📎 [旅行者 1 号恢复（IT之家）](https://www.ithome.com/1/040/644.htm)
+
+### 存储市场变局：NAND 持续跌价，三星、海力士、美光考虑削减资本支出；惠普拟为中国 PC 引入国产内存
+
+摩根士丹利报告显示 NAND 闪存价格持续下跌，主要存储厂商正考虑削减资本支出；内存价格上涨背景下，惠普正考虑在中国大陆销售 PC 中采用国产内存，不排除扩展至海外市场。
+
+📎 [NAND 削减资本支出（IT之家）](https://www.ithome.com/1/040/734.htm)
+📎 [惠普拟用国产内存（IT之家）](https://www.ithome.com/1/040/578.htm)
 
 ### 其他科技动态
 
-- Gemini in Chrome 现可自动应用保存的 AI skills，并支持在指令旁添加参考文件。
-- Discord 用 Rust 重写的新客户端（Project Phoenix）向 Nitro 会员开放测试。
-- 谷歌 Google Home 获"记忆"能力：记住宠物长相、随时调录像寻宠。
-- 玛莎拉蒂官宣与鸿蒙智行、江淮、引望合作；开源项目 iDroid 实现在安卓手机上运行 iOS 27。
-- Chrome 里也能从 YouTube 广告直接下单购物了（美国区）。
+- 苹果新测 4 款 Pro 机型：两个无边四曲屏 + 两个直屏版，明年 iPhone 新机数量或创纪录。
+- 《仙剑奇侠传四：重制》上架 Steam，国区 198 元，2027 年 5 月 28 日全球发售。
+- 大众官宣联合开发下一代汽车定制芯片，命名 Lambda 51°。
+- AMD 与 ComfyUI 合作，Radeon AI PRO R9700 视频生成提速最多 84%。
+- 高德联合北京天文馆发布全球首个全模态实时交互 AI 星空地图，覆盖 88 个星座近 3000 颗恒星。
+- 中国民航局就五项行业标准公开征求意见，为无人驾驶低空飞行汽车铺路；中国移动被曝成立三大运营商首个"星地互联事业部"。
+- SpaceXSI 拟在密西西比州数据中心电厂周围建约六层楼高隔音墙，缓解当地噪音投诉。
+- 沈从文式细读之外：丘成桐谈 AI 时代更需支持"不马上赚钱"的基础科学。
 
-📎 [Gemini in Chrome skills（TechCrunch）](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/)
-📎 [Discord Phoenix（IT之家）](https://www.ithome.com/1/040/208.htm)
-📎 [Google Home 记忆（IT之家）](https://www.ithome.com/1/040/209.htm)
-📎 [IT早报 1211（IT之家）](https://www.ithome.com/1/040/215.htm)
-📎 [YouTube 广告购物（TechCrunch）](https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/)
+📎 [苹果 4 款 Pro 新机（IT之家）](https://www.ithome.com/1/040/733.htm)
+📎 [仙剑四重制（IT之家）](https://www.ithome.com/1/040/735.htm)
+📎 [大众 Lambda 51°（IT之家）](https://www.ithome.com/1/040/689.htm)
+📎 [AMD ComfyUI（IT之家）](https://www.ithome.com/1/040/622.htm)
+📎 [高德 AI 星空地图（IT之家）](https://www.ithome.com/1/040/620.htm)
+📎 [飞行汽车标准征求意见（IT之家）](https://www.ithome.com/1/040/629.htm)
+📎 [SpaceXSI 隔音墙（IT之家）](https://www.ithome.com/1/040/736.htm)
+📎 [丘成桐谈 AI（澎湃）](https://www.thepaper.cn/newsDetail_forward_34677185)
 
 ---
 
-📊 **今日摘要**: 22 篇精选文章（国际 6 / 国内 7 / 科技 9+）
+📊 **今日摘要（晚间）**: 26 篇精选文章（国际 7 / 国内 9 / 科技 10+）
 
-*Sources: NPR · 联合早报 · 澎湃新闻 · IT之家 · TechCrunch · Generated by OpenClaw News Aggregator at 08:02 GMT+8*
+*Sources: NPR · 澎湃新闻 · IT之家 · TechCrunch · Generated by OpenClaw News Aggregator at 20:05 GMT+8*
