@@ -1,74 +1,88 @@
 ---
 layout: default
-title: "新闻速递 — 2026年12月12日"
+title: "新闻速递 — 2026年12月12日（晚间更新）"
 date: 2026-12-12
 section: news
 ---
 
-# 📰 新闻速递 — 2026年12月12日
+# 📰 新闻速递 — 2026年12月12日（晚间更新）
 
 ---
 
 ## 🌍 国际新闻
 
-### 黄仁勋的"麻烦月"：国会三度作证，股价回吐全部涨幅
+### 塞尔维亚军工厂发生剧烈爆炸：已致多人死亡、数百人受伤
 
-英伟达 CEO 黄仁勋本月第三次赴国会作证，阐述阻止 Nvidia 芯片被"转运"的计划，议员 Pat Fallon 的评价毫不客气："我不知道这是犯罪活动还是惊人的疏忽，反正不是什么好事。"TechCrunch 观察：黄仁勋 11 月 23 日享受"英雄般的欢迎"后不到三周，英伟达股价已回吐几乎全部涨幅。联合早报韩咏红专栏直言"黄仁勋的麻烦越滚越大"；IT之家则爆料英伟达正为近期入职新员工追加股票奖励，以补偿股价缩水。
+塞尔维亚首都贝尔格莱德附近一座炸药工厂今日发生剧烈爆炸，造成人员死亡、数百人受伤，周边房屋受损。这是该国近年来最严重的工业事故之一，救援仍在进行中。
 
-📎 [Jensen Huang had another bad day in Congress（TechCrunch）](https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/)
-📎 [黄仁勋的麻烦越滚越大（联合早报）](https://www.zaobao.com.sg/news/china/story20261211-10137224)
-📎 [Nvidia 股价回吐"Huang bump"（TechCrunch）](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)
-📎 [英伟达追加新员工股票奖励（IT之家）](https://www.ithome.com/1/040/793.htm)
+📎 [Huge blast at Serbian explosives factory（NPR）](https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds)
 
-### G20 迈阿密峰会开幕在即，"习特四会"登场
+### G20 迈阿密峰会今日登场：特朗普"私人俱乐部"做主场
 
-习近平将赴美国迈阿密出席 G20 领导人峰会；"习特四会"登场前，特朗普放风美中将延长贸易休战。澎湃图解盘点本次峰会"要划的重点"。
+习近平今日赴美国迈阿密出席 G20 领导人峰会，"习特四会"即将上演；特朗普放风美中将延长贸易休战。峰会前欧洲政要密集访华，力求增强谈判筹码、避免被边缘化；学者则指出，特朗普把峰会搬进自家度假村，"形式大于实质"。
 
 📎 [习近平将赴迈阿密出席 G20（联合早报）](https://www.zaobao.com.sg/news/china/story20261211-10140129)
-📎 [特朗普称美中将延长贸易休战（联合早报）](https://www.zaobao.com.sg/news/china/story20261210-10137101)
-📎 [一图世界｜G20@迈阿密（澎湃）](https://www.thepaper.cn/newsDetail_forward_34676590)
+📎 [G20峰会前欧洲政要密集访华（联合早报）](https://www.zaobao.com.sg/news/china/story20261211-10141851)
+📎 [特朗普私人俱乐部举行G20峰会 学者料形式大于实质（联合早报）](https://www.zaobao.com.sg/news/world/story20261211-10142437)
+📎 [特朗普的"私人度假村"，何以成为G20峰会主会场？（澎湃）](https://www.thepaper.cn/newsDetail_forward_34680757)
 
-### 以色列新总理 Eisenkot 上任，内塔尼亚胡时代正式落幕
+### 普京提议新年期间实施停火
 
-继内塔尼亚胡下台之后，Gadi Eisenkot 接任以色列总理。NPR Up First 早晨简报同时关注黄仁勋、美股与 AI 通胀话题。
+澎湃早晚报晚间关注：俄罗斯总统普京提议在新年期间实施停火，俄乌战事出现微妙信号。
 
-📎 [Eisenkot becomes Israel's new PM（NPR）](https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation)
+📎 [普京提议在新年期间实施停火（澎湃）](https://www.thepaper.cn/newsDetail_forward_34677774)
 
-### 数百万美国人退休账户被"锁"九天
+### 黄仁勋的"麻烦月"再升级：沃伦即将执掌银行委员会，盯上英伟达
 
-Principal 公司系统故障导致数百万美国人的退休金账户连续九天无法访问，引发对金融机构单点故障与数据安全的担忧。
+英伟达 CEO 黄仁勋本月第三次赴国会作证，议员 Pat Fallon 评价毫不客气："不知道是犯罪活动还是惊人的疏忽。"参议员伊丽莎白·沃伦指出黄仁勋证词前后矛盾，且即将执掌参议院银行委员会——英伟达的监管压力还在后面。TechCrunch 观察：英伟达股价已回吐"黄仁勋行情"全部涨幅。
 
+📎 [Jensen Huang had another bad day in Congress（TechCrunch）](https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/)
+📎 [沃伦盯上英伟达（IT之家/The Verge）](https://www.ithome.com/1/040/894.htm)
+📎 [Nvidia 股价回吐"Huang bump"（TechCrunch）](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)
+📎 [黄仁勋的麻烦越滚越大（联合早报）](https://www.zaobao.com.sg/news/china/story20261211-10137224)
+
+### 美国两起安全事件：密尔沃基清真寺枪击案细节公布；Principal 退休账户"锁死"九天
+
+密尔沃基伊斯兰中心枪击案中，当局确认枪手为 19 岁青年，现场查获多支步枪与防弹装备；另有数百万美国人的 Principal 退休金账户因系统故障连续九天无法访问，公司至今未公布故障详情。
+
+📎 [Milwaukee mosque targeted by 19-year-old（NPR）](https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center)
 📎 [Millions locked out of retirement accounts（NPR）](https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage)
 
-### 华裔厨师梁杰财遇袭身亡案：亚裔社区质疑仇恨犯罪，特朗普五天内多次发声
+### 英国紧急调查公民数据泄露：六国移民系统被曝漏洞
 
-华裔厨师梁杰财遇袭身亡后，亚裔社区质疑案件是否涉仇恨犯罪；特朗普五天内多次为该案发声："这些人就是禽兽，根本不会改。"
+英国政府紧急调查国际数据库中英国公民数据可能遭泄露一事，事件源于美国独立安全研究机构曝光尼日利亚等 6 国移民系统存在漏洞。
 
-📎 [亚裔社区质疑是否涉仇恨犯罪（联合早报）](https://www.zaobao.com.sg/news/world/story20261211-10138304)
-📎 [特朗普为梁杰财案发声（澎湃）](https://www.thepaper.cn/newsDetail_forward_34673506)
-
-### 威斯康星清真寺遭 19 岁枪手袭击
-
-密尔沃基一座清真寺成为枪击目标，当局确认枪手为 19 岁青年。
-
-📎 [Milwaukee mosque targeted in shooting（NPR）](https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center)
-
-### 印尼选出新副总统，当局调查"涉嫌阴谋"
-
-印度尼西亚选举产生新副总统，与此同时当局正对一桩涉嫌阴谋展开调查。
-
-📎 [Indonesia elects new vice president（NPR）](https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot)
+📎 [英国紧急调查公民信息泄露（IT之家）](https://www.ithome.com/1/040/961.htm)
 
 ---
 
 ## 🇨🇳 国内新闻
 
-### 中央经济工作会议：稳就业、扩内需、促转型
+### 纪念西安事变 90 周年：王沪宁称张学良是"千古功臣"
 
-为明年经济工作定调——学者解读这是为"二十一大"前的经济工作布局；澎湃深读指出，明年养老金将继续提高，持续发力托举"养老底"。
+西安事变 90 周年纪念活动举行，全国政协主席王沪宁在讲话中称张学良是"千古功臣"。
+
+📎 [纪念西安事变90周年（联合早报）](https://www.zaobao.com.sg/news/china/story20261212-10143041)
+
+### 中央经济工作会议为明年定调：稳就业、扩内需、促转型
+
+中央经济工作会议为 2027 年经济工作定调，学者解读这是为"二十一大"前的经济布局；澎湃深读指出明年养老金将继续提高。联合早报陈婧专栏同时警示中国经济面临的"老问题和新挑战"。
 
 📎 [中央经济工作会议定调（联合早报）](https://www.zaobao.com.sg/finance/china/story20261211-10137130)
+📎 [陈婧：中国经济的老问题和新挑战（联合早报）](https://www.zaobao.com.sg/news/china/story20261212-10142235)
 📎 [明年养老金将继续提高（澎湃）](https://www.thepaper.cn/newsDetail_forward_34672370)
+
+### 商务部约谈通用汽车等美国车企：就网联汽车安全法案表明立场
+
+商务部确认近日约谈通用汽车等美国车企，了解《2026 年网联汽车安全法案》具体情况，并提醒有关企业"不要做有损中美经贸关系稳定的事"。中美经贸在 G20 前的博弈延伸至汽车数据安全领域。
+
+📎 [商务部约谈通用等美国车企（IT之家）](https://www.ithome.com/1/041/026.htm)
+
+### 企业家被羁押 12 年后改判无罪：最高检抗诉纠正错案
+
+一名企业家被羁押 12 年、罹患脑血栓，最高人民检察院抗诉纠正错案——从被判无期徒刑到改判无罪。
+
+📎 [最高检抗诉纠正错案（澎湃）](https://www.thepaper.cn/newsDetail_forward_34677900)
 
 ### 公安部赴柬埔寨，与柬警方共同踏勘 13 个电诈园区
 
@@ -76,82 +90,88 @@ Principal 公司系统故障导致数百万美国人的退休金账户连续九�
 
 📎 [公安部赴柬踏勘电诈园区（澎湃）](https://www.thepaper.cn/newsDetail_forward_34677374)
 
-### 张忠谋：不认同"矽盾"论，怀疑北京高层也不这么看
+### 梁杰财案舆论延烧：谷爱凌遭代言品牌撤下宣传内容
 
-台积电创办人张忠谋公开表示不认同台湾半导体是保护伞的"矽盾"论，并怀疑北京高层也未必这么看。
+梁杰财遇袭身亡案舆论争议持续发酵，谷爱凌因相关言论遭代言品牌撤下宣传内容。
 
-📎 [张忠谋不认同"矽盾"论（联合早报）](https://www.zaobao.com.sg/news/china/story20261210-10136068)
+📎 [谷爱凌遭代言品牌撤下宣传（联合早报）](https://www.zaobao.com.sg/news/china/story20261212-10143120)
 
-### 宁波北仑通报"3 死 33 伤火灾"，德业股份紧急公告
+### 员工被解雇时个人手机遭公司远程格式化，法院判公司书面道歉并赔偿
 
-宁波北仑通报一宗造成 3 死 33 伤的火灾事故，储能逆变器龙头德业股份发布紧急公告回应。
+上海黄浦区法院审理认定，公司在解除劳动合同会议期间远程将员工自购手机恢复出厂设置，侵害其个人信息权益——判决书面道歉并赔偿。
 
-📎 [宁波北仑"3死33伤火灾"通报（澎湃）](https://www.thepaper.cn/newsDetail_forward_34676515)
+📎 [法院判决公司道歉赔偿（IT之家）](https://www.ithome.com/1/040/965.htm)
 
 ---
 
 ## 💼 科技新闻
 
-### OpenAI 发布 GPT-6.3 Astra；闲鱼封禁境外大模型账号与 API 中转交易
+### OpenAI 在华首家子公司"奥链"落地上海：为支持供应链运营
 
-IT之家早报盘点：OpenAI 发布 GPT-6.3Astra；《GTA6》摘得 TGA2026 年度游戏（Metacritic 99 分因中评降至 98）；闲鱼宣布禁止境外大模型账号与 API 中转交易。
+国家企业信用信息公示系统显示，OpenAI 在华首家实体公司"奥链（上海）供应链管理有限公司"于 2026 年 10 月成立。OpenAI 回应：设立目的为支持供应链运营。
 
-📎 [IT早报 1212（IT之家）](https://www.ithome.com/1/040/798.htm)
+📎 [OpenAI 回应在华首家子公司设立（IT之家）](https://www.ithome.com/1/040/962.htm)
 
-### AI 网络攻击风暴：马里兰州进入紧急状态，微软连夜修复高危漏洞
+### 月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配
 
-受 AI 驱动的网络攻击影响，美国马里兰州宣布进入紧急状态；微软紧急修复两大高危漏洞，示警"黑客攻击已进入 AI 自动化时代"；比尔·盖茨警告：网络攻击接连不断，AI 正让情况变得更糟。
+在今日举行的 2026 昇腾开源软件大会上，月之暗面 Kimi 企业业务负责人宣布，Kimi 已与华为昇腾合作完成 K3.1 Pro 大模型的超节点训推适配——国产算力与头部大模型的合作再下一城。
 
-📎 [马里兰州进入紧急状态（IT之家）](https://www.ithome.com/1/040/790.htm)
-📎 [微软紧急修复 2 大高危漏洞（IT之家）](https://www.ithome.com/1/040/791.htm)
-📎 [盖茨警告 AI 让网络攻击更糟（IT之家）](https://www.ithome.com/1/040/797.htm)
+📎 [Kimi K3.1 Pro 昇腾超节点适配（IT之家）](https://www.ithome.com/1/040/929.htm)
+
+### Anthropic"多事之日"：219 种情景推演指向 2028 年底超越人类专家；首位重要投资人公开指责
+
+Anthropic 研究院报告称 219 种推演情景全部表明 AI 能力加速提升，最快 2028 年底前后超越顶尖人类专家。同日，Anthropic 首位重要投资人、Skype 联合创始人塔林指责其"将商业竞争凌驾于安全之上"；图灵奖得主赫尔曼等超 75 名专家联名呼吁 Anthropic 和 OpenAI 向研究人员开放前沿模型。
+
+📎 [219 种情景推演全指向加速（IT之家）](https://www.ithome.com/1/040/951.htm)
+📎 [塔林指责 Anthropic（IT之家/金融时报）](https://www.ithome.com/1/040/927.htm)
+📎 [75+ 专家联名呼吁开放前沿模型（IT之家）](https://www.ithome.com/1/040/900.htm)
+
+### 马斯克：2 至 3 年内，智能体 Token 消耗量将达人类 1000 倍
+
+马斯克在 X 平台发文称，未来 2 至 3 年内智能体消耗的 Token 量将达到人类的 1000 倍，并引用 a16z 基于 OpenAI 数据的估算——AI 算力与推理需求的增长曲线仍陡峭。
+
+📎 [马斯克谈智能体 Token 消耗（IT之家）](https://www.ithome.com/1/040/952.htm)
+
+### OpenAI 发布 GPT-6.3 Astra，ChatGPT Plus 等享 3 倍额度
+
+OpenAI 官宣 GPT-6.3 Astra 模型上线，核心产品负责人介绍其能根据用户提出的时间要求调整回答；同期 ChatGPT Plus 等订阅用户获 3 倍使用额度。
+
+📎 [GPT-6.3 Astra 发布（IT之家）](https://www.ithome.com/1/040/897.htm)
+📎 [GPT-6.3 Astra 时间控制能力（IT之家）](https://www.ithome.com/1/040/972.htm)
+
+### 潘建伟：2035 年量子计算机或威胁现行公钥密码，建议尽早迁移加密体系
+
+中科院院士潘建伟在 2026 量子科技和产业大会上作主旨报告：2035 年前后量子计算机或能威胁现行公钥密码体系，建议关键基础设施尽早启动加密迁移。
+
+📎 [潘建伟建议迁移加密体系（IT之家）](https://www.ithome.com/1/040/999.htm)
+
+### "世界最大数码相机"鲁宾天文台正式启用：32 亿像素"宇宙电影"开拍
+
+配备目前世界最大数码相机的薇拉·鲁宾天文台在智利正式启用，将开启十年巡天计划，瞄准暗物质与近 5 万颗新小行星。
+
+📎 [鲁宾天文台正式启用（IT之家/新华社）](https://www.ithome.com/1/040/936.htm)
+
+### 比亚迪全球招标胜出，拿下丰田汽车零部件订单
+
+比亚迪高级副总裁罗红斌披露，比亚迪在全球公开招标中胜出，拿下日本丰田汽车零部件订单——中国车企首次反向输出核心零部件的标志性事件。
+
+📎 [比亚迪拿下丰田零部件订单（IT之家）](https://www.ithome.com/1/040/949.htm)
+
+### 特朗普称撮合 TikTok 交易"为美国赚了 100 亿美元"，实际仅到账 25 亿
+
+据 Axios 报道，特朗普声称通过促成 TikTok 美国业务交易为美国赚取 100 亿美元，但实际到账金额仅约 25 亿美元。
+
+📎 [TikTok 交易实际到账仅 25 亿（IT之家）](https://www.ithome.com/1/040/987.htm)
 
 ### 陶哲轩与丘成桐同日谈 AI：数学教育必须改变，基础科学需要"养"
 
-菲尔兹奖得主陶哲轩警示：AI 正在重塑数学研究生态，必须改变培养学生的方式；丘成桐则呼吁"我们需要支持不马上赚钱的事、支持基础科学"。两位顶级数学家罕见同日发声。
+菲尔兹奖得主陶哲轩警示 AI 正在重塑数学研究生态，必须改变培养方式；丘成桐今日再发声：必须加大基础科学投入，"让科学家与 AI 和产业界共同发展"。
 
 📎 [陶哲轩警示 AI 重塑数学研究（IT之家）](https://www.ithome.com/1/040/801.htm)
-📎 [丘成桐谈 AI（澎湃）](https://www.thepaper.cn/newsDetail_forward_34677185)
-
-### Anthropic 联创 Tom Brown：给每个 2022-2026 年出生的美国孩子一份 Anthropic 股份
-
-Anthropic 联合创始人 Tom Brown 发起一项计划：2022 至 2026 年间出生的每个美国孩子都将获得一份 Anthropic 的股份——让下一代直接分享 AI 红利。
-
-📎 [Tom Brown is giving kids a piece of the AI boom（TechCrunch）](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/)
-
-### Google 工程师公开辞职：抗议"鲁莽的 AI 开发节奏"
-
-在 Google 任职 14 年的工程师 Jeff Klingner 公开辞职，理由是公司违背了不参与 AI 武器开发的立场，以及"鲁莽的 AI 开发节奏"。
-
-📎 [Google engineer resigns（TechCrunch）](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)
-
-### 谷建芬起诉抖音：AI 翻唱的版权边界在哪？
-
-经典歌曲未经授权被用于 AI 翻唱，著名作曲家谷建芬起诉抖音。案件直指 AI 时代的版权边界：平台应当承担哪些责任？
-
-📎 [谷建芬起诉抖音（澎湃）](https://www.thepaper.cn/newsDetail_forward_34670612)
-
-### 中国车市历史性一刻：纯电汽车 12 个月销量首超燃油车
-
-过去 12 个月，中国纯电汽车销量历史上首次超过燃油车——产业拐点正式到来。
-
-📎 [纯电销量首超燃油车（IT之家）](https://www.ithome.com/1/040/795.htm)
-
-### 数据中心轶事：SpaceX 砌 64 英尺墙，热泵新贵融资 3.2 亿美元
-
-SpaceX 为 Colossus 数据中心砌起 64 英尺高墙，应对噪音投诉诉讼；受 SpaceX 启发的 Karman Industries 融资 3.2 亿美元，其 HPU 可搬运 10 兆瓦热量，号称替代五台传统冷水机组还省 10% 电。
-
-📎 [SpaceX 64 英尺墙（TechCrunch）](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
-📎 [Karman 融资 3.2 亿美元（TechCrunch）](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)
-
-### 美国探索 AI"软国有化"，安全许可成拦路虎
-
-美国官员正探讨对 AI 的"软国有化"（soft nationalization），但外国国籍、药物使用与非常规生活方式，可能让硅谷最抢手的前沿 AI 研究者们拿不到安全许可。
-
-📎 [The trouble with nationalizing AI（TechCrunch）](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)
+📎 [丘成桐：加大基础科学投入（IT之家）](https://www.ithome.com/1/040/973.htm)
 
 ---
 
-📊 **今日摘要**: 国际 7 篇 · 国内 4 篇 · 科技 10 篇
+📊 **今日摘要**: 国际 6 篇 · 国内 7 篇 · 科技 10 篇
 
-*来源: NPR / 联合早报 / 澎湃新闻 / IT之家 / TechCrunch · Generated at 08:05 GMT+8 by OpenClaw*
+*来源: NPR / 联合早报 / 澎湃新闻 / IT之家 / TechCrunch · Generated at 20:00 GMT+8 by OpenClaw*
