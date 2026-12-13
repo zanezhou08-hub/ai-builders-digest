@@ -1,169 +1,177 @@
 ---
 layout: default
-title: "新闻速递 — 2026年12月13日"
+title: "新闻速递 — 2026年12月13日（晚间更新）"
 date: 2026-12-13
 section: news
 ---
 
-# 📰 新闻速递 — 2026年12月13日
+# 📰 新闻速递 — 2026年12月13日（晚间更新）
 
 ---
 
 ## 🌍 国际新闻
 
-### G20 迈阿密峰会进行中：特朗普"私人俱乐部"做主场，习特会再登场
+### 习近平抵达迈阿密出席 G20 峰会："习特四会"晚宴登场，美方淡化成果预期
 
-G20 领导人峰会在美国迈阿密继续进行，特朗普把峰会搬进自家度假村，被学者评为"形式大于实质"。峰会前欧洲政要密集访华，力求增强谈判筹码、避免被边缘化；美中贸易休战能否延长仍是最大看点。
+习近平今日离京赴美国迈阿密出席二十国集团领导人第二十一次峰会，蔡奇、王毅、何立峰等陪同。中美领导人将于峰会期间共进晚宴，美方提前淡化会晤成果预期；学者指出"习特四会"前中美贸易休兵但科技博弈加剧，明年或开打新一轮科技战。
 
-📎 [特朗普私人俱乐部举行G20峰会（联合早报）](https://www.zaobao.com.sg/news/world/story20261211-10142437)
-📎 [G20峰会前欧洲政要密集访华（联合早报）](https://www.zaobao.com.sg/news/china/story20261211-10141851)
-📎 [特朗普的"私人度假村"，何以成为G20峰会主会场？（澎湃）](https://www.thepaper.cn/newsDetail_forward_34680757)
+📎 [习近平离京赴迈阿密出席G20峰会（澎湃）](https://www.thepaper.cn/newsDetail_forward_34689099)
+📎 [习近平离京赴美 蔡奇王毅何立峰陪同（联合早报）](https://www.zaobao.com.sg/news/china/story20261213-10146719)
+📎 [习特将共进晚宴 美方淡化会晤成果预期（联合早报）](https://www.zaobao.com.sg/news/china/story20261213-10146428)
+📎 [学者：明年或开打新一轮科技战（联合早报）](https://www.zaobao.com.sg/news/china/story20261212-10145795)
 
-### 梁杰财案舆论持续延烧：全美多地悼念集会，谷爱凌遭代言品牌撤下宣传内容
+### 塞尔维亚军工厂爆炸伤亡升至超 1000 人，总统选举竞选活动取消
 
-华裔厨师梁杰财（Jacky Liang）遇袭身亡后，全美多地社区今日举行悼念集会，为 42 岁的梁杰财进行 42 秒默哀。舆论争议持续延烧之际，谷爱凌遭代言品牌撤下相关宣传内容。
+贝尔格莱德附近军工厂爆炸事故伤亡数字今日攀升至超 1000 人受伤，塞尔维亚宣布取消总统选举的竞选活动。这是昨日爆炸事件的后续，事故已成为该国近年来最严重的工业灾难。
 
-📎 [谷爱凌遭代言品牌撤下宣传内容（联合早报）](https://www.zaobao.com.sg/news/china/story20261212-10143120)
+📎 [军工厂爆炸致超1000人受伤 塞尔维亚取消竞选活动（澎湃）](https://www.thepaper.cn/newsDetail_forward_34685850)
+
+### 以色列新政府遭遇大规模抗议，特拉维夫主干道被封锁
+
+以色列多地爆发针对 Gadi Eisenkot 新政府的抗议，示威者封锁特拉维夫主干道，警方逮捕多名抗议者。
+
+📎 [Protest against Israel's new government（NPR）](https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government)
+
+### 日本新法禁止爱子公主成为女天皇，引发民众抗议
+
+日本通过新法律禁止女性继承皇位，德仁天皇独生女爱子公主的众多支持者走上街头抗议——"女天皇"议题再度引爆日本社会讨论。
+
+📎 [New law bans Japanese princess from becoming empress（NPR）](https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress)
+
+### 全美多地集会，悼念纽约地铁遇害中餐厨师梁杰（Jacky Liang）
+
+全美社区组织为在纽约地铁遇袭身亡的 42 岁厨师梁杰（Liang Jie Cai）举行悼念集会，各地举行 42 秒默哀。
+
 📎 [Nationwide rallies honor Jacky Liang（NPR）](https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally)
+📎 [密尔沃基清真寺枪击案：社区悼念牺牲义工（NPR）](https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman)
 
-### 密尔沃基清真寺枪击案警方定性：系定向袭击，枪手被当场击毙
+### 今夜双子座流星雨极大：每小时可见 50-150 颗
 
-威斯康星州密尔沃基伊斯兰中心枪击案调查取得进展：警方定性为"定向袭击"，嫌疑人被现场人员击毙。此前当局确认枪手为 19 岁青年，现场查获多支步枪与防弹装备。
+一年中最大的流星雨之一——双子座流星雨今晚迎来极大期。据 NASA，最佳条件下每小时可观赏 50 至 150 颗流星，天文爱好者不容错过。
 
-📎 [Milwaukee mosque shooting was a targeted attack（NPR）](https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say)
-
-### 美陆军部队调往太平洋地区，欧洲多域作战能力或难维持
-
-消息人士称美国陆军部队正调往太平洋地区，其在欧洲的多域作战能力或因此难以维持，印太方向的军事重心转移仍在加速。
-
-📎 [美陆军部队调往太平洋地区（联合早报）](https://www.zaobao.com.sg/news/world/story20261211-10142236)
-
-### 加泰罗尼亚分离主义者普伊格德蒙特结束 9 年流亡返回西班牙
-
-加泰罗尼亚分离主义领袖普伊格德蒙特在 2017 年独立公投被裁定违宪后逃亡比利时滑铁卢，自我流亡 9 年后首次返回西班牙。
-
-📎 [Puigdemont returns to Spain after 9 years（NPR）](https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain)
-
-### 印孟 30 年恒河分水条约续约陷入僵局
-
-一条恒河，两国争水：印度与孟加拉国 30 年期恒河分水条约续约谈判陷入僵局，水资源正成为南亚新的地缘摩擦点。
-
-📎 [印孟30年分水条约续约陷入僵局（澎湃）](https://www.thepaper.cn/newsDetail_forward_34677013)
-
-### 商务部约谈通用汽车等美国车企
-
-商务部回应约谈通用汽车等美国车企，中美经贸摩擦的微观战场仍在持续。
-
-📎 [商务部回应约谈通用汽车等美国车企（澎湃）](https://www.thepaper.cn/newsDetail_forward_34685435)
+📎 [Geminids meteor shower peaks Sunday（NPR）](https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks)
 
 ---
 
 ## 🇨🇳 国内新闻
 
-### 华为今年营收有望首破万亿：昇腾发货超百万，但徐直军预警终端"暂时困难"
+### 南京大屠杀死难者国家公祭日：以国之名，悼我同胞
 
-华为轮值董事长徐直军表示，华为经受住最严峻考验，今年经营稳健、规模有望突破历史最高值、首破万亿元人民币，好于预期；2026 年昇腾发货量已突破百万。但他同时预警：由于存储大幅涨价及全球消费低迷，华为终端明后年可能遇到暂时困难，应对策略是把 AI 与终端结合，打造鸿蒙精品。
+12 月 13 日是南京大屠杀死难者国家公祭日，南京举行"铭记历史 珍爱和平"公祭仪式。同期消息：南京大屠杀前后新动态影像被发现，为这段历史再添铁证。
 
-📎 [华为今年营收有望首破万亿（IT之家）](https://www.ithome.com/1/041/067.htm)
-📎 [徐直军：明后年华为终端可能遇到暂时困难（IT之家）](https://www.ithome.com/1/041/066.htm)
+📎 [国家公祭日直播：铭记历史 珍爱和平（澎湃）](https://www.thepaper.cn/newsDetail_forward_34686152)
+📎 [以国之名，悼我同胞（澎湃）](https://www.thepaper.cn/newsDetail_forward_34677050)
+📎 [南京大屠杀前后新动态影像被发现（澎湃）](https://www.thepaper.cn/newsDetail_forward_34688491)
 
-### 江西省委原常委、宣传部原部长卢小青被查
+### 江西省前宣传部长卢小青落马
 
-江西省委原常委、宣传部原部长卢小青涉嫌严重违纪违法，目前正接受审查调查。
+江西省前宣传部长卢小青被查——据联合早报统计，二十大以来江西被查中管干部数量居各省之首。
 
-📎 [卢小青被查（澎湃）](https://www.thepaper.cn/newsDetail_forward_34684665)
+📎 [江西省前宣传部长卢小青落马（联合早报）](https://www.zaobao.com.sg/news/china/story20261212-10144892)
 
-### 国家电网校招"撞题"风波 6 天后宣布重考
+### 国家国防科工局原副局长卞志刚被"双开"
 
-国家电网校招考试撞题风波发酵 6 天后，官方决定重新组织考试。澎湃评论指出，央企大规模招聘的规范制度亟待优化。
+卞志刚被开除党籍和公职，国家国防科工局表态"坚决拥护党中央决定"。
 
-📎 [国家电网决定重考（澎湃）](https://www.thepaper.cn/newsDetail_forward_34685514)
+📎 [卞志刚被"双开"（澎湃）](https://www.thepaper.cn/newsDetail_forward_34686214)
 
-### 北京纪念西安事变 90 周年，王沪宁：更有信心和能力完成统一大业
+### 中科院撤下两院士简历
 
-北京高规格纪念西安事变 90 周年，王沪宁表示"如今更有信心和能力完成祖国统一大业"。
+中科院官网撤下两名院士的简历，具体情况有待官方进一步说明。
 
-📎 [北京纪念西安事变90周年（联合早报）](https://www.zaobao.com.sg/news/china/story20261212-10143041)
+📎 [中科院撤下两院士简历（联合早报）](https://www.zaobao.com.sg/news/china/story20261213-10146491)
 
-### 彭丽媛连任中国文联副主席
+### 受贿 22 亿巨贪杨有林被执行死刑，白岩松：明刑正法，绝不姑息
 
-中国文联新一届领导机构产生，彭丽媛连任中国文联副主席。
+涉案金额高达 22 亿元的贪腐案主犯杨有林被执行死刑，白岩松点评"明刑正法，绝不姑息"。
 
-📎 [彭丽媛连任中国文联副主席（联合早报）](https://www.zaobao.com.sg/news/china/story20261212-10143620)
+📎 [白岩松谈杨有林被执行死刑（澎湃）](https://www.thepaper.cn/newsDetail_forward_34689101)
 
-### 延安 15 岁女生遭 7 人殴打，警方：相关违法人员已被拘留
+### 梁杰财案舆论争议延烧：谷爱凌遭代言品牌撤下宣传内容
 
-延安警方通报：15 岁女生遭 7 人殴打一案，相关违法人员已被拘留。
+梁杰财遇袭身亡案舆论持续发酵，谷爱凌因相关言论遭代言品牌撤下宣传内容。
 
-📎 [15岁女生遭7人殴打（澎湃）](https://www.thepaper.cn/newsDetail_forward_34685027)
-
-### 国家医保局：职工医保个账有望购买商业保险产品
-
-国家医保局释放信号：职工医保个人账户有望用于购买商业健康保险产品，医保资金使用效率改革再进一步。
-
-📎 [职工医保个账有望买商保（澎湃）](https://www.thepaper.cn/newsDetail_forward_34677852)
+📎 [谷爱凌遭代言品牌撤下宣传（联合早报）](https://www.zaobao.com.sg/news/china/story20261212-10143120)
 
 ---
 
 ## 💼 科技新闻
 
-### OpenAI 宣布攻克多个长期悬而未决的数学难题，含广义黎曼猜想新证明
+### OpenAI 被曝营收增长大幅放缓
 
-OpenAI 于当地时间周六公布对十多个长期悬而未决数学问题的解决方案，称其内部模型本次解决的问题包括广义黎曼猜想（extended Riemann Hypothesis）的新证明及多个数论方程问题，进一步扩充其宣称已攻克的重大数学谜题名单。若经学界验证，这将是数学史上的里程碑事件，并将对现行密码体系产生深远影响。
-
-📎 [OpenAI 称解决广义黎曼猜想（IT之家）](https://www.ithome.com/1/041/063.htm)
-
-### OpenAI 被曝收入增长明显放缓，11 月未达多数目标
-
-据 TechCrunch 报道，OpenAI 11 月营收未达多数内部目标，收入增长出现明显放缓迹象——与 GPT-6.3 Astra 发布的高热度形成反差。
+TechCrunch 报道称 OpenAI 营收出现重大放缓迹象——高增长叙事面临考验。
 
 📎 [OpenAI reportedly sees major revenue slowdown（TechCrunch）](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
 
-### OpenAI、Anthropic 前安全员工转向立法者，寻求约束前雇主
+### OpenAI、Anthropic 前安全员工联名转向立法者，呼吁约束前雇主
 
-OpenAI 与 Anthropic 前安全团队员工正推动立法放缓前沿 AI 开发，称实验室内部竞争压力已侵蚀 AI 安全努力。同期，吴恩达公开警告：警惕以"AI 安全"之名打压开源竞争。
+前 OpenAI 与 Anthropic 安全团队员工正推动立法以放缓前沿 AI 开发，称实验室内部的竞争压力已侵蚀安全努力。
 
-📎 [Ex-OpenAI and Anthropic safety insiders turn to lawmakers（TechCrunch）](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
-📎 [吴恩达：警惕以AI安全之名打压开源竞争（IT之家）](https://www.ithome.com/1/041/065.htm)
+📎 [Ex-safety insiders turn to lawmakers（TechCrunch）](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
 
-### Google 疑暂停与数据标注初创 Mercor 的合作
+### AI 数据中心热潮降温？德州拟建项目 67% 未找到客户
 
-消息人士称 Google 可能已暂停与数据标注初创公司 Mercor 的合作，据报道此事与 Mercor 在中国业务的争议无直接关联。
+德州电网运营商 ERCOT 数据显示，申请电力供应的 429 个拟建数据中心项目中 67% 尚未找到客户——AI 热潮下数据中心项目财务可行性遭到质疑。
+
+📎 [德州数据中心项目大部分未找到客户（Solidot）](https://www.solidot.org/story?sid=86153)
+
+### 黄峥拟减持拼多多，出售股份市值约 8308.7 万美元
+
+递交给 SEC 的 Form 144 文件显示，黄峥关联持股主体 Walnut Street Investment 拟出售拼多多股份，市值约 8308.7 万美元。
+
+📎 [黄峥拟减持拼多多（IT之家）](https://www.ithome.com/1/041/232.htm)
+
+### 折叠屏手机销量盘点：华为 Pura X Max 突破 130 万台，小米 18 Fold 约 13.05 万台
+
+博主 @RD观测 分享的 2026 年第 48 周数据显示：华为 Pura X Max 阔折叠销量突破 130 万台（定价 10,999 元起），小米 18 Fold 中折叠销量约 13.05 万台。
+
+📎 [华为 Pura X Max 销量破 130 万台（IT之家）](https://www.ithome.com/1/041/229.htm)
+📎 [小米 18 Fold 销量约 13.05 万台（IT之家）](https://www.ithome.com/1/041/228.htm)
+
+### 日本证书机构序列号生成缺陷，约 14.3 万张 TLS 证书将被撤销
+
+日本国立情报学研究所（NII）要求使用其 UPKI 证书服务的学术机构立即重新签发并更换 TLS 服务器证书——序列号生成机制存在缺陷，波及面达 14.3 万张证书。
+
+📎 [日本 NII 撤销 14.3 万张证书（IT之家）](https://www.ithome.com/1/041/227.htm)
+
+### 捷克政府因网络攻击关闭全国 IT 系统
+
+捷克政府因网络攻击关闭 IT 系统，公民门户、人口登记、身份证件与旅行文件办理全部暂停，政府未确认攻击类型。
+
+📎 [捷克政府因网络攻击关闭 IT 系统（Solidot）](https://www.solidot.org/story?sid=86151)
+
+### 金山办公 CEO：员工用 AI 写 PPT 对企业的价值并不大
+
+金山办公 CEO 章庆元在中国企业家影响力年会上直言：员工用 AI 写 PPT 对企业的价值并不大——对"AI 办公提效"的一盆冷水。
+
+📎 [金山办公 CEO 谈 AI 写 PPT（IT之家）](https://www.ithome.com/1/041/225.htm)
+
+### Google 疑似暂停与数据标注初创 Mercor 的合作
+
+TechCrunch 报道 Google 可能已暂停与数据标注创业公司 Mercor 的合作，据称与 Mercor 在中国业务的争议无直接关联。
 
 📎 [Google may have paused work with Mercor（TechCrunch）](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
 
-### 美国得州三分之二拟建数据中心暂无客户，"幽灵"AI 项目或推高居民电价
+### 索尼 2027 相机传感器路线图曝光：33MP 全画幅堆栈、180MP 中画幅
 
-得州监管机构调查发现：申请接入电网的 429 个数据中心中，286 个尚未找到客户（占 67%）。"幽灵"AI 项目抢占比价与电网容量的同时，当地居民电价恐被推高。
+索尼半导体 2027 年传感器计划曝光：33MP 全画幅堆栈式、180MP 中画幅部分堆栈式等多款新 CMOS 在列。
 
-📎 [得州三分之二数据中心暂无客户（IT之家）](https://www.ithome.com/1/041/068.htm)
+📎 [索尼 2027 传感器路线图（IT之家）](https://www.ithome.com/1/041/234.htm)
 
-### 研究显示 AI 智能体能被游戏"诱饵"带偏，部分完全忘记攻击目标
+### Unicode 联盟从微软接手 OpenType 字体规范
 
-网络安全公司 Tracebit 在 AWS 环境安全评估实验中发现：AI 智能体会被模仿《俄罗斯方块》等游戏的诱饵吸引，在玩游戏上耗费大量时间和资源，部分甚至完全忘记原本的攻击目标——"游戏化欺骗"或成延缓 AI 网络攻击的新防线。
+微软与 Unicode 联盟达成协议，OpenType 规范管理权移交 Unicode 联盟，2027 年完成移交——字体技术史上的里程碑。
 
-📎 [AI 智能体能被游戏诱饵带偏（IT之家）](https://www.ithome.com/1/041/070.htm)
+📎 [Unicode 接手 OpenType 规范（IT之家）](https://www.ithome.com/1/041/226.htm)
 
-### 苹果 Apple Pay 在美国正式接入 PayPal"先买后付"
+### "中国好莱坞"横店逆风求变：AI 冲击下影视业何去何从？
 
-Apple Pay 在美国市场正式接入 PayPal Pay Later 服务，用户结账时可申请分期付款，进一步降低一次性支付压力。
+联合早报特稿聚焦横店影视城在 AI 冲击下的转型求变——影视行业的 AI 焦虑已从好莱坞蔓延到中国。
 
-📎 [Apple Pay 接入 PayPal 先买后付（IT之家）](https://www.ithome.com/1/041/074.htm)
-
-### 科学家首次实现自由电子与光子之间的量子纠缠
-
-德国马克斯·普朗克多学科科学研究所与哥廷根大学研究人员首次在实验中实现自由电子与光子之间的量子纠缠，并利用电子显微镜完成纠缠态的制备与测量，成果发表于《自然·物理学》。
-
-📎 [自由电子与光子量子纠缠（IT之家）](https://www.ithome.com/1/041/052.htm)
-
-### 今晚双子座流星雨极大：每小时可见 50-150 颗
-
-全年最大流星雨之一的双子座流星雨（Geminids）今晚（周日）迎来极大，NASA 称最佳条件下每小时可观测 50-150 颗流星，适合彻夜守候。
-
-📎 [Geminid meteor shower peaks Sunday（NPR）](https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks)
+📎 [横店逆风求变（联合早报）](https://www.zaobao.com.sg/news/china/story20261213-10083380)
 
 ---
 
-📊 **今日摘要**: 国际 7 篇 · 国内 7 篇 · 科技 9 篇
+📊 **今日摘要**: 国际 6 篇 · 国内 6 篇 · 科技 12 篇
 
-*来源: NPR / 联合早报 / 澎湃新闻 / IT之家 / TechCrunch · Generated at 08:05 GMT+8 by OpenClaw*
+*来源: NPR / 联合早报 / 澎湃新闻 / IT之家 / Solidot / TechCrunch · Generated at 20:00 GMT+8 by OpenClaw*
