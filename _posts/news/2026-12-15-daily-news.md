@@ -1,159 +1,223 @@
 ---
 layout: default
-title: "新闻速递 — 2026年12月15日"
+title: "新闻速递 — 2026年12月15日（晚间更新）"
 date: 2026-12-15
 section: news
 ---
 
-# 📰 新闻速递 — 2026年12月15日
+# 📰 新闻速递 — 2026年12月15日（晚间更新）
 
 ---
 
 ## 🌍 国际新闻
 
-### G20 迈阿密峰会正式举行：习近平出席第二十一次峰会并发表重要讲话
+### 🔴 G20 晚宴夜：中美元首关税交锋，特朗普抛"橄榄枝"拟输美油赴华炼制
 
-二十国集团领导人第二十一次峰会当地时间周一在美国迈阿密正式开幕，习近平出席峰会并发表重要讲话。特朗普以"主场"姿态迎接，但多名政要缺席令其预期的主场效应打折。峰会前特朗普放风"美中将延长贸易休战"，习特会与晚宴互动成为全球焦点。
+迈阿密 G20 峰会进入第二天。习近平出席峰会欢迎晚宴；中美元首就关税问题正面交锋，特朗普抛出橄榄枝——提议美国出口原油赴华提炼。联合早报称多名政要缺席令特朗普预期的"主场效应"打折；澎湃读报头版聚焦"走好大国正确相处之路"。
 
-📎 [习近平出席二十国集团领导人第二十一次峰会并发表重要讲话（澎湃）](https://www.thepaper.cn/newsDetail_forward_34698553)
-📎 [视频丨习近平出席二十国集团领导人第二十一次峰会（澎湃）](https://www.thepaper.cn/newsDetail_forward_34698754)
+📎 [中美元首G20关税交锋 特朗普抛橄榄枝拟输美油赴华炼制（联合早报）](https://www.zaobao.com.sg/news/world/story20261215-10154965)
+📎 [视频丨习近平出席G20峰会欢迎晚宴（联合早报）](https://www.zaobao.com.sg/news/china/story20261215-10155205)
+📎 [澎湃读报丨走好大国正确相处之道，G20再聚首（澎湃）](https://www.thepaper.cn/newsDetail_forward_34700506)
 📎 [G20之美国观察丨动力与利益（澎湃）](https://www.thepaper.cn/newsDetail_forward_34695140)
-📎 [Trump's Florida G20 summit begins Monday with some notable absences（NPR）](https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit)
+
+### 普京视频致辞 G20：俄罗斯对与乌克兰和平"持开放态度"
+
+普京以视频方式向 G20 峰会发表讲话，称俄罗斯对与乌克兰实现和平持开放态度——俄乌和谈信号在峰会场内罕见释放。
+
+📎 [Putin tells the G20 Russia is open to peace with Ukraine（NPR）](https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine)
+
+### G20 场边外交：高市早苗主动与习近平握手；中欧"保持沟通管控分歧"
+
+日本首相高市早苗在峰会期间主动与习近平握手，中日关系解冻信号微妙。中欧领导人亦举行场边会晤：保持沟通、管控分歧，但核心矛盾未消。
+
+📎 [高市早苗G20峰会期间主动跟习近平握手（联合早报）](https://www.zaobao.com.sg/news/china/story20261215-10156050)
+📎 [中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消（联合早报）](https://www.zaobao.com.sg/news/china/story20261214-10154083)
+
+### "非常随机"：特朗普 Truth Social 将与核聚变公司合并
+
+特朗普媒体集团（TMTG）宣布与核聚变公司 TAE Technologies 合并——媒体公司拥抱聚变能源，NPR 直呼"very random"，市场哗然。
+
+📎 [Trump's Truth Social venture is merging with a nuclear fusion company（NPR）](https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion)
+
+### 澳洲 Woolworths 遭网络攻击：货架被扫空、线上购物瘫痪
+
+澳大利亚最大连锁超市 Woolworths 遭大规模网络攻击，多地门店货架空空如也，线上购物全面暂停——零售关键基础设施安全再敲警钟。
+
+📎 [Cyberattack leaves shelves empty at Woolworths（NPR）](https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store)
+
+### 美法官驳回对前 FBI 局长科米的涉密泄露案
+
+联邦法官驳回了对前 FBI 局长 James Comey 的机密泄露案——特朗普政府对其头号"宿敌"的司法追击受挫。
+
+📎 [Judge dismisses classified leak case against ex-FBI director James Comey（NPR）](https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey)
+
+### 英伟达合作伙伴超微加大游说：芯片走私审查风暴中自保
+
+Super Micro 在美国对芯片走私的审查升级之际，明显加紧游说——英伟达生态链的"合规焦虑"浮出水面。
+
+📎 [Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny（NPR）](https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny)
 
 ### 以色列新政府与内塔尼亚胡决裂，启动 10·7 事件调查
 
-以色列新政府打破内塔尼亚胡的长期阻挠，正式对 2023 年 10 月 7 日袭击事件展开调查——政治问责与安全体制反思的标志性转折。
+以色列新政府打破内塔尼亚胡的长期阻挠，正式对 2023 年 10 月 7 日袭击事件展开调查。
 
-📎 [Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry（NPR）](https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry)
+📎 [Israel's new government launches Oct. 7 inquiry（NPR）](https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry)
 
-### 亚马逊雨林守护者、巴西酋长拉奥尼去世，享年 94 岁
+### 亚马逊守护者、巴西酋长拉奥尼去世，享年 94 岁；美最高法院维持公立学校"十诫"法
 
-Chief Raoni Metuktire 一生为亚马逊雨林与原住民权益奔走，曾让"雨林保护"成为全球议题。他的离世被视为全球环保事业的重大损失。
+Chief Raoni 一生为雨林与原住民权益奔走；最高法院拒绝受理上诉，实质维持公立学校展示《十诫》的法律——政教分离边界持续后移。
 
-📎 [Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94（NPR）](https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies)
-
-### 美国最高法院维持公立学校"十诫"展示法
-
-最高法院拒绝受理相关上诉，实质上维持了要求公立学校展示《十诫》的法律——政教分离边界在美国持续后移。
-
-📎 [Supreme Court leaves in place laws requiring Ten Commandments in public schools（NPR）](https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments)
-
-### 白宫为美联储理事 Lisa Cook 举行"听证"；密尔沃基清真寺枪击案后续
-
-白宫罕见为美联储理事 Lisa Cook 举行"听证"施压，美联储独立性再受拷问。另讯：密尔沃基清真寺枪击案遇难者父亲公开悼念儿子，社区仍在等待调查结果。
-
-📎 [White House holds a 'hearing' for Lisa Cook（NPR）](https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing)
-📎 [Father remembers son killed in Milwaukee mosque shooting（NPR）](https://www.npr.org/2026/12/14/nx-s1-6077427/father-remembers-son-killed-in-milwaukee-mosque-shooting)
+📎 [Brazil's Chief Raoni dies at 94（NPR）](https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies)
+📎 [Supreme Court leaves Ten Commandments laws in place（NPR）](https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments)
 
 ---
 
 ## 🇨🇳 国内新闻
 
-### 🔴 甘肃会宁 5.8 级地震：遇难人数维持在 61 人，搜救工作基本完成
+### 🔴 习近平在中央经济工作会议上"加重语气"
 
-甘肃白银市会宁县 5.8 级地震搜救工作已基本完成，遇难人数维持在 61 人（外媒口径 62 人）、百余人受伤。降雪低温下，救灾重心转向安置与防冻。
+一年一度的中央经济工作会议召开。联合早报注意到，习近平在部署明年经济工作时"加重语气"——在外部环境不确定加大背景下，政策取态引发高度关注。
 
-📎 [Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search（NPR）](https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china)
+📎 [下午察：习近平在年度经济会议上"加重语气"（联合早报）](https://www.zaobao.com.sg/news/china/story20261214-10152720)
+
+### 中央气象台：冰冻、暴雪、低温三预警齐发
+
+中央气象台罕见同日发布冰冻、暴雪、低温三项预警——大范围寒潮雨雪正影响中东部，与甘肃震区低温叠加，防冻压力陡增。
+
+📎 [中央气象台冰冻暴雪低温三预警齐发（澎湃）](https://www.thepaper.cn/newsDetail_forward_34700109)
+
+### 甘肃会宁 5.8 级地震：破坏力为何如此之大？
+
+搜救基本完成、遇难人数维持 61 人，焦点转向复盘：一场 5.8 级地震为何造成如此破坏？地质结构与建筑抗震短板进入讨论视野。
+
+📎 [甘肃会宁5.8级地震破坏力为何如此之大？（澎湃）](https://www.thepaper.cn/newsDetail_forward_34695199)
 📎 [甘肃会宁5.8级地震已致61人遇难、百余人受伤（澎湃）](https://www.thepaper.cn/newsDetail_forward_34694621)
-📎 [直播丨甘肃会宁5.8级地震新闻发布会（澎湃）](https://www.thepaper.cn/newsDetail_forward_34696814)
+
+### 《GTA 6》被中国多个平台禁播
+
+首个 GTA 6 实机预告持续发酵之际，中国多个平台对该系列内容祭出禁播——游戏内容监管与全球顶级 IP 的碰撞。
+
+📎 [《GTA 6》被中国多个平台禁播（联合早报）](https://www.zaobao.com.sg/news/china/story20261214-10151609)
+
+### 于立军已任中央统战部副部长、全国工商联党组书记（正部长级）
+
+📎 [于立军已任中央统战部副部长（澎湃）](https://www.thepaper.cn/newsDetail_forward_34697775)
 
 ### 海南自贸港封关满一年："身份切换"的细水长流
 
-海南自由贸易港全岛封关运作满一年，官方盘点称变化"看得见、摸得着、感受得到"；一线记者观察认为封关让海南切换了"身份"，真正的影响细水长流。
+全岛封关运作满一年，官方盘点称变化"看得见、摸得着"；记者观察认为封关让海南切换了"身份"，真正影响细水长流。
 
 📎 [海南自贸港封关满一年（澎湃）](https://www.thepaper.cn/newsDetail_forward_34623183)
 📎 [记者手记丨封关让海南切换了"身份"（澎湃）](https://www.thepaper.cn/newsDetail_forward_34494044)
-
-### 十大券商看后市：继续看好 A 股修复行情，短期或窄幅震荡
-
-券商年度策略密集出炉：主流观点继续看好 A 股修复行情，但预计短期以窄幅震荡为主。
-
-📎 [十大券商看后市（澎湃）](https://www.thepaper.cn/newsDetail_forward_34693047)
 
 ---
 
 ## 💼 科技新闻
 
+### 🔴 GPT-6.3 靠写代码"拍片"：冯骥直呼"惨绝人寰"，专业视频模型护城河还剩多少？
+
+GPT-6.3 的视频生成能力靠"写代码"完成复杂运镜与叙事，《黑神话》制作人冯骥看后直呼"惨绝人寰"。澎湃追问：Sora、Veo 们的护城河还剩多少？同日 IT之家报道：GPT-6.3 Astra 被网友直呼"恐怖如斯"，可通过分析声音或动作轨迹判断用户写的字。
+
+📎 [GPT-6.3靠写代码"拍片"，冯骥直呼"惨绝人寰"（澎湃）](https://www.thepaper.cn/newsDetail_forward_34697407)
+📎 [GPT-6.3 Astra 被网友直呼"恐怖如斯"（IT之家）](https://www.ithome.com/1/042/380.htm)
+
+### 郭明錤：OpenAI 首款消费级 AI 硬件 2027 年 Q2 量产，全年出货 600~700 万台
+
+知名分析师郭明錤预测 OpenAI 首款消费级 AI 硬件将于 2027 年 Q2 量产、全年出货 600~700 万台——OpenAI 硬件路线图首次有了可信时间表。
+
+📎 [郭明錤预测 OpenAI 首款消费级 AI 硬件（IT之家）](https://www.ithome.com/1/042/393.htm)
+
+### 商汤发布 SenseNova 6.9 Flash：三维空间构建 + 代码生成视频，目标 2027 年国产芯片承载八成推理
+
+商汤发布 SenseNova 6.9 Flash，主打三维空间构建与代码生成视频；同时提出激进目标——2027 年国产芯片承载八成推理算力。
+
+📎 [商汤发布 SenseNova 6.9 Flash（IT之家）](https://www.ithome.com/1/042/374.htm)
+
+### Meta 被法国罚款 2.75 亿欧元：滥用在线广告市场支配地位
+
+法国竞争监管机构认定 Meta 滥用在在线广告市场的支配地位，处以 2.75 亿欧元罚款——欧洲对美科技巨头的监管再加一码。
+
+📎 [Meta 被法国监管机构罚款 2.75 亿欧元（IT之家）](https://www.ithome.com/1/042/439.htm)
+
+### 英特尔遭勒索组织点名：限期 12 月 21 日前支付赎金
+
+英特尔被勒索组织公开点名，限 12 月 21 日前支付赎金，英特尔称尚无入侵证据——真假难辨的勒索"点名"已是科技巨头新常态。
+
+📎 [英特尔遭勒索组织点名（IT之家）](https://www.ithome.com/1/042/343.htm)
+
+### 腾讯：国行 Nintendo Switch 维修服务 12 月 31 日停止
+
+腾讯提醒：国行 Switch 及相关配件的维修服务将于今年 12 月 31 日全面停止——国行主机时代正式落幕的又一注脚。
+
+📎 [国行 Nintendo Switch 维修服务将停止（IT之家）](https://www.ithome.com/1/042/386.htm)
+
+### Neuralwatt：不建新电厂，让现有数据中心推理容量翻倍
+
+初创 Neuralwatt 声称其软件能让今天的数据中心在不新增电力的前提下承载两倍推理负载——"省电版"算力扩张路线。
+
+📎 [Neuralwatt says it can double inference capacity（TechCrunch）](https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/)
+
+### Shine Fusion 融资超 3 亿美元：不走寻常路的聚变路线
+
+Shine Fusion 不打算建示范电站，但投资人就吃这套——聚变赛道"务实派"再获大额注资。
+
+📎 [Shine Fusion raises over $300M（TechCrunch）](https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/)
+
+### Oracle：微软放弃的 GPU"立马转售"，并称 AI 扩张"2030 年前资金充足"
+
+Oracle 确认微软已终止大额 Oracle 云合同，但称已将腾出的 GPU 立即转售、反而赚了一笔；同时回击 AI 看空者：2030 年前的 AI 建设资金无虞。
+
+📎 [Oracle said it immediately sold Microsoft's abandoned GPUs（TechCrunch）](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/)
+📎 [Oracle says it's 'fully funded' through 2030（TechCrunch）](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/)
+
 ### 苹果三系统同日更新：Apple 智能中国首秀，Siri Recap / Live Rewind 推迟
 
-苹果推送 iOS / iPadOS 27.3、watchOS 27.3、macOS 27.3 三大正式版：Apple 智能面向中国用户正式推出；watchOS 的 Siri AI 支持"一句话控制多个设备"；macOS 首次原生支持实时活动、Safari 新增垂直标签页。但 Apple Watch 的 Siri Recap 与 Live Rewind 两项音频智能功能确认推迟——苹果称"需继续打磨"。同日微信官宣支持"方言语音转文字"；法拉第未来官宣退出整车制造业务；恒大汽车正式从港股退市。
+苹果推送 iOS / iPadOS / watchOS / macOS 27.3 正式版：Apple 智能面向中国用户推出；macOS 首次原生支持实时活动。但 Siri Recap 与 Live Rewind 确认推迟——"需继续打磨"。
 
-📎 [IT早报 1215：Apple 智能中国首秀等（IT之家）](https://www.ithome.com/1/041/832.htm)
-📎 [苹果 watchOS 27.3 正式版发布（IT之家）](https://www.ithome.com/1/041/819.htm)
-📎 [苹果 macOS 27.3 正式版发布（IT之家）](https://www.ithome.com/1/041/817.htm)
-📎 [需继续打磨，苹果推迟上线 Siri Recap 和 Live Rewind（IT之家）](https://www.ithome.com/1/041/826.htm)
+📎 [IT早报 1215：Apple 智能中国首秀（IT之家）](https://www.ithome.com/1/041/832.htm)
+📎 [苹果推迟上线 Siri Recap 和 Live Rewind（IT之家）](https://www.ithome.com/1/041/826.htm)
 📎 [Apple says Siri Recap and Live Rewind won't ship（TechCrunch）](https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/)
 
-### 谷歌发布全新消费级智能体 Gemini Agent：能帮你打电话买东西
+### 谷歌 Gemini Agent 登场：能帮你打电话买东西
 
-谷歌周一发布 Gemini Agent，提供跨消息传递上下文的单一对话流，能直接打电话完成购买——正面挑战 Instinct 与 Muse，率先在美国、加拿大、澳大利亚和韩国上线。
+谷歌发布消费级智能体 Gemini Agent，跨消息上下文单一对话流，能直接打电话完成购买——率先在美国、加拿大、澳大利亚和韩国上线。
 
 📎 [谷歌发布全新 AI 智能体 Gemini Agent（IT之家）](https://www.ithome.com/1/041/827.htm)
 📎 [Google's new Gemini agent takes on Muse and Instinct（TechCrunch）](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/)
 
-### OpenAI 发布 Skydive：语音高速控制电脑
+### OpenAI Skydive：语音高速控制电脑
 
-OpenAI 推出 Skydive，用户可以直接"对 OpenAI 的模型说话"来高速操控自己的电脑——语音驱动的 computer use 正式登场。
+OpenAI 推出 Skydive，用户可直接"对模型说话"高速操控电脑——语音驱动的 computer use 正式登场。
 
-📎 [OpenAI's Skydive offers high-speed voice-controlled computer use（TechCrunch）](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)
+📎 [OpenAI's Skydive offers voice-controlled computer use（TechCrunch）](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)
 
 ### 微软多事之秋：Azure 刚复又崩，约 80 个美国政府机构遭 AI 黑客攻击
 
-微软刚在周一解决 Azure 周末超 8 小时宕机，多个 Microsoft 365 服务（Teams、网页版 Office、SharePoint、OneDrive）又大规模瘫痪，故障报告以欧洲为主。更严重的是：路透社披露，微软 Web 服务器安全漏洞被利用后，NASA、能源部、专利商标局等约 80 个美国联邦、州和地方政府机构遭遇使用 AI 工具的新一轮黑客攻击，严重程度尚无法确定。
+Azure 周末宕机 8 小时刚修复，Microsoft 365 多服务又大规模瘫痪；路透社披露微软漏洞被利用后，NASA、能源部等约 80 个美政府机构遭 AI 驱动的新一轮黑客攻击。
 
-📎 [Azure 刚恢复，微软多个 Microsoft 365 服务又崩了（IT之家）](https://www.ithome.com/1/041/829.htm)
-📎 [微软云服务全球多地故障超八小时（澎湃）](https://www.thepaper.cn/newsDetail_forward_34693339)
-📎 [微软软件曝漏洞后约80个美国政府机构遭AI黑客攻击（IT之家）](https://www.ithome.com/1/041/828.htm)
-📎 [A fresh wave of AI-led hacks hit dozens of US government websites（TechCrunch）](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/)
+📎 [Azure 刚恢复，微软多个服务又崩了（IT之家）](https://www.ithome.com/1/041/829.htm)
+📎 [约80个美国政府机构遭AI黑客攻击（IT之家）](https://www.ithome.com/1/041/828.htm)
 
-### Epic 高管称 GPT-6.3 Astra"数月就能做出 GTA 6 规模的游戏"，引发争议
+### Kodiak AI 无人卡车正式商运；Perplexity 估值 350 亿融资
 
-Epic Games COO Daniel Vogel 盛赞生成式 AI 与 GPT-6.3 Astra，称其数月即可做出媲美《GTA 6》规模的游戏——言论在游戏圈引发巨大争议，"AI 能否替代手工打磨"之争再起。
+Kodiak AI 无人卡车在德州为宜家每日送货、驾驶座无安全员；Perplexity 以 350 亿美元估值完成融资，英伟达参投；ClickHouse 融 5 亿美元估值 250 亿——"agent 的数据库"一年估值跳涨百亿。
 
-📎 [Epic Games 高管言论引争议（IT之家）](https://www.ithome.com/1/041/836.htm)
+📎 [Kodiak AI commercial driverless trucking（TechCrunch）](https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/)
+📎 [Perplexity raises at $35B valuation（TechCrunch）](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/)
+📎 [ClickHouse raises $500M at $25B（TechCrunch）](https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/)
 
-### Meta "Vellum 项目"曝光：试图购入并扫描 2000 万册实体书训练 AI
+### 手机 · 汽车快讯：问界新 M7 上市 1 小时大定 5800 台；C919 空地互联首航；特斯拉 TAD 过欧盟关
 
-Politico 从 Meta 版权诉讼披露的内部文件中发现"Vellum 项目"：Meta 曾试图直接购买数百万册实体书再用工业级扫描仪扫描以规避盗版争议——但这一流程容易毁掉珍稀书籍，图书界哗然。
+问界新 M7 旗舰 SUV 上市 1 小时大定破 5800 台（28.98 万元起）；全球首架空地互联版 C919 入列东航，万米高空免费上网；特斯拉 TAD 辅助驾驶获欧盟投票支持；地平线余凯确认星空芯片 S6P 不受美 BIS 新规影响；华为 Pura 90 系列销量突破 200 万台；岚图梦想家 9 右舵版香港上市（109.9 万港元起）；追觅被曝拖欠合作款将被停用飞书账号。
 
-📎 [曝 Meta 试图购入、扫描 2000 万册图书训练 AI（IT之家）](https://www.ithome.com/1/041/830.htm)
-
-### Perplexity 以 350 亿美元估值融资，英伟达参与
-
-Perplexity 完成新一轮融资，估值达 350 亿美元，英伟达参与投资——"转向企业 AI"的战略被证明奏效，AI 搜索战争进入深水区。
-
-📎 [Perplexity raises at $35 billion valuation with participation from Nvidia（TechCrunch）](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/)
-
-### ClickHouse 融资 5 亿美元估值 250 亿："agent 的数据库"一年估值跳涨
-
-数据库公司 ClickHouse 获高盛领投 5 亿美元融资，估值从一年前 150 亿美元跃升至 250 亿美元——其定位正是"为 agent 而生的数据库"。
-
-📎 [ClickHouse raises $500M at $25B valuation from Goldman Sachs（TechCrunch）](https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/)
-
-### Kodiak AI 无人卡车正式商运：德州公路为宜家每日送货，无安全员
-
-Kodiak AI 的无人驾驶重型卡车开始在德州一段高速公路上为宜家每日运送货物——驾驶座上不再有人类安全员，商用车自动驾驶的里程碑时刻。
-
-📎 [Kodiak AI makes the leap to commercial driverless trucking（TechCrunch）](https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/)
-
-### AI 算力能源热：核裂变初创 5 个月融资 9.35 亿美元，培育钻石给芯片散热
-
-Antares Nuclear 宣布 4.65 亿美元 D 轮，五个月内累计融资 9.35 亿美元，将为美军建造小型模块化反应堆——AI 电力需求持续引爆核能赛道。散热端同样魔幻：初创公司 Kara 融 820 万美元，用实验室培育钻石给 AI 芯片降温。
-
-📎 [Antares Nuclear has raised $935M in less than 5 months（TechCrunch）](https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/)
-📎 [Kara raises $8.2M to cool AI chips with lab-grown diamonds（TechCrunch）](https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/)
-
-### 微软确认 2027 年起 Win11 新版本放弃传统 BIOS；Apple Watch 血氧专利案落幕
-
-微软证实 2027 年起 Windows 新预览版及未来版本不再支持传统 BIOS 启动，UEFI 成为硬性要求。另讯：美国最高法院拒绝受理苹果在 Masimo 血氧专利纠纷中的上诉，旷日持久的 Apple Watch 进口禁令风波正式落幕；联想英特尔版 Legion Go Gen 2 掌机曝光（至高搭载锐炫 G3 Extreme）；宝马确认首款纯电 M3 明年 1 月 6 日 CES 首发、四电机布局。
-
-📎 [微软确认 2027 年起 Win11 不再支持传统 BIOS（IT之家）](https://www.ithome.com/1/041/834.htm)
-📎 [美国最高法院拒绝受理苹果上诉（IT之家）](https://www.ithome.com/1/041/831.htm)
-📎 [联想英特尔版 Legion Go Gen 2 掌机曝光（IT之家）](https://www.ithome.com/1/041/835.htm)
-📎 [宝马新世代纯电 M3 明年 1 月 6 日首秀（IT之家）](https://www.ithome.com/1/041/833.htm)
+📎 [问界新 M7 上市 1 小时大定突破 5800 台（IT之家）](https://www.ithome.com/1/042/442.htm)
+📎 [全球首架空地互联版 C919 入列东航（IT之家）](https://www.ithome.com/1/042/385.htm)
+📎 [特斯拉 TAD 辅助驾驶通过欧盟投票支持（IT之家）](https://www.ithome.com/1/042/391.htm)
+📎 [地平线：星空芯片 S6P 不受 BIS 新规影响（IT之家）](https://www.ithome.com/1/042/390.htm)
+📎 [华为 Pura 90 系列销量突破 200 万台（IT之家）](https://www.ithome.com/1/042/402.htm)
 
 ---
 
-📊 **今日摘要**: 国际 5 篇 · 国内 3 篇 · 科技 11 篇
+📊 **今日摘要**: 国际 9 篇 · 国内 6 篇 · 科技 15 篇
 
-*来源: NPR / 联合早报 / 澎湃新闻 / IT之家 / TechCrunch · Generated at 08:00 GMT+8 by OpenClaw*
+*来源: NPR / 联合早报 / 澎湃新闻 / IT之家 / TechCrunch · Generated at 20:05 GMT+8 by OpenClaw*
