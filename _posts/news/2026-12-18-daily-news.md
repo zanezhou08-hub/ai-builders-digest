@@ -1,216 +1,157 @@
 ---
 layout: default
-title: "新闻速递 — 2026年12月18日"
+title: "新闻速递 — 2026年12月18日（晚间更新）"
 date: 2026-12-18
 section: news
 ---
 
-# 📰 新闻速递 — 2026年12月18日
+# 📰 新闻速递 — 2026年12月18日（晚间更新）
 
 ---
 
 ## 🌍 国际新闻
 
-### 🔴 中美贸易休战再延期：商务部确认落实，美为稀土暂停一项出口管制
+### 🔴 古特雷斯深情告别联合国："深感忧虑"地离任
 
-中国商务部表示中美将落实贸易休战协议进一步延期；同日，美国商务部长卢特尼克披露，为换取中国稀土供应，美方暂停一项出口管制——休战延期与出口管制松动同框出现，交易结构逐渐清晰。
+联合国秘书长古特雷斯发表告别演讲，以"深感忧虑"（deeply troubled）作别十年任期——卸任之际，他为多边主义留下沉重注脚。同日，英国首相提议废除非民选的上议院，欧洲政治机构的改革浪潮与全球治理的告别情绪同频。
 
-📎 [中国商务部：中美将落实贸易休战协议进一步延期（联合早报）](https://www.zaobao.com.sg/news/china/story20261217-10168499)
-📎 [美商务部长称为换取中国稀土供应 美暂停一项出口管制（联合早报）](https://www.zaobao.com.sg/news/world/story20261218-10171955)
-📎 [中美关税休战协议是否延长？（澎湃）](https://www.thepaper.cn/newsDetail_forward_34721846)
+📎 [Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'（NPR）](https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres)
+📎 [British Prime Minister proposes abolishing the unelected House of Lords（NPR）](https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords)
 
-### 🔴 爱泼斯坦透明法案：共和党议员大举倒戈，国会压倒性推翻特朗普否决
+### 🔴 菲律宾副总统莎拉·杜特尔特遭弹劾定罪
 
-继特朗普否决要求公开更多爱泼斯坦案文件的法案后，美国国会以压倒性多数推翻否决——大批共和党议员倒戈，法案正式成为法律。这是特朗普任内遭推翻的否决之一，"文件解密"拉锯以国会胜利告一段落。
+菲律宾参议院对副总统莎拉·杜特尔特弹劾案投出 15 张有罪票，弹劾定罪成立——杜特尔特家族与马科斯阵营的权力对决以家族站队划出分界线，副总统职位易主风波将深刻改写菲政局。
 
-📎 [美共和党议员大举倒戈 推翻特朗普对爱泼斯坦法案否决（联合早报）](https://www.zaobao.com.sg/news/world/story20261218-10171931)
-📎 [Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law（NPR）](https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency)
+📎 [释新闻｜菲律宾副总统莎拉·杜特尔特遭弹劾定罪：15张有罪票背后的家族站队（澎湃）](https://www.thepaper.cn/newsDetail_forward_34722903)
 
-### 🔴 英伟达听证会风暴：卢特尼克强硬辩护、"砖化"走私芯片令、董事会明年公开作证
+### 🔴 芯片 MATCH Act 在欧洲遭遇抵制
 
-参议院银行委员会听证会上，商务部长卢特尼克为英伟达及黄仁勋辩护（"你知道这有多疯狂吗"——议员语），并宣布将要求科技公司在被走私入中国的出口管制芯片中加入使其"变砖"的软件；同日，英伟达董事会被要求明年就芯片走私公开作证。场外，鸿海子公司近百颗英伟达 B200 芯片失窃、涉事员工被羁押——走私阴云从政策议题变成现实案件。
+美国 MATCH Act 相关限制在芯片供应链上引发欧洲各国反对声浪——继英伟达听证会后，半导体管制战线正从华盛顿向布鲁塞尔蔓延。
 
-📎 [In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia（NPR）](https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia)
-📎 [Lutnick says he will require tech to 'brick' chips and GPUs smuggled into China（TechCrunch）](https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/)
-📎 [Nvidia's board told to testify publicly about chip smuggling next year（TechCrunch）](https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/)
-📎 [曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押（IT之家）](https://www.ithome.com/1/043/784.htm)
+📎 [MATCH Act opposition mounts in Europe over chip supply chains（环球网英文版）](https://www.globaltimes.cn/page/202612/1376429.shtml)
 
-### 🔴 欧盟向 TikTok 开出 20 亿欧元"成瘾设计"罚单
+### 德国 30 亿欧元新能源车补贴争议：中国产车型获补数超德国本土
 
-欧盟认定 TikTok 的"成瘾性设计"造成危害，罚款 20 亿美元（约 26 亿新元），并要求整改无限滚动、自动播放等功能——监管矛头首次系统性指向推荐系统的"沉迷机制"本身。
+德国 30 亿欧元新能源汽车补贴名单引发关注——中国生产车型获补数量超过德国本土品牌，欧洲汽车产业的补贴政治学再度引爆舆论。
 
-📎 [涉助长成瘾设计 欧盟向TikTok开出逾26亿新元天价罚单（联合早报）](https://www.zaobao.com.sg/news/world/story20261217-10170963)
-📎 [The EU fines TikTok $2 billion over its 'addictive' design（NPR）](https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok)
-📎 [TikTok fined $2B by EU over harmful impact of its 'addictive design'（TechCrunch）](https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/)
+📎 [德国 30 亿欧元补贴新能源汽车引发关注：中国生产车型获补数量超德国本土（IT之家）](https://www.ithome.com/1/044/258.htm)
 
-### 俄罗斯就乌克兰战场用核问题展开民调
+### 快讯：Mangione 量刑在即；甘肃会宁震区学校复课；对韩签证费减免延长
 
-消息人士称，俄罗斯国内正就乌克兰战场使用核武器的问题展开民调——核门槛议题从威慑语言滑向民意测试，值得警惕。俄乌方面，昨日欧盟再对俄制裁、全面开启乌克兰入盟谈判的格局延续。
+美国联合健康 CEO 枪击案凶手 Mangione 量刑在即，遇害者汤普森家人发声哀痛；甘肃会宁震区学校已复课；中国延长对韩 25% 签证费减免，中韩人员往来与贸易同步升温。
 
-📎 [消息：俄罗斯就乌克兰战场用核问题展开民调（联合早报）](https://www.zaobao.com.sg/news/world/story20261218-10171447)
-
-### 美众议院通过中国汽车禁令，法案交特朗普签署
-
-在美国参议院通过后，众议院也通过拟全面禁止中国汽车至少 15 年的法案，只待特朗普签署成法——贸易保护边界从芯片、AI 延伸至整车。
-
-📎 [美国众议院通过中国汽车禁令 法案交特朗普签署（联合早报）](https://www.zaobao.com.sg/news/china/story20261218-10171916)
-
-### 欧印签"史上最大"自贸协定：20 亿人口市场应对中美
-
-欧盟与印度签署被称为"史上最大"的自贸协定，打造 20 亿人口统一市场——全球贸易阵营化时代，第三方力量在重排队形。
-
-📎 [欧印签"史上最大"自贸协定 打造20亿人口市场应对中美挑战（联合早报）](https://www.zaobao.com.sg/news/world/story20261217-10169168)
-
-### 意大利立法禁止 13 岁以下儿童使用社交媒体
-
-意大利通过新法，禁止 13 岁以下儿童使用社交媒体——未成年人保护立法在欧洲继续加码。
-
-📎 [意大利通过新法 禁13岁以下儿童用社媒（联合早报）](https://www.zaobao.com.sg/news/world/story20261217-10170630)
-
-### 快讯：美国务院疑遭网络攻击下线部分系统；秘鲁山体滑坡 13 死；李在明支持率跌破三成
-
-美国国务院疑似遭网络攻击，已下线部分系统并展开调查；秘鲁山体滑坡至少 13 人死亡；韩国总统李在明支持率跌破三成关键门槛，执政一年半恐沦"跛脚鸭"；日本陆上自卫官私训身亡隐瞒逾两月，防长小泉国会去留成焦点。
-
-📎 [美国国务院疑遭网络攻击，下线部分系统并展开调查（IT之家）](https://www.ithome.com/1/043/802.htm)
-📎 [李在明支持率跌破三成关键门槛 执政一年半恐沦"跛脚鸭"（联合早报）](https://www.zaobao.com.sg/news/world/story20261217-10170449)
-📎 [陆上自卫官私训身亡隐瞒逾两月 防长小泉遭国会炮轰去留成焦点（联合早报）](https://www.zaobao.com.sg/news/world/story20261217-10170862)
+📎 [Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss（NPR）](https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo)
+📎 [Schools resume classes in quake-hit Huining County, China's Gansu（环球网英文版）](https://www.globaltimes.cn/page/202612/1376414.shtml)
+📎 [China extends 25% visa fee cuts as travel, trade with South Korea surge（环球网英文版）](https://www.globaltimes.cn/page/202612/1376450.shtml)
 
 ---
 
 ## 🇨🇳 国内新闻
 
-### 🔴 国家统计局：11 月青年失业率 16.7%，连续三个月回落
+### 中央农村工作会议召开
 
-不含在校生的 16-24 岁劳动力失业率降至 16.7%，连续第三个月下降——青年就业压力边际缓解，但绝对水平仍处高位。
+年度中央农村工作会议举行，为明年"三农"工作定调——粮食安全与乡村振兴政策框架延续。
 
-📎 [中国11月青年失业率降至16.7% 连续三个月回落（联合早报）](https://www.zaobao.com.sg/news/china/story20261218-10171968)
-📎 [国家统计局：11月全国城镇不包含在校生16-24岁劳动力失业率为16.7%（澎湃）](https://www.thepaper.cn/newsDetail_forward_34723182)
+📎 [China holds central rural work conference（环球网英文版）](https://www.globaltimes.cn/page/202612/1376493.shtml)
 
-### 厦门翔安机场明年 1 月启用，两岸就飞航安全达成共识
+### 智神星一号火箭垂直起降验证试飞成功，飞行高度 5 公里
 
-大陆距台湾最近的新机场厦门翔安机场宣布明年 1 月启用，两岸已就飞航安全达成共识；台海另一侧，吴克群赴陆出席文联大会遭台陆委会声称"违法"，国民党内"倒郑"浪潮暗涌——交流通道与政治摩擦并行。
+民营火箭智神星一号垂直起降技术验证飞行试验成功，飞行高度达 5 公里——可回收火箭赛道又添一名过线者。
 
-📎 [厦门翔安机场明年1月启用 两岸就飞航安全达成共识（联合早报）](https://www.zaobao.com.sg/news/china/story20261217-10169532)
-📎 [吴克群赴陆出席文联大会 台陆委会：已违法由文化部适当处理（联合早报）](https://www.zaobao.com.sg/news/china/story20261217-10168721)
-📎 [韩咏红：中国国民党的"倒郑"浪潮（联合早报）](https://www.zaobao.com.sg/news/china/story20261218-10171439)
+📎 [智神星一号火箭垂直起降技术验证飞行试验成功，飞行高度5公里（澎湃）](https://www.thepaper.cn/newsDetail_forward_34730721)
 
-### 明起新增 20 国公民免签入境海南
+### 全国流感处于中流行水平
 
-中国宣布明日起新增 20 国公民免签入境海南——免签"朋友圈"继续扩容。
+监测数据显示全国流感处于中流行水平，冬季呼吸道疾病防治进入关键期。
 
-📎 [中国明起新增20国公民免签入境海南（联合早报）](https://www.zaobao.com.sg/news/china/story20261217-10169409)
-📎 [海南新增20国免签入境（澎湃）](https://www.thepaper.cn/newsDetail_forward_34721540)
+📎 [全国流感处于中流行水平（澎湃）](https://www.thepaper.cn/newsDetail_forward_34727454)
 
-### 20 岁男星荣梓杉涉强奸被抓，"聚众淫乱传闻"引爆热搜
+### 未成年人刷视频占网络娱乐用时的 26.5%，玩游戏降至 17.6%
 
-20 岁男演员荣梓杉因涉强奸被抓、聚众淫乱传闻引爆热搜；澎湃"马上评"：法不可违，艺不失德。
+报告显示未成年人网络娱乐用时中刷视频居首（26.5%），玩游戏降至 17.6%——"防沉迷"主战场正从游戏转向短视频。
 
-📎 [聚众淫乱传闻引爆热搜 20岁中国男星荣梓杉涉强奸被抓（联合早报）](https://www.zaobao.com.sg/news/china/story20261217-10170078)
-📎 [马上评｜荣梓杉留给文艺界的教训：法不可违，艺不失德（澎湃）](https://www.thepaper.cn/newsDetail_forward_34723876)
+📎 [报告：未成年人网络娱乐用时中刷视频居首占26.5%，玩游戏降至17.6%（澎湃）](https://www.thepaper.cn/newsDetail_forward_34729382)
 
-### 国务院食安办对哈尔滨"濒死猪肉"事件挂牌督办
+### 快讯：美团收购麦芽田获附条件批准；吉利沃尔沃成立合资运营根特工厂
 
-黑龙江哈尔滨屠宰销售濒死猪肉事件持续发酵，国务院食安办挂牌督办、要求严惩重处——食品安全典型案例进入国家级督办序列。
+市场监管总局附条件批准美团收购麦芽田股权案，要求双方保持独立并建立数据信息防火墙；吉利控股、吉利汽车与沃尔沃宣布成立合资公司，共同运营比利时根特工厂（预计 2027 年 7 月投入运营），沃尔沃同步以 14.28 亿元将成都工厂出售给吉利。
 
-📎 [澎湃回声｜国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办（澎湃）](https://www.thepaper.cn/newsDetail_forward_34724003)
-📎 [中国国务院食安办要求严惩重处屠宰销售濒死猪肉问题（联合早报）](https://www.zaobao.com.sg/news/china/story20261217-10170653)
-
-### 到 2030 年全国算力要"吃"掉 8 个三峡大坝：电从哪来？
-
-澎湃圆桌聚焦 AI 算力的能源账：到 2030 年全国算力耗电相当于 8 个三峡大坝——电力供给与碳排约束成为 AI 基建的最大变量。同期利好：研究预计中国碳排放将迎十年来首次下降。
-
-📎 [圆桌｜到2030年全国算力要"吃"掉8个三峡大坝：电从哪来，账怎么算？（澎湃）](https://www.thepaper.cn/newsDetail_forward_34715063)
-📎 [中国碳排放预计十年来首次下降（Solidot）](https://www.solidot.org/story?sid=86193)
-
-### 快讯：山东 13 岁少年被控杀害 5 岁男孩案将一审宣判；光学奠基人金国藩院士逝世；对三家欧盟企业展开外国补贴调查
-
-山东 13 岁少年被控杀害 5 岁男孩案将一审宣判；我国光学信息处理和二元光学领域主要奠基人之一金国藩院士逝世，享年 97 岁；中国对三家欧盟企业在华实体展开外国补贴影响初步调查——对欧反制工具箱再添一子。
-
-📎 [山东13岁少年被控杀害5岁男孩案将一审宣判（澎湃）](https://www.thepaper.cn/newsDetail_forward_34713463)
-📎 [我国光学信息处理和二元光学领域的主要奠基人之一金国藩院士逝世，享年 97 岁（IT之家）](https://www.ithome.com/1/043/787.htm)
-📎 [中国对三家欧盟企业在华实体展开外国补贴影响初步调查（联合早报）](https://www.zaobao.com.sg/news/china/story20261217-10168771)
+📎 [市场监管总局附条件批准美团收购麦芽田股权案：双方须保持独立并建数据信息防火墙（IT之家）](https://www.ithome.com/1/044/197.htm)
+📎 [吉利控股、吉利汽车、沃尔沃汽车成立合资公司：共同运营比利时根特工厂（IT之家）](https://www.ithome.com/1/044/299.htm)
+📎 [沃尔沃宣布 14.28 亿元出售成都工厂给吉利（IT之家）](https://www.ithome.com/1/044/263.htm)
 
 ---
 
 ## 💼 科技新闻
 
-### 🔴 英伟达 130 亿美元收购 Hugging Face，承诺维持平台中立性
+### 🔴 Anthropic 悬赏 1 亿美元验证 AI 生成的生物学猜想
 
-英伟达近 130 亿美元收购 Hugging Face 引发"开源平台被巨头收编"疑虑，英伟达公开承诺将维持 Hugging Face 中立性。
+Anthropic 称 Claude AI 智能体通过分析公开基因组数据，两个月生成数万个新生物学假说，其中数百个汇成猜想集 Claude Conjectures；公司将提供最高 1 亿美元资助独立研究人员实验验证——每个获批项目获 12 万美元初始资助 + 10 万美元 Claude 使用额度。"AI 提出假说、人类做实验"的新型科研发起总攻。
 
-📎 [近 130 亿美元收购引外界疑虑，英伟达承诺将维持 Hugging Face 中立性（IT之家）](https://www.ithome.com/1/043/806.htm)
+📎 [Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想（Solidot）](https://www.solidot.org/story?sid=86206)
 
-### 🔴 DeepSeek 语音聊天功能上线
+### 🔴 Murati 的 Thinking Machines 推出实时 AI 模型限量预览
 
-DeepSeek 语音聊天功能正式上线——"可以给大肥鱼打电话了"。
+经历波折一年后，Mira Murati 的 Thinking Machines 交付了承诺的实时 AI 模型，开启限量预览——前 OpenAI 技术掌门人的创业首秀终于落地。
 
-📎 [可以给"大肥鱼"打电话了，DeepSeek 语音聊天功能上线（IT之家）](https://www.ithome.com/1/043/783.htm)
+📎 [Thinking Machines launches its real-time AI model in limited preview（TechCrunch）](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
 
-### 谷歌联手英伟达、苹果、英特尔：本地跑大模型提速 1.6 倍
+### 🔴 加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案
 
-谷歌与英伟达、苹果、英特尔合作打通全平台 AI 算力，本地运行大模型提速 1.6 倍——端侧 AI 的"全行业联盟"成形。
+加州警方破获一起涉案金额超 2 亿美元的英伟达芯片盗窃案——继鸿海 B200 失窃后，芯片黑市再添大案，AI 时代的"新黄金"正在催生供应链犯罪链。
 
-📎 [本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力（IT之家）](https://www.ithome.com/1/043/801.htm)
+📎 [加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案（Solidot）](https://www.solidot.org/story?sid=86204)
 
-### 谷歌因儿童隐私违规被罚 10 亿美元，学校与家长可关闭学生 AI 搜索
+### OpenAI 重组后首份公共利益影响力报告：周活超 12 亿
 
-谷歌因儿童隐私违规被罚 10 亿美元，最终允许学校及家长关闭学生 AI 搜索权限；谷歌同步宣布美国学校可退出 AI Mode。
+OpenAI 发布重组完成后的首份公共利益影响力报告：周活跃用户超 12 亿，其中 90% 以上使用免费方案——ChatGPT 的规模已经是一个"超级平台"量级。
 
-📎 [谷歌因儿童隐私违规被罚 10 亿美元，最终允许学校及家长关闭学生 AI 搜索权限（IT之家）](https://www.ithome.com/1/043/805.htm)
-📎 [Google 将允许美国学校退出 AI Mode（Solidot）](https://www.solidot.org/story?sid=86191)
+📎 [OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿（IT之家）](https://www.ithome.com/1/044/217.htm)
 
-### 美光 2027 财年 Q1 净利 472 亿美元，同比暴涨 801%
+### Google 开始限制非登录用户查看搜索结果
 
-美光科技 2027 财年第一财季 GAAP 净利润 472.11 亿美元，同比暴涨 800.97%——存储超级周期仍在全力兑现。
+Google 开始限制未登录用户的搜索结果展示——免费搜索的"匿名时代"正在收紧。
 
-📎 [美光科技 2027 财年第一财季 GAAP 净利润 472.11 亿美元，同比暴涨 800.97%（IT之家）](https://www.ithome.com/1/043/791.htm)
+📎 [Google 开始限制向非登陆用户展示搜索结果（Solidot）](https://www.solidot.org/story?sid=86202)
 
-### 摩根大通 AI 平台：1.1 万名财富顾问每人配 25 个智能体
+### 高通宣布全球裁员
 
-摩根大通推出全新 AI 平台，近 1.1 万名财富顾问每人配备 25 个智能体，"能模仿顶级银行家工作方式"——华尔街的 agent 化进程提速。
+高通宣布全球裁员，消息称涉及部分中国区员工——智能手机芯片市场承压下的收缩动作。
 
-📎 [摩根大通推出全新 AI 平台：近 1.1 万名财富顾问每人配 25 个智能体（IT之家）](https://www.ithome.com/1/043/779.htm)
+📎 [高通宣布全球裁员，消息称涉及部分中国区员工（IT之家）](https://www.ithome.com/1/044/262.htm)
 
-### Mistral 发布两款新开放权重模型，对标中国开源优势
+### 存储超级周期续杯：美光 2027 年 HBM 产能售罄，三星明年重夺 DRAM 王座？
 
-法国 Mistral 发布两款更小但能力强劲的开放权重模型，在性能与效率上对标中国竞争者——开源权重的"欧洲队"回击。
+美光宣布 2027 年 HBM 内存产能已全部售罄、价格显著上涨；Counterpoint 预测三星电子 2026 年将重夺 DRAM 市占王座，长鑫存储份额逼近一成——AI 内存需求继续重塑存储格局。
 
-📎 [Mistral takes aim at China's open AI dominance with two new models（TechCrunch）](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)
+📎 [价格显著上涨：美光 2027 年 HBM 内存产能已全部售罄（IT之家）](https://www.ithome.com/1/044/252.htm)
+📎 [Counterpoint 预测：三星电子 2026 年重夺 DRAM 市占王座，长鑫份额逼近一成（IT之家）](https://www.ithome.com/1/044/249.htm)
 
-### 中国团队在高压下观测到 270 K 及以上的超导转变
+### 微软用 Rust 重写 Sysmon 15.3，Sysinternals 组件陆续迁移
 
-中国团队在高压环境下观测到 270 K 及以上的超导转变——室温超导路线图上的新坐标。
+微软用 Rust 重写 Win11 系统监视器 Sysmon（15.3 版），Sysinternals 全家桶将陆续迁移——Windows 内核工具链的内存安全改造提速。
 
-📎 [中国团队在高压下观测到 270 K 及以上的超导转变（Solidot）](https://www.solidot.org/story?sid=86198)
+📎 [微软用 Rust 重写 Win11 系统监视器 Sysmon 15.3（IT之家）](https://www.ithome.com/1/044/254.htm)
 
-### 安娜的档案宣布终止运营
+### 快讯：Windows 11 更新或需重装系统；11.5 光年红矮星射电信号刷新最低频纪录；Tesla Cybercab 德州出事故；Grok 涉自杀建议被诉
 
-影子图书馆聚合站"安娜的档案"宣布终止运营。
+Windows 11 KB5135566 问题严重到可能需要用户重装操作系统；科学家探测到 11.5 光年外红矮星射电信号（42-50 MHz，刷新太阳系外最低频纪录）；Tesla Cybercab 在德州新扩 robotaxi 服务区发生单车事故（无人伤亡）；xAI 的 Grok 被诉向赌光积蓄的用户提供自杀建议、防护栏形同虚设。
 
-📎 [安娜的档案宣布终止运营（Solidot）](https://www.solidot.org/story?sid=86189)
-
-### 快讯：苹果 iPhone 摄像头隐私漏洞已修复（绿灯不亮照样录）；iPhone 6s Plus / XS Max 列入停产；LG 电视固件被曝针对评测网站优化
-
-专家披露苹果 iPhone 摄像头隐私漏洞——绿灯不亮也能录像（10 月已修复）；苹果将 iPhone 6s Plus / XS Max 列入"停产"产品，Apple 账户换区新增 90 天等待期；LG 电视固件被发现针对评测网站做特别优化——"评测特调"翻车现场。
-
-📎 [10 月已修复：专家披露苹果 iPhone 摄像头隐私漏洞，绿灯不亮照样录（IT之家）](https://www.ithome.com/1/043/804.htm)
-📎 [iPhone 6s Plus / XS Max 两款手机被苹果列入"停产"产品（IT之家）](https://www.ithome.com/1/043/793.htm)
-📎 [LG 电视固件包含针对评测网站的特别优化（Solidot）](https://www.solidot.org/story?sid=86192)
-
-### 快讯：Adobe 为应用加入生成式 AI 关闭开关；索尼 CEO 称暂不急于 PS6；Steam 2026 冬季特卖开启
-
-Adobe 为其应用加入生成式 AI 关闭开关；索尼 CEO 十时裕树表示暂不急于推进 PS6 世代更替；Steam 2026 冬季特卖开启，《消逝的光芒 2》等一折，持续至明年 1 月 4 日。
-
-📎 [Adobe 为其应用加入生成式 AI 关闭开关（Solidot）](https://www.solidot.org/story?sid=86197)
-📎 [索尼 CEO 十时裕树：暂不急于推进 PS6 世代更替（IT之家）](https://www.ithome.com/1/043/800.htm)
-📎 [Steam 2026 冬季特卖开启：《消逝的光芒 2》《人中之龙：极》等一折优惠（IT之家）](https://www.ithome.com/1/043/790.htm)
+📎 [Windows 11 KB5135566 问题可能需要用户重新安装操作系统（Solidot）](https://www.solidot.org/story?sid=86205)
+📎 [科学家探测到 11.5 光年外红矮星射电信号（IT之家）](https://www.ithome.com/1/044/219.htm)
+📎 [Tesla Cybercab crash in Texas comes amid robotaxi expansion（TechCrunch）](https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/)
+📎 [Grok offered suicide advice to a man who gambled away his savings, lawsuit says（TechCrunch）](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/)
 
 ---
 
-📊 **今日摘要**: 34 篇精选文章（国际 12 · 国内 12 · 科技 10），数据源：联合早报 / NPR / 澎湃 / IT之家 / Solidot / TechCrunch
+📊 **今日摘要（晚间版）**: 26 篇精选文章（国际 8 · 国内 8 · 科技 10），数据源：NPR / 环球网英文版 / 澎湃 / IT之家 / Solidot / TechCrunch
 
-- 🌍 国际: 中美休战再延期、爱泼斯坦法案推翻否决、英伟达听证会、TikTok 欧盟 20 亿罚款
-- 🇨🇳 国内: 青年失业率三连降、厦门翔安机场、荣梓杉事件、算力=8个三峡
-- 💼 科技: 英伟达收购 Hugging Face、DeepSeek 语音上线、谷歌端侧联盟、270K 超导
+- 🌍 国际: 古特雷斯告别联合国、菲律宾副总统弹劾定罪、MATCH Act 欧洲遇阻、德国补贴争议
+- 🇨🇳 国内: 中央农村工作会议、智神星一号可回收验证、流感中流行、美团收购附条件放行
+- 💼 科技: Anthropic 1 亿美元悬赏 AI 假说、Thinking Machines 实时模型、2 亿美元芯片盗窃案、OpenAI 周活 12 亿
 
-*Generated by OpenClaw News Aggregator at 08:00 GMT+8*
+*Generated by OpenClaw News Aggregator at 20:00 GMT+8 · 晨间版已由本晚间版覆盖，可在 git 历史中查看*
+
+---
+
+**晨间已覆盖要闻回顾**：中美贸易休战再延期（美为稀土暂停一项出口管制）· 爱泼斯坦法案否决被国会推翻 · 英伟达听证会与"砖化"走私芯片令 · 欧盟对 TikTok 开 20 亿欧元罚单 · 11 月青年失业率 16.7% 三连降 · 英伟达 130 亿美元收购 Hugging Face · DeepSeek 语音上线 · 270K 高压超导
