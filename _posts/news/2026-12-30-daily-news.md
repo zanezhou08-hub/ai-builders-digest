@@ -1,194 +1,208 @@
 ---
 layout: default
-title: "新闻速递 — 2026-12-30"
+title: "新闻速递 — 2026-12-30（晚间更新）"
 date: 2026-12-30
 section: news
 ---
 
-# 📰 新闻速递 — 2026-12-30
-
-*晨间版 · 数据来源：NPR / 联合早报 / 澎湃新闻 / IT之家 / TechCrunch*
+# 📰 新闻速递 — 2026-12-30（晚间更新）
 
 ---
 
 ## 🌍 国际新闻
 
-### 美国在联合国安理会为空袭古巴辩护 主要盟友亦表质疑
+### 乌军警告AI无人机失控风险 俄新年停火前大举空袭乌克兰
 
-联合国安理会就美国空袭古巴召开紧急会议，美国驻联合国大使沃尔茨称特朗普是"保护美国本土免受日益增长的进攻性军事威胁"，但就连主要盟友也显示出怀疑态度
+俄军在预期的新年停火前对乌克兰发动大规模空袭，乌方中部地区停电、数百名矿工受困井下
 
-📎 [阅读原文](https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack)
-
----
-
-### 王毅谴责美国空袭古巴：反对任意对他国使用武力
-
-中国外长王毅就美国对古巴动武表明反对立场，称将让一切强权霸凌破产；外交部同日敦促美方立即停止对古巴的军事行动和一切形式的胁迫施压
-
-📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34808505)
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20261230-10226587)
 
 ---
 
-### 蒙古册立11岁男孩为佛教最高领袖 中方表达批评
+### 金正恩对美释放对话信号 扩大核武实战部署增强谈判筹码
 
-蒙古为一名 11 岁男孩举行坐床仪式，册立其为该国藏传佛教最高领袖，中国方面要求抵御外部势力干预，达赖喇嘛转世制度争议再度升温
+朝鲜领导人在施政演说中称对特朗普仍有"好感"，韩国总统府回应促朝美对话
 
-📎 [阅读原文](https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism)
-
----
-
-### 国际空间站太空行走成功更换故障冷却泵
-
-宇航员 Kutryk 和 Menon 完成一周内第三次太空行走，修复了上周失效的空间站冷却系统
-
-📎 [阅读原文](https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful)
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20261230-10224115)
 
 ---
 
-### 特朗普图书馆基金会1.32亿美元捐款来源受审查
+### 安理会激辩美袭古巴 中俄齐声谴责 美强硬辩护
 
-基金会去年从游说者、企业和特朗普任命官员处吸纳至少 1.32 亿美元，监督组织和民主党人追问捐赠者是否获得了回报；另据报特朗普去年听取以方简报时获悉伊朗向古巴提供可袭美无人机
+古特雷斯在安理会呼吁美国停止进一步军事行动；专家质疑美方打击古巴的理由
 
-📎 [阅读原文](https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny)
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20261230-10222639)
 
 ---
 
-### 土耳其8000年洞穴壁画因采矿扩张面临威胁
+### 谷歌披露两款AI模型代码遭窃取 全球AI安全警钟再响
 
-土耳其西部的露天矿坑不断扩张，威胁史前洞穴壁画和村民健康
+同日美国AI听证会宣布明年2月登场，五巨头同席受询
 
-📎 [阅读原文](https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art)
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20261230-10224200)
+
+---
+
+### 德国住宅楼爆炸坍塌酿七死 警方怀疑住户蓄意引发
+
+事发后救援人员持续搜救，警方已按蓄意作案方向调查
+
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20261230-10224895)
+
+---
+
+### 巨型风暴登陆加州 新年前夕面临洪水与暴雪
+
+NPR：穿越加州的大规模冬季风暴恐打乱新年出行，山区或现暴雪条件
+
+📎 [阅读原文](https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california)
 
 ---
 
 ## 🇨🇳 国内新闻
 
-### 2027年"两新"政策上新 手机等品类退出补贴 新能源车最高补1.3万元
+### 美团外卖、淘宝闪购分别被罚200万
 
-国家发改委、财政部联合印发 2027 年设备更新和消费品以旧换新政策通知，手机、家电、燃油车退出补贴范围，新购新能源车最高补贴 1.3 万元
+因对平台内经营者进行不合理限制，两家平台各被处以200万元罚款
 
-📎 [阅读原文](https://www.zaobao.com/news/china/story20261230-10222675)
-
----
-
-### 上海：建设面向智能体的词元（Token）工厂
-
-上海提出建设面向智能体的 Token 工厂，为 AI 产业提供算力与数据要素支撑
-
-📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34806540)
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34815375)
 
 ---
 
-### 中国2026年航天发射99次 创历史新高
+### 福建省委原常委、省纪委原书记魏晓奎被查
 
-全年 99 次发射再创纪录，中国航天发射频次持续攀升
-
-📎 [阅读原文](https://www.zaobao.com/news/china/story20261229-10221441)
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34815302)
 
 ---
 
-### "鸿茅药酒事件"当事人谭秦东逝世 年仅47岁
+### 洪磊任外交部副部长
 
-曾因发文质疑鸿茅药酒被跨省抓捕的谭秦东去世，其事件曾引发全社会对跨区域执法和企业维权的广泛讨论
-
-📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34808380)
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34815845)
 
 ---
 
-### 南京警方持续盯办南大碎尸案
+### 育儿补贴：各级财政拨付资金超过1900亿元
 
-尘封多年的南大碎尸案迎来持续盯办推进，警方侦查工作引发社会广泛关注
-
-📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34810159)
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34815054)
 
 ---
 
-### 中国一夜采购逾70万吨美国大豆 接近兑现年度承诺
+### 特斯拉上海超级工厂达成首个"年产百万辆"里程碑
 
-贸易商透露中方单日采购量接近兑现中美经贸承诺的年度目标
+累计产量超500万辆，零部件本土化率达98%；2026年第100万辆整车于全年最后一天前下线
 
-📎 [阅读原文](https://www.zaobao.com/news/china/story20261229-10220458)
-
----
-
-### 乐享科技完成5000台消费级人形机器人量产交付
-
-元点机器人宣布 5000 台消费级人形机器人量产交付，人形机器人商用化提速
-
-📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34811950)
+📎 [阅读原文](https://www.ithome.com/1/049/985.htm)
 
 ---
 
-## 💼 科技新闻
+## 💼 财经科技
 
-### 五大AI巨头掌门人明年2月赴美国国会就AI安全作证
+### 雷军宣布小米将全面开源 Xiaomi-Robotics-2
 
-马斯克、奥尔特曼、阿莫迪等 OpenAI、Anthropic、Alphabet、Meta 和 SpaceX 五家公司 CEO 将于 2027 年 2 月 9 日出席美国众议院听证会
+号称国内首个"真实场景开箱即用"具身智能基座模型，计划近期开源
 
-📎 [阅读原文](https://www.ithome.com/1/049/449.htm)
-
----
-
-### 谷歌披露Gemini 4模型部分代码失窃 FBI已介入调查
-
-黑客攻入部署 Gemini 模型的云端测试环境，窃取了模型代码副本，谷歌云首席信息安全官已发文确认
-
-📎 [阅读原文](https://www.ithome.com/1/049/450.htm)
+📎 [阅读原文](https://www.ithome.com/1/049/986.htm)
 
 ---
 
-### 谷歌AI芯片产量明年或将追平英伟达 Meta已同意大笔TPU订单
+### SpaceX 拟建 605 颗卫星"月链"通信网络
 
-路透社消息：谷歌扩大自研 TPU 对外销售，预计明年台积电等代工产量与英伟达大致持平；Meta 已同意从谷歌与黑石合资的 Crux AI 租下 2027 年算力
+马斯克称月球文明离不开互联网与 GPS，已向 FCC 提出申请
 
-📎 [阅读原文](https://www.ithome.com/1/049/442.htm)
+📎 [阅读原文](https://www.ithome.com/1/050/006.htm)
 
 ---
 
-### 何小鹏：三到四年后人形机器人业务将比汽车更赚钱
+### OpenAI 董事长布雷特：AI 将取代一线电销岗位
 
-小鹏汽车 CEO 何小鹏接受 TechCrunch 专访：人形机器人业务将在 3-4 年内创造超过汽车业务的利润，公司 2018 年起已布局机器人领域
+单通电话成本可降两个数量级，Salesforce 式电话销售面临重构
+
+📎 [阅读原文](https://www.ithome.com/1/049/999.htm)
+
+---
+
+### 中科院研发自进化元求解器 Yuan-Solver
+
+引入大语言模型智能体自主设计和优化算法，一套算法解决多个问题
+
+📎 [阅读原文](https://www.ithome.com/1/049/998.htm)
+
+---
+
+### 特斯拉 Robotaxi 累计自动驾驶里程突破 2000 万英里
+
+27 天实现翻倍；同日上海工厂达成年产百万辆
+
+📎 [阅读原文](https://www.ithome.com/1/050/002.htm)
+
+---
+
+### 小鹏 CEO 何小鹏：人形机器人利润率将超汽车业务
+
+TechCrunch 独家专访：预计 3-4 年内机器人业务盈利能力超过整车业务
 
 📎 [阅读原文](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
 
 ---
 
-### Anthropic工程师就Claude桌面版防欺诈测试致歉
+### Meta 首席 AI 官私下言论与公开叙事相悖
 
-Anthropic 悄然在 Claude 桌面版开展防欺诈测试，被批评者质疑"堪比间谍软件"；旗下工程师公开道歉称"大家完全有理由生气"，事件已引发开发者社区信任危机
+TechCrunch：Meta 对外兜售 AI 美好故事，其首席 AI 官私下却描绘了另一幅图景
 
-📎 [阅读原文](https://www.ithome.com/1/049/446.htm)
-
----
-
-### Meta首席AI官被曝私下称"人类太蠢了" 回应称遭断章取义
-
-《纽约时报》获取的录音显示，Meta 首席 AI 官汪滔在加州一场闭门大会上称"AI 在创办企业方面肯定会比人类更出色"，本人回应称部分言论被断章取义
-
-📎 [阅读原文](https://www.ithome.com/1/049/445.htm)
+📎 [阅读原文](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
 
 ---
 
-### AI将更便宜好用、更昂贵建造
+### 字节跳动否认 Seedance 年化收入接近 45 亿美元
 
-TechCrunch 年度预测：AI 投资人和创始人预计 2027 年"智能"价格持续下降、基础设施整合，前沿实验室的定价权承压，AI 公司竞争方式与投资方向将被重塑
+称"完全错误，与实际差距较大"
 
-📎 [阅读原文](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/)
-
----
-
-### 新加坡对Megaspeed提起刑事指控
-
-新加坡指控涉英伟达芯片丑闻的 Megaspeed 非法转移约 1.62 亿美元含英伟达芯片的服务器，该案独立于美国出口调查，下次庭审在 2 月底
-
-📎 [阅读原文](https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/)
+📎 [阅读原文](https://www.ithome.com/1/050/001.htm)
 
 ---
 
-📊 **今日摘要**: 21 篇精选文章
+### 摩尔线程 MTT S180 初测 3DMark 跑分接近 RTX 5060
 
-- 🌍 国际: 6 篇
-- 🇨🇳 国内: 7 篇
-- 💼 科技: 8 篇
+国产旗舰游戏显卡对标中端主流卡
 
-*晨间更新 · Generated by OpenClaw News Aggregator at 08:00 GMT+8（备用通道：NPR RSS / 联合早报 / 澎湃 API / IT之家 RSS / TechCrunch RSS via web_fetch）*
+📎 [阅读原文](https://www.ithome.com/1/049/982.htm)
+
+---
+
+### 美国车商遇上"AI 砍价王"
+
+大批智能体代客询价压价，经销商拟开发"反机器人"工具应对
+
+📎 [阅读原文](https://www.ithome.com/1/050/004.htm)
+
+---
+
+### 一家存储芯片公司扭亏的代价
+
+靠存储涨价赚到钱的模组，可能要靠降价回笼资金
+
+📎 [阅读原文](https://www.huxiu.com/article/4918435.html?f=rss)
+
+---
+
+📊 **今日摘要（晚间版）**: 22 篇精选文章
+
+- 🌍 国际: 6 篇（联合早报 / NPR）
+- 🇨🇳 国内: 5 篇（澎湃 / IT之家）
+- 💼 财经科技: 11 篇（IT之家 / TechCrunch / 虎嗅）
+
+*来源：联合早报、NPR、澎湃新闻、IT之家、TechCrunch、虎嗅*
+*Evening update generated by OpenClaw News Aggregator at 20:05 GMT+8*
+
+---
+
+<details>
+<summary>📅 晨间版存档（已由晚间版覆盖）</summary>
+
+晨间脚本因源站 TLS 中断仅收录虎嗅 3 篇，晚间版已通过备用通道补全。晨间收录：
+
+- [2026年的一些碎片观察和想法](https://www.huxiu.com/article/4918478.html?f=rss)（虎嗅）
+- [别再拿"准确率"考核知识库了！](https://www.huxiu.com/article/4918086.html?f=rss)（虎嗅）
+- [一家存储芯片公司扭亏的代价](https://www.huxiu.com/article/4918435.html?f=rss)（虎嗅）
+
+</details>
