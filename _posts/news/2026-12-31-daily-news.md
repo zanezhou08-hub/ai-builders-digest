@@ -1,182 +1,213 @@
 ---
 layout: default
-title: "新闻速递 — 2026-12-31"
+title: "新闻速递 — 2026-12-31（晚间更新）"
 date: 2026-12-31
 section: news
 ---
 
-# 📰 新闻速递 — 2026-12-31
+# 📰 新闻速递 — 2026-12-31（晚间更新）
 
 ---
 
 ## 🌍 国际新闻
 
-### 俄乌新年停火已生效 特朗普称已与普京通话讨论换俘
+### 俄乌完成新年战俘交换 俄指乌方违反停火协议
 
-俄罗斯与乌克兰的新年停火已经生效；特朗普早前称与普京通话，讨论换俘与乌克兰战争问题
+俄乌两日新年停火生效后双方完成战俘交换，俄方指乌军违反停火协议；普京与特朗普通话，就乌克兰、古巴等问题交换意见
 
-📎 [阅读原文](https://www.zaobao.com/news/world/story20261231-10227822)
-📎 [阅读原文](https://www.zaobao.com/news/world/story20261230-10227271)
-
----
-
-### 伊朗官媒再发视频 模拟刺杀特朗普
-
-伊朗官方媒体再度发布模拟刺杀美国总统特朗普的视频
-
-📎 [阅读原文](https://www.zaobao.com/news/world/story20261231-10227850)
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20261231-10231653)
+📎 [阅读原文](https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire)
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34819160)
 
 ---
 
-### 马斯克：与 Anthropic 化解模型使用争议
+### 古巴僵局：美国施压"结束共产党统治" 古巴总统誓言绝不屈服
 
-此前《纽约时报》曝出 Grok 团队被指长期对比、蒸馏 Claude 模型输出；马斯克如今表示与 Anthropic 的模型使用争议已经化解
+美国持续施压古巴，古巴总统誓言绝不屈服；美情报评估认为古巴政权仍稳固，且不支持古巴正研制可打击美国导弹的判断
 
-📎 [阅读原文](https://www.zaobao.com/news/world/story20261231-10227789)
-
----
-
-### 谷歌 AI 模型代码失窃案：FBI 追查攻击者 Anthropic 亦挫败类似入侵
-
-NPR：Gemini 背后软件代码在谷歌员工凭证失窃的网络攻击中被拿走，联邦调查人员正搜寻攻击者；路透社：继谷歌披露后，Anthropic 也发现并挫败多起类似入侵企图，暂无失窃
-
-📎 [阅读原文](https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker)
-📎 [阅读原文](https://www.ithome.com/1/050/069.htm)
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20261231-10231560)
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20261231-10230359)
 
 ---
 
-### 打击古巴后特朗普称"不道歉" 誓言"自由的古巴"
+### 特朗普签法案禁中国车入美至2042年 北京：强烈不满、坚决反对
 
-特朗普在拉美盟友会议上称美国自卫"不需要他人许可"，誓言"把共产主义赶出我们的半球"；安理会多国此前已谴责动武
+法案禁止中国汽车进入美国市场至少15年（至2042年），商务部可无限期延长禁令；中国外交部斥保护主义，表示强烈不满、坚决反对
 
-📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34813245)
-📎 [阅读原文](https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies)
-
----
-
-### 金正恩对美释放对话信号 2027年要更重视对华关系
-
-朝中社施政演说：金正恩称对特朗普仍有"好感"，同时扩大核武实战部署；另在讲话中表示 2027 年要更加重视发展同中国的关系
-
-📎 [阅读原文](https://www.zaobao.com/news/world/story20261230-10224115)
-📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34818421)
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20261231-10230885)
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34823734)
 
 ---
 
-### 法国国民议会网站遭袭 总理：AI 网袭浪潮"前所未见"
+### 霍尔木兹海峡七艘油轮触雷起火 伊朗警告美勿再袭击
 
-法国国民议会网站遭网络攻击，总理称这波由 AI 驱动的攻击浪潮规模前所未见
+伊朗官媒称七艘油轮在霍尔木兹海峡触雷起火；伊朗警告美国若再发动袭击将危及整个中东地区；美媒称特朗普与高层密商重新打击伊朗
 
-📎 [阅读原文](https://www.zaobao.com/news/world/story20261230-10227452)
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20261231-10230352)
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20261231-10231169)
+
+---
+
+### 印控克什米尔雪崩 至少65人遇难
+
+印度官员称喜马拉雅印控克什米尔山区雪崩已致至少65人遇难
+
+📎 [阅读原文](https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir)
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20261231-10230880)
+
+---
+
+### 美联储会议纪要：几乎所有官员认为有必要进一步加息
+
+美联储发布12月会议纪要，几乎所有官员认为有必要进一步加息
+
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20261231-10227894)
+
+---
+
+### 跨年极端天气：北美风暴 南美酷暑 法国列车受阻
+
+极端天气笼罩全球跨年夜：北美迎冬季风暴、南美陷酷暑，法国冬季风暴致多地列车服务元旦起受影响
+
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20261231-10229670)
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20261231-10231740)
 
 ---
 
 ## 🇨🇳 国内新闻
 
-### 外卖补贴"十条"落地 美团、淘宝闪购各被罚 200 万
+### 习近平发表二〇二七年新年贺词：2026年顺利完成经济社会发展主要目标任务
 
-新规明确平台不得强制商家、骑手承担补贴成本；同日美团、淘宝闪购因不正当价格行为各被罚 200 万元
+习近平发表2027年新年贺词，称2026年顺利完成经济社会发展主要目标任务；全国政协同日举行新年茶话会
 
-📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34816936)
-📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34815375)
-
----
-
-### "国家队"出手：中国诚通、中国国新累计增持约 1300 亿元
-
-两大央企运营公司表态坚定看好中国资本市场，已累计增持约 1300 亿元
-
-📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34816520)
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34826286)
+📎 [阅读原文](https://www.zaobao.com.sg/news/china/story20261231-10231531)
 
 ---
 
-### 福建省委原常委、省纪委原书记魏晓奎被查
+### 特朗普签署《豪猪法案》 简化对台军售程序
 
-魏晓奎涉嫌严重违纪违法，正接受纪律审查和监察调查
+特朗普签署《豪猪法案》，简化对台军售程序
 
-📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34815302)
+📎 [阅读原文](https://www.zaobao.com.sg/news/china/story20261231-10230825)
 
 ---
 
-### 跨年夜"南北两头热" 主题乐园跨年场次预订热度涨超 414%
+### "鸿茅药酒事件"当事人谭秦东去世 感恩基金会拟捐69.5万元
 
-主题乐园跨年场次预订热度月环比上涨超 414%，冰雪游与南方避寒游两旺
+"鸿茅药酒事件"当事人谭秦东去世引社会关注，北京感恩公益基金会拟向其家属捐款69.5万元，其妻感谢网民捐助
 
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34821679)
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34816829)
+
+---
+
+### 多地临时宣布取消跨年活动 跨年预订热度却涨超414%
+
+一边是主题乐园跨年场次预订热度月环比上涨超414%，一边是中国多地临时宣布取消跨年活动
+
+📎 [阅读原文](https://www.zaobao.com.sg/news/china/story20261231-10229169)
 📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34816835)
 
 ---
 
-### 工信部：前 11 个月移动互联网流量 4187 亿 GB 同比增长 16.7%
+### A股2026年收官：40股全年翻番 12月制造业PMI小幅改善
 
-11 月当月户均移动互联网接入流量 25.09GB，同比增长 14%
+A股2026年收官，40只个股全年股价翻番，九州一轨涨近260%成最牛股；12月制造业PMI继续小幅改善，生产保持扩张
 
-📎 [阅读原文](https://www.ithome.com/1/050/063.htm)
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34825003)
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34825170)
 
 ---
 
 ## 💼 科技新闻
 
-### 《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年 马斯克怒斥"地球最垃圾报纸"
+### 谷歌 Gemini 3.8 Flash / 3.6 Flash API 明日起涨价 100%
 
-据 5 名知情人士：过去一年多，SpaceX 工程师和 AI 数据标注人员持续对比 Grok 与 Anthropic 模型的答案；马斯克激烈否认并炮轰 NYT
+谷歌宣布 Gemini 3.8 Flash 与 3.6 Flash API 自 2027 年 1 月 1 日起涨价 100%，输入输出全部恢复标准价
 
-📎 [阅读原文](https://www.ithome.com/1/050/073.htm)
-
----
-
-### 微软首席开发者布道师：对软件"彻底失去兴趣"
-
-伯克·霍兰德发文称，有 Claude Opus 等工具代写代码，"做什么软件都不过是一句提示词的事"
-
-📎 [阅读原文](https://www.ithome.com/1/050/078.htm)
+📎 [阅读原文](https://www.ithome.com/1/050/618.htm)
 
 ---
 
-### 隔 12 天就"变笨"？OpenAI GPT-6.3 Astra 被曝暗中"降智"
+### 公司该不该区分"研究员"与"工程师"？马斯克与杨立昆再掀论战
 
-开发者发布对比视频：12 月 18 日与 12 月 30 日完成同一任务表现差异明显，引发模型静默降级争议
+马斯克与 Meta 首席 AI 科学家杨立昆就公司职位划分问题再掀论战
 
-📎 [阅读原文](https://www.ithome.com/1/050/077.htm)
-
----
-
-### Meta 首席 AI 官汪滔"贬低人类"言论风波：已公开道歉
-
-《华尔街日报》报道《纽约时报》刊出汪滔今夏闭门活动录音，其在谈话中称人类"太愚蠢"；汪滔随后在 X 上道歉，NYT 否认"断章取义"的指控
-
-📎 [阅读原文](https://www.ithome.com/1/050/076.htm)
+📎 [阅读原文](https://www.ithome.com/1/050/619.htm)
 
 ---
 
-### Epic CEO：AI"低质"游戏无法撼动优质游戏
+### 微信被曝灰测聊天记录云备份 付费意愿引热议
 
-斯威尼回应 AI 氛围编程游戏大量涌入市场："不认为它们能撼动优质游戏的玩家地位"
+微信被曝灰度测试聊天记录云备份功能，"如果付费你愿意吗"引发热议
 
-📎 [阅读原文](https://www.ithome.com/1/050/075.htm)
-
----
-
-### TechCrunch 年度盘点：2026 最严重黑客攻击与数据泄露
-
-DOGE 大规模数据泄露、关键基础设施被入侵、联邦机构遭黑——年度最具破坏性安全事件全盘点
-
-📎 [阅读原文](https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/)
+📎 [阅读原文](https://www.ithome.com/1/050/403.htm)
 
 ---
 
-### 上市 7 年 腾讯国行任天堂 Switch 今日起停止维修服务
+### 小鹏汇天被曝分三批裁员约60% 涉研发岗
 
-国行 Nintendo Switch 及相关配件不再提供官方维修，生命周期正式收官
+小鹏汇天被曝人员大调整：计划明年 6 月前分三批裁员约 60%
 
-📎 [阅读原文](https://www.ithome.com/1/050/067.htm)
+📎 [阅读原文](https://www.ithome.com/1/050/596.htm)
 
 ---
 
-📊 **今日摘要**: 19 篇精选文章
+### 特斯拉申请扩建柏林工厂 拟投30亿欧元建百万辆级 Cybercab 车间
 
-- 🌍 国际: 7 篇（联合早报 / NPR / IT之家）
-- 🇨🇳 国内: 5 篇（澎湃 / IT之家）
-- 💼 科技: 7 篇（IT之家 / TechCrunch）
+特斯拉申请扩建德国柏林超级工厂，为量产 Cybercab 做准备
+
+📎 [阅读原文](https://www.ithome.com/1/050/595.htm)
+
+---
+
+### 腾讯新年寄语：让所有核心业务站在 AI 革命最前线
+
+腾讯发表新年寄语，要求所有核心业务站在 AI 革命最前线
+
+📎 [阅读原文](https://www.zaobao.com.sg/news/china/story20261231-10230616)
+
+---
+
+### 美国政府点名风险加密算法 敦促加快后量子密码迁移
+
+美国政府点名多类存在风险的加密算法，敦促加快向后量子密码迁移；国安局同时点名易遭 AI 破解的算法
+
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34825306)
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20261231-10231108)
+
+---
+
+### 长江存储科创板 IPO 中止审核 因财报更新需补充资料
+
+国产 NAND 龙头长江存储科创板 IPO 因财报更新中止审核，需补充提交财务资料
+
+📎 [阅读原文](https://www.ithome.com/1/050/587.htm)
+
+---
+
+### 原"死了么"App 团队完成近千万元融资 估值2亿元
+
+原"死了么"App 团队新项目完成近 1000 万元融资，估值 2 亿元
+
+📎 [阅读原文](https://www.ithome.com/1/050/620.htm)
+
+---
+
+📊 **今日摘要**: 20 篇精选文章
+
+- 🌍 国际: 7 篇（联合早报 / NPR / 澎湃）
+- 🇨🇳 国内: 5 篇（澎湃 / 联合早报）
+- 💼 科技: 8 篇（IT之家 / 联合早报 / 澎湃）
 
 *来源：联合早报、NPR、澎湃新闻、IT之家、TechCrunch*
-*晨间默认 RSS 源全线 TLS 中断，本版由备用通道（NPR RSS / 联合早报 / 澎湃 API / IT之家 RSS / TechCrunch）重写。Generated by OpenClaw News Aggregator at 08:00 GMT+8*
+
+<details>
+<summary>📋 编辑说明</summary>
+
+晨间默认 RSS 源全线 TLS 中断（仅虎嗅可读），本晚间版由备用通道（NPR RSS / 联合早报 / 澎湃 API / IT之家 RSS / TechCrunch via web_fetch）重写。TechCrunch 最新更新为 12 月 30 日内容，已由晨间版收录。
+
+</details>
+
+*Generated by OpenClaw News Aggregator — 晚间更新 2026-12-31 20:00 GMT+8*
