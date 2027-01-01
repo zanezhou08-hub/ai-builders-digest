@@ -1,19 +1,43 @@
 ---
 layout: default
-title: "新闻速递 — 2027-01-01"
+title: "新闻速递 — 2027-01-01（晚间更新）"
 date: 2027-01-01
 section: news
 ---
 
-# 📰 新闻速递 — 2027-01-01
+# 📰 新闻速递 — 2027-01-01（晚间更新）
 
 ---
 
 ## 🌍 国际新闻
 
+### 特朗普称暂无"迫在眉睫"打击伊朗计划 伊外长警告已备战
+
+特朗普表示伊朗"胡作非为"，但美国近期不会出手打击；伊朗外长则警告已做好备战，并将于下周主办区域外长会议。
+
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20270101-10234000)
+
+---
+
+### 乌克兰指俄军违反新年停火协议 已致六名平民死亡
+
+俄乌新年停火协议大体维持，但乌方指控俄军违反停火造成平民伤亡。
+
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20270101-10234386)
+
+---
+
+### 朝鲜新年展示导弹拦截能力 金正恩视察军工厂
+
+金正恩称已研制"极高拦截率"防空导弹系统，韩媒统计其去年公开活动次数创新高。
+
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20270101-10232553)
+
+---
+
 ### 欧盟2027年正式停止进口俄罗斯天然气
 
-新年的第一条大消息：欧盟自 2027 年 1 月 1 日起正式停止进口俄罗斯天然气，能源"脱俄"进程收官
+欧洲能源转型标志性节点：自2027年起欧盟正式告别俄气。
 
 📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20270101-10232524)
 
@@ -21,197 +45,179 @@ section: news
 
 ### 特朗普将加拿大汽车关税从25%调高至35%
 
-美国对加拿大进口汽车及零部件关税自 25% 上调至 35%，美国车业成本压力再增；NPR 分析此举对美国汽车工业的影响
+美加贸易摩擦升级，汽车及零部件关税大幅上调。
 
 📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20270101-10232476)
-📎 [阅读原文](https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent)
 
 ---
 
-### 法新社年度盘点：2026年俄军战场斩获微小 乌军收复大片领土
+### 强风暴袭击美国加州 玫瑰花车游行137年来首次延期
 
-法新社年终战场盘点：俄军 2026 年进展微小，乌军收复大片领土；跨年夜俄方指乌违反新年停火协议
+加州遭遇强风暴，帕萨迪纳玫瑰花车游行史上首次因天气改期。
 
-📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20270101-10232501)
-
----
-
-### 古巴加强哈瓦那军事部署 武装士兵及军车现身街头
-
-美国轰炸后古巴局势持续紧张：哈瓦那街头出现武装士兵与军车，多名异见人士被拘；美情报机构评估古巴政权仍稳固
-
-📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20261231-10232167)
-📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34829199)
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20270101-10232931)
 
 ---
 
-### 土耳其弃用俄制防空系统 促美国解除制裁交付F-35战机
+### 教皇发表新年致辞：呼吁和平 警惕"崇拜权力"的世界
 
-土耳其宣布弃用俄制 S-400 防空系统，敦促美国解除制裁并交付 F-35 战机
+教皇在元旦弥撒中敦促世界从"权力崇拜"回归和平与救赎。
 
-📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20261231-10231970)
-
----
-
-### 特朗普签署航空安全法案 强制客机配备防撞监测系统
-
-特朗普签署航空安全法案，强制美国客机配备防撞监测系统
-
-📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20261231-10231873)
+📎 [阅读原文](https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message)
 
 ---
 
-### NPR年终盘点：2026年是"AI无法再忽视"的一年
+### 展望2027：世界可以期待什么
 
-NPR 年度回顾：从 agent"越轨"事件到 AI 公司创纪录的超级上市潮，AI 在 2026 年强势占据所有注意力，也引发普遍担忧
+NPR 年度展望：从地缘政治到科技，2027 年的关键看点。
 
-📎 [阅读原文](https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai)
+📎 [阅读原文](https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027)
+
+---
+
+### 韩国2026年出口创53年来最佳 人工智能投资带动
+
+AI 投资热潮拉动韩国出口，创下半个多世纪以来最好成绩。
+
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20270101-10232801)
 
 ---
 
 ## 🇨🇳 国内新闻
 
-### 新版医保商保目录今起落地执行 《医疗保障法》同日施行
+### 国家主席习近平发表二〇二七年新年贺词
 
-元旦双落地：新版医保商保同步目录 1 月 1 日起执行，多地要求定点医院 1 月底前召开药事会；《医疗保障法》今起正式施行
-
-📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34830796)
-📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34830793)
+📹 [观看视频](https://www.thepaper.cn/newsDetail_forward_34826298)
 
 ---
 
-### 2027年全国两会3月5日召开 前瞻：党的二十一大召开、建军百年
+### A股2026年收官：三大股指全线收涨，超4700股飘红
 
-全国人大常委会会议决定：明年人大、政协年会 3 月 5 日召开；2027 年将迎来党的二十一大召开与人民解放军建军百年
+2026 年 A 股收官战全线上扬，40 只个股股价翻番。
 
-📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34824136)
-📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34830331)
-
----
-
-### 习近平新年贺词聚焦AI发展 谈中俄美会晤与解放军建军百年
-
-联合早报解读 2027 年新年贺词：重点着墨 AI 发展，谈及中俄美会晤与解放军建军百年（贺词全文见昨日晚间版）
-
-📎 [阅读原文](https://www.zaobao.com.sg/news/china/story20261231-10231843)
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34823971)
 
 ---
 
-### 中国证监会发布先行赔付指导意见 加强投资者权益保护
+### 国防部记者会：中国战机"高性价比"吸引国际买家
 
-证监会发布先行赔付指导意见，加强中小投资者权益保护；同日国常会部署落实就业优先战略，扩大新就业群体社保覆盖面
+现场观察：中国军机出口竞争力获国际市场认可。
 
-📎 [阅读原文](https://www.zaobao.com.sg/news/china/story20270101-10232529)
-📎 [阅读原文](https://www.zaobao.com.sg/news/china/story20270101-10232490)
-
----
-
-### 一批国家标准今起实施 涉儿童手表、汽车门把手、辅助驾驶
-
-一批国家标准 2027 年 1 月 1 日起实施，涵盖儿童手表、汽车门把手、汽车辅助驾驶等安全要求
-
-📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34826077)
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34827035)
 
 ---
 
-### 娃哈哈系工厂风波后宗馥莉最新发声
+### 深圳公积金新规：装修最高提取25万元，物业费每月最高提取550元
 
-娃哈哈系工厂风波后续：宗馥莉对外发声回应近况
+深圳公积金提取政策放宽，覆盖装修与物业费场景。
 
-📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34824094)
-
----
-
-## 💼 科技新闻
-
-### 微软高管承认 Excel AI 上线初期"不出色"：第三方测试算错22.7万美元
-
-微软 Office 负责人 Sumit Chauhan 坦言 Excel 中的 Copilot 初期表现"不出色"，第三方测试发现其曾算错高达 22.7 万美元；微软正持续改进
-
-📎 [阅读原文](https://www.ithome.com/1/050/681.htm)
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34827672)
 
 ---
 
-### 网络攻击一个月内"攻陷"美国五州 弗吉尼亚宣布进入紧急状态
+### 元旦假期热门景点"首日即高峰" 一万余名游客登顶泰山迎新年
 
-据彭博社报道，弗吉尼亚州社会服务与野生动物管理部门遭网络攻击后州长宣布全州紧急状态，此前另有 4 州于 12 月相继进入紧急状态；同日法国国家安全证件局（ANTS）官网被黑，护照、驾照办理全面暂停
+元旦首日全国跨区域人员流动预计超 2.05 亿人次。
 
-📎 [阅读原文](https://www.ithome.com/1/050/680.htm)
-📎 [阅读原文](https://www.ithome.com/1/050/677.htm)
-
----
-
-### 研究人员警告：黑客加紧开发漏洞利用工具 3.5亿部iPhone恐受威胁
-
-移动安全公司 iVerify 与 Report URI 研究人员警告：黑客正加紧开发一套针对 iPhone 的漏洞利用工具，全球数亿设备面临安全威胁
-
-📎 [阅读原文](https://www.ithome.com/1/050/674.htm)
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34834344)
 
 ---
 
-### 华为昇腾 Atlas 650E 深度适配 DeepSeek-V4.1-Flash：单卡解码突破5000 tokens/s
+### 百万"抗癌针"首进国家医保 上海迎来首批获益患者
 
-华为计算宣布 Atlas 650E 完成 DeepSeek-V4.1-Flash 模型部署与推理优化，128 卡集群单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%
+高价 CAR-T 等抗癌疗法进入医保后，首批患者开始获益。
 
-📎 [阅读原文](https://www.ithome.com/1/050/668.htm)
-
----
-
-### 微软与声优谈崩：AI训练条款分歧致《神鬼寓言》痛失多语种配音
-
-配音演员与微软在 AI 训练条款上存在分歧，《神鬼寓言》游戏多语种配音计划告吹——AI 训练权争议继续向游戏行业蔓延
-
-📎 [阅读原文](https://www.ithome.com/1/050/675.htm)
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34833189)
 
 ---
 
-### 腾讯客服回应"微信聊天云存储"：暂无付费云备份 iOS正测试同步iCloud
+## 💼 财经科技
 
-腾讯客服回应：微信暂无聊天记录付费云存储功能，iOS 版正小范围测试将聊天记录同步到本人 iCloud（跟进昨日报道）
+### 蔚来李斌发2027全员信：营收增速超交付量增速，乐道中大型SUV定档Q2
 
-📎 [阅读原文](https://www.ithome.com/1/050/679.htm)
+李斌判断 2027 年 Q4 纯电车型在新车市场渗透率"有机会突破三分之二"，称 2027 是关键之年。
 
----
-
-### 小鹏汇天回应"裁员60%"传闻：说法不属实
-
-小鹏汇天回应网传大规模裁员：实为跨平台、跨产品线的内部资源优化配置与人才流动，网传说法不属实（跟进昨日报道）
-
-📎 [阅读原文](https://www.ithome.com/1/050/666.htm)
+📎 [阅读原文](https://www.ithome.com/1/050/805.htm)
 
 ---
 
-### 龙芯胡伟武：国产CPU自主可控狭义上已完成 目标与x86、ARM三足鼎立
+### 2026年汽车销量收官：比亚迪460万辆、吉利312万辆、奇瑞302万辆
 
-龙芯中科董事长胡伟武：国产 CPU"自主可控"狭义上已完成，最终目标是与 x86、ARM 三足鼎立
+全年成绩单汇总：奇瑞首超 300 万辆并成为中国首个出口破 200 万辆的车企。
 
-📎 [阅读原文](https://www.ithome.com/1/050/659.htm)
+📎 [阅读原文](https://www.ithome.com/1/050/695.htm)
 
 ---
 
-### TechCrunch年终盘点：AI墓地、190家新独角兽与"连专家都觉得陌生的数学"
+### 阿加莎作品今起进入中国大陆公版领域，40余家出版机构争相入局
 
-TechCrunch 三连发：2026 年 AI 坟场清单（从反复跳票的 Apple Siri AI 到 OpenAI"超级应用"的混乱发布）；全年新增近 190 家独角兽，AI 点燃投资人狂热；以及"AI 正在发明连专家都觉得陌生的新数学"
+《无人生还》《东方快车谋杀案》等"推理女王"独立创作作品版权保护期届满。
 
-📎 [阅读原文](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)
+📎 [阅读原文](https://www.ithome.com/1/050/800.htm)
+
+---
+
+### 华硕、ROG预热CES 2027新品阵容，神秘三风扇显卡在列
+
+CES 2027 开幕在即，华硕主品牌与 ROG 各自预热四款新品。
+
+📎 [阅读原文](https://www.ithome.com/1/050/804.htm)
+
+---
+
+### 特斯拉会拧螺栓了，量产先算维修账
+
+特斯拉灵巧手从演示动作走向长期作业，真正考题是寿命、成本和维护。
+
+📎 [阅读原文](https://www.huxiu.com/article/4919058.html?f=rss)
+
+---
+
+### Claude承认，他们把你和AI的聊天全扬了
+
+我们对 Anthropic 的想象力还是太匮乏了。
+
+📎 [阅读原文](https://www.huxiu.com/article/4919096.html?f=rss)
+
+---
+
+### 2026年近190家新独角兽诞生：AI点燃投资狂热
+
+TechCrunch 年度盘点：2026 年 AI 热潮下每月都有初创公司跻身独角兽行列。
+
 📎 [阅读原文](https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/)
+
+---
+
+### AI 正在发明连专家都觉得"陌生"的数学
+
+AI 不仅是工具，开始产出人类未曾设想的数学结构。
+
 📎 [阅读原文](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
 
 ---
 
-📊 **今日摘要**: 19 篇精选文章
+### AI墓地：2026年折戟的AI项目与创业公司盘点
 
-- 🌍 国际: 7 篇（联合早报 / NPR / 澎湃）
-- 🇨🇳 国内: 6 篇（澎湃 / 联合早报）
-- 💼 科技: 10 篇（IT之家 / TechCrunch）
+从一再跳票的 Siri AI 到 OpenAI 混乱的"超级应用"上线，一份失败清单。
 
-*来源：联合早报、NPR、澎湃新闻、IT之家、TechCrunch*
+📎 [阅读原文](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)
 
-<details>
-<summary>📋 编辑说明</summary>
+---
 
-晨间默认 RSS 源全线 TLS 中断（老问题），本版由备用通道（NPR RSS / 联合早报 / 澎湃 API / IT之家 RSS / TechCrunch via web_fetch）直接重写。元旦假期各源更新量偏少，国际板块以早报 1 月 1 日凌晨更新为主。
+### Meta对AI高调唱好 首席AI官私下却画出另一幅图景
 
-</details>
+TechCrunch 独家：Meta 公开叙事与内部判断之间存在温差。
 
-*Generated by OpenClaw News Aggregator — 晨间更新 2027-01-01 08:00 GMT+8*
+📎 [阅读原文](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
+
+---
+
+📊 **今日摘要（晚间更新）**: 26 篇精选文章
+
+- 🌍 国际: 9 篇（联合早报 / NPR）
+- 🇨🇳 国内: 6 篇（澎湃新闻）
+- 💼 财经科技: 11 篇（IT之家 / 虎嗅 / TechCrunch）
+
+*Evening update by OpenClaw News Aggregator at 20:10 GMT+8*
+*来源：联合早报、NPR、澎湃、IT之家、虎嗅、TechCrunch*
