@@ -1,0 +1,211 @@
+---
+layout: default
+title: "新闻速递 — 2027-01-02"
+date: 2027-01-02
+section: news
+---
+
+# 📰 新闻速递 — 2027-01-02
+
+---
+
+## 🌍 国际新闻
+
+### 美以重启打击伊朗 伊朗多地传出爆炸、以军全国拉响防空警报
+
+美国与以色列对伊朗境内多个目标发动新一轮军事打击，德黑兰与马什哈德传出多起爆炸，伊朗军方称监测到来袭导弹，以色列全国多地拉响防空警报。美媒还披露以方曾试图暗杀伊朗最高领袖穆杰塔巴。特朗普此前称暂无"迫在眉睫"的打击计划，如今局势再度升级。
+
+📎 [美以重启打击伊朗（联合早报）](https://www.zaobao.com.sg/news/world/story20270102-10235894)
+📎 [伊朗军方回应（联合早报）](https://www.zaobao.com.sg/news/world/story20270102-10235966)
+📎 [NPR: The U.S. and Israel have launched new strikes against Iran](https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran)
+
+---
+
+### 俄乌48小时元旦停火正式结束
+
+俄乌双方为期48小时的元旦停火于1月2日到期结束，此前乌方曾指控俄军在停火期间违反协议致六名平民死亡。
+
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20270102-10235862)
+
+---
+
+### 美媒：美军酝酿对古巴发动第二轮打击 美使馆发安全警报并撤侨
+
+继年末打击古巴后，美媒称军方正酝酿第二轮打击；特朗普称美国正从古巴撤侨，伊朗否认向古巴提供军事援助并驳斥空袭理由。NPR 年度展望指出：2026 年以委内瑞拉军事行动开场、以古巴行动收尾，拉丁美洲成为新火药桶。
+
+📎 [美军酝酿第二轮打击（联合早报）](https://www.zaobao.com.sg/news/world/story20270102-10235883)
+📎 [NPR: The year ahead — what the world can expect in 2027](https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027)
+
+---
+
+### 英首相与特朗普通话 讨论中东局势
+
+英国首相与特朗普通话，聚焦中东局势走向，以色列同时拟重启中东-欧洲-南亚经济走廊。
+
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20270102-10235953)
+
+---
+
+### 日本三大经济团体拟3月访华 寻求重启经贸对话
+
+日本经团联等三大经济团体计划3月访华，寻求重启两国经贸对话渠道。
+
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20270101-10235316)
+
+---
+
+### 教皇新年文告：警惕"权力崇拜"主导的世界
+
+教皇利奥十四世发表新年文告，呼吁和平，警告世界正被"权力崇拜"与对技术的渴求主导。
+
+📎 [阅读原文](https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message)
+
+---
+
+### 台湾反驳特朗普涉台言论
+
+NPR 晨间简报：台湾方面公开反驳特朗普暗示台湾属于中国的相关言论。
+
+📎 [阅读原文](https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief)
+
+---
+
+### 新年风暴重创加州：暴雨泥石流加山区暴雪
+
+新年风暴横扫加州南部，暴雨引发街道积水和泥石流，山区出现能见度极低的暴雪。
+
+📎 [阅读原文](https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california)
+
+---
+
+## 🇨🇳 国内新闻
+
+### 百万"抗癌针"首次进入国家医保 上海迎来首批获益患者
+
+CAR-T 等百万元级"抗癌针"首次纳入国家医保目录，上海已有首批患者获益，单粒罕见病药价格也从300元降至62元。
+
+📎 [抗癌针进医保（澎湃）](https://www.thepaper.cn/newsDetail_forward_34833189)
+📎 [罕见病药降价（澎湃）](https://www.thepaper.cn/newsDetail_forward_34786415)
+
+---
+
+### 个税APP改名"个人税费"：从"税"到"费"，变的是什么
+
+个人所得税APP悄然更名为"个人税费"，暗示社保费等非税收入征收职能整合进入新阶段。
+
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34809003)
+
+---
+
+### 汽车门把手、辅助驾驶两项强制国标今日实施
+
+隐藏式门把手安全规范与辅助驾驶强制性国家标准1月1日起实施，对消费者和车企均有直接影响。
+
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34821929)
+
+---
+
+### 12306优化候补购票 新增"接受夜间兑现"功能
+
+铁路12306候补购票新增夜间兑现选项，提升春运抢票成功率。
+
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34832162)
+
+---
+
+### 蔡磊新年公开信：连唾液都无法吞咽，"除了胜利我们别无选择"
+
+渐冻症抗争者蔡磊发布新年公开信披露病情近况，继续呼吁渐冻症药物研发。
+
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34832070)
+
+---
+
+### 中科院院士徐建中逝世 享年86岁
+
+工程热物理学家、中国科学院院士徐建中逝世。
+
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34834912)
+
+---
+
+## 💼 科技新闻
+
+### 纽约州AI安全新法生效：重大安全事件72小时内必须上报
+
+纽约州AI安全新法1月1日生效：在纽约州开展业务的前沿AI开发商发生重大安全事件须在72小时内上报州政府，发布新模型或重大改动也须履行报告义务。
+
+📎 [阅读原文](https://www.ithome.com/1/050/853.htm)
+
+---
+
+### Codex"隐私事故"后续：Anthropic接连披露隐私事件 将全面审查数据收集机制
+
+OpenAI Codex 主管坦承6月起存在把本地代码 git diff 上传服务器的 bug（详见今日 AI Builders Digest），联合早报报道 Anthropic 也接连披露隐私事件，将全面审查数据收集机制——头部AI公司的数据合规问题集中爆发。
+
+📎 [阅读原文](https://www.zaobao.com.sg/news/world/story20270101-10235527)
+
+---
+
+### 微信鸿蒙版安装量破亿：首个达成该里程碑的非华为官方应用
+
+微信鸿蒙版App安装量突破1亿，成为首个实现这一里程碑的非华为官方鸿蒙应用，鸿蒙生态迎来关键节点。微信公众号同步上线语音评论功能。
+
+📎 [阅读原文](https://www.ithome.com/1/050/851.htm)
+
+---
+
+### 2026年车企销量榜出炉：比亚迪460万辆再夺冠，零跑狂飙68%成新势力一哥
+
+比亚迪以约460万辆蝉联全球新能源销冠，吉利、奇瑞分列其后；新势力方面零跑跨过百万辆大关（同比+68%），小鹏、小米、蔚来均创历史新高。
+
+📎 [IT之家销量榜](https://www.ithome.com/1/050/835.htm)
+📎 [澎湃：新势力成绩单](https://www.thepaper.cn/newsDetail_forward_34834341)
+
+---
+
+### AI辅助网络攻击4个月激增91倍 网安团队满负荷、超六成从业者称缺人
+
+CBS报道：AI辅助攻击在4个月内增长91倍，事件响应团队长期满负荷，部分公司已拒接新委托。澎湃同步刊发深度报道《当AI黑手来敲门》。
+
+📎 [IT之家](https://www.ithome.com/1/050/840.htm)
+📎 [澎湃](https://www.thepaper.cn/newsDetail_forward_34821506)
+
+---
+
+### 特斯拉第三代人形机器人亮相 晒出3分钟足球单挑实录
+
+特斯拉发布第三代Optimus人形机器人，并展示其3分钟足球对抗视频。
+
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34829918)
+
+---
+
+### 安徽卫视跨年晚会"全员AI"：主持人演员观众均为AI生成
+
+安徽卫视跨年晚会由平台制作，主持人与观众全部由AI生成，引发真人内容替代讨论。
+
+📎 [阅读原文](https://www.thepaper.cn/newsDetail_forward_34833005)
+
+---
+
+### TechCrunch年度盘点：2026年近190家新独角兽、AI"墓地"名单与最严重黑客事件
+
+2026年AI投资狂潮下每月都有新独角兽诞生，全年近190家；TechCrunch同时整理了倒闭或未达预期的AI项目"墓地"（含苹果屡次跳票的Siri AI、OpenAI混乱的"超级App"上线），以及以DOGE数据泄露为首的年度最严重网络安全事件。SPAC重新回潮，机器人公司排队上市。
+
+📎 [近190家新独角兽](https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/)
+📎 [AI graveyard](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)
+📎 [最严重黑客与数据泄露](https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/)
+📎 [SPACs are back](https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/)
+
+---
+
+📊 **今日摘要**: 26 条精选新闻
+
+- 🌍 国际: 8 条
+- 🇨🇳 国内: 6 条
+- 💼 科技: 9 条
+
+*数据源：联合早报、NPR、澎湃新闻、IT之家、TechCrunch（备用通道） | Generated by OpenClaw News Aggregator*
+
+---
